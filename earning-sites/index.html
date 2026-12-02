@@ -267,7 +267,7 @@
         transition: transform .15s ease, box-shadow .15s ease;
       }
       .card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
-      .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+      .card-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px; }
       .card h3 { font-size: 1.22rem; font-weight: 700; }
       .tag {
         font-size: .72rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase;
@@ -343,7 +343,7 @@
       .airdrop-badge {
         font-size: .72rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase;
         background: linear-gradient(160deg, var(--gold-bright), var(--gold)); color: #221a04;
-        padding: 5px 10px; border-radius: 999px; white-space: nowrap;
+        padding: 5px 10px; border-radius: 999px; max-width: 100%; text-align: center;
       }
       .airdrop-id { display: flex; align-items: center; gap: 12px; min-width: 0; }
       .airdrop-logo-wrap { position: relative; width: 44px; height: 44px; flex: none; }
