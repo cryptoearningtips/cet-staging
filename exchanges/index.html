@@ -29,7 +29,7 @@
     <meta name="robots" content="index, follow" />
     <meta name="author" content="Crypto Earning Tips" />
     <meta name="google-site-verification" content="7FgGHfwmH3xS2T4MYfliaB6kT3Z1Sr01uOWsLzxeA0g" />
-    <meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex, nofollow">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CC662EXWD0"></script>
     <script>
@@ -91,45 +91,51 @@
 }
     </script>
     <style>
+
 /* ============================================================
-Crypto Earning Tips — "Midnight Gold" design system (Phase 2, 2026-12-09)
-One stylesheet for all 13 pages. Dark navy is the default brand
-theme; [data-theme="light"] on <html> switches to the light theme
-(toggle in the nav, choice stored in localStorage "cet-theme").
-Navy panel colours (--navy / --navy-2 / --on-navy) are constant in
-both themes: codes, safety, article-head and price panels stay
-deep navy everywhere, exactly as the brand panels always have.
+Crypto Earning Tips — "Midnight Gold" design system v2 (Phase 3, 2026-12-09)
+One stylesheet for all 13 pages. Deep midnight-navy + gold premium
+finance UI: layered gradients, glow accents, cinematic hero, slide-in
+drawer navigation, featured-card components. Dark navy is the default
+brand theme; [data-theme="light"] on <html> switches to the designed
+light theme (toggle in the header, choice stored in localStorage
+"cet-theme"). Navy panel colours (--navy / --navy-2 / --on-navy) are
+constant in both themes: codes, safety, article-head, hero and price
+panels stay deep navy everywhere.
 ============================================================ */
 button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
 
 :root {
 color-scheme: dark;
---bg: #060d1e;
---bg-soft: #0a1730;
---surface: #0c1a36;
---surface-2: #112242;
---ink: #f3edda;
---ink-soft: #a7b4cf;
---line: #24365f;
---line-gold: rgba(227, 179, 65, .38);
---gold: #dfb13f;
---gold-bright: #f4cf6a;
+--bg: #050b18;
+--bg-soft: #081226;
+--surface: #0b1830;
+--surface-2: #12234a;
+--surface-3: #1a2f5e;
+--ink: #f5efdd;
+--ink-soft: #a9b7d4;
+--line: #22355e;
+--line-gold: rgba(227, 179, 65, .42);
+--gold: #e3b341;
+--gold-bright: #f6d67c;
 --gold-deep: #eec25e;
---gold-grad: linear-gradient(135deg, #f6d67c 0%, #dfa92e 55%, #c78f14 100%);
+--gold-grad: linear-gradient(135deg, #f8dc85 0%, #e3b341 48%, #c78f14 100%);
 --gold-tint: rgba(227, 179, 65, .12);
---card-grad: linear-gradient(180deg, var(--surface-2), var(--surface));
+--card-grad: linear-gradient(168deg, var(--surface-2) 0%, var(--surface) 62%);
 --navy-grad: linear-gradient(165deg, var(--navy-2), var(--navy) 65%);
---navy: #0a1730;
+--navy: #081226;
 --navy-2: #13264c;
---on-navy: #f3ecd9;
+--on-navy: #f5efdd;
 --on-navy-soft: #b3c0da;
 --danger: #ff9d8f;
 --danger-tint: rgba(255, 120, 100, .13);
 --ok: #6fd3a3;
 --ok-tint: rgba(111, 211, 163, .13);
---shadow: 0 24px 48px -20px rgba(0, 0, 0, .65);
---shadow-sm: 0 10px 30px -14px rgba(0, 0, 0, .55);
---radius: 20px;
+--hi: rgba(255, 255, 255, .05);
+--shadow: 0 28px 54px -22px rgba(0, 0, 0, .72);
+--shadow-sm: 0 12px 32px -14px rgba(0, 0, 0, .6);
+--glow-gold: 0 0 38px -10px rgba(227, 179, 65, .38);
+--radius: 22px;
 --radius-sm: 14px;
 }
 [data-theme="light"] {
@@ -138,6 +144,7 @@ color-scheme: light;
 --bg-soft: #fffdf7;
 --surface: #ffffff;
 --surface-2: #fffdf8;
+--surface-3: #fdf6e3;
 --ink: #152238;
 --ink-soft: #4a5872;
 --line: #e0d7bf;
@@ -147,14 +154,16 @@ color-scheme: light;
 --gold-deep: #86600a;
 --gold-grad: linear-gradient(135deg, #e9bc45 0%, #cf9a16 55%, #b8860b 100%);
 --gold-tint: #f7ecd2;
---card-grad: linear-gradient(180deg, var(--surface-2), var(--surface));
+--card-grad: linear-gradient(168deg, var(--surface-2), var(--surface) 62%);
 --navy-grad: linear-gradient(165deg, var(--navy-2), var(--navy) 65%);
 --danger: #a83226;
 --danger-tint: #fbeae7;
 --ok: #1e7a4f;
 --ok-tint: #e4f3ea;
---shadow: 0 22px 44px -20px rgba(22, 35, 63, .30);
---shadow-sm: 0 10px 26px -14px rgba(22, 35, 63, .22);
+--hi: rgba(255, 255, 255, .65);
+--shadow: 0 24px 46px -22px rgba(22, 35, 63, .32);
+--shadow-sm: 0 12px 28px -14px rgba(22, 35, 63, .24);
+--glow-gold: 0 0 34px -12px rgba(184, 134, 11, .35);
 }
 
 * { box-sizing: border-box; }
@@ -162,9 +171,10 @@ html { scroll-behavior: smooth; }
 body {
 margin: 0;
 background:
-radial-gradient(1100px 520px at 88% -8%, rgba(223, 177, 63, .10), transparent 60%),
-radial-gradient(900px 520px at -12% 26%, rgba(43, 84, 170, .16), transparent 55%),
-linear-gradient(180deg, #08142c 0, #060d1e 380px, #060d1e 100%);
+radial-gradient(1150px 560px at 88% -8%, rgba(227, 179, 65, .13), transparent 60%),
+radial-gradient(900px 560px at -12% 24%, rgba(43, 84, 170, .20), transparent 55%),
+radial-gradient(760px 520px at 50% 112%, rgba(227, 179, 65, .05), transparent 60%),
+linear-gradient(180deg, #071228 0, #050b18 420px, #050b18 100%);
 background-color: var(--bg);
 color: var(--ink);
 font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -182,7 +192,7 @@ img { max-width: 100%; height: auto; display: block; }
 a { color: var(--gold-deep); }
 ::selection { background: var(--gold); color: #221a04; }
 :focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 2px; border-radius: 4px; }
-h1, h2, h3 { font-family: "Sora", "Manrope", system-ui, sans-serif; line-height: 1.15; margin: 0; letter-spacing: -.01em; text-wrap: balance; }
+h1, h2, h3 { font-family: "Sora", "Manrope", system-ui, sans-serif; line-height: 1.15; margin: 0; letter-spacing: -.015em; text-wrap: balance; }
 p { margin: 0; }
 
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
@@ -190,7 +200,7 @@ p { margin: 0; }
 /* ---------- nav ---------- */
 .nav {
 position: sticky; top: 0; z-index: 40;
-background: color-mix(in srgb, var(--bg) 84%, transparent);
+background: color-mix(in srgb, var(--bg) 82%, transparent);
 backdrop-filter: blur(14px) saturate(1.25);
 -webkit-backdrop-filter: blur(14px) saturate(1.25);
 border-bottom: 1px solid var(--line);
@@ -200,7 +210,7 @@ content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px;
 background: linear-gradient(90deg, transparent, var(--line-gold), transparent);
 pointer-events: none;
 }
-.nav-in { display: flex; align-items: center; gap: 10px; min-height: 56px; flex-wrap: nowrap; }
+.nav-in { display: flex; align-items: center; gap: 10px; min-height: 64px; flex-wrap: nowrap; }
 .brand {
 display: inline-flex; align-items: center; gap: 9px; flex: none;
 text-decoration: none; color: var(--ink); white-space: nowrap;
@@ -208,8 +218,8 @@ font-family: "Sora", sans-serif; font-weight: 800; font-size: 1rem; letter-spaci
 transition: color .15s ease;
 }
 .brand img {
-width: 34px; height: 34px; border-radius: 50%; object-fit: cover; flex: none;
-box-shadow: 0 0 0 2px var(--gold), 0 4px 12px -4px rgba(0, 0, 0, .5);
+width: 38px; height: 38px; border-radius: 50%; object-fit: cover; flex: none;
+box-shadow: 0 0 0 2px var(--gold), 0 4px 14px -4px rgba(0, 0, 0, .5), 0 0 18px -4px rgba(227, 179, 65, .55);
 }
 .brand:hover { color: var(--gold-deep); }
 .nav-cta { margin-left: auto; flex: none; }
@@ -225,7 +235,7 @@ transition: border-color .15s ease, color .15s ease, transform .15s ease;
 .theme-btn .icon-moon { display: none; }
 [data-theme="light"] .theme-btn .icon-sun { display: none; }
 [data-theme="light"] .theme-btn .icon-moon { display: block; }
-section[id], header[id] { scroll-margin-top: 68px; }
+section[id], header[id] { scroll-margin-top: 78px; }
 
 @media (max-width: 640px) {
 .brand span { display: none; }
@@ -246,6 +256,13 @@ box-shadow: 0 12px 26px -10px rgba(223, 177, 63, .55), inset 0 1px 0 rgba(255, 2
 }
 .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 16px 32px -10px rgba(223, 177, 63, .65), inset 0 1px 0 rgba(255, 255, 255, .35); }
 .btn-gold:active { transform: translateY(0); }
+.btn-gold { position: relative; overflow: hidden; }
+.btn-gold::after {
+content: ""; position: absolute; inset: 0; pointer-events: none;
+background: linear-gradient(105deg, transparent 42%, rgba(255, 255, 255, .38) 50%, transparent 58%);
+transform: translateX(-130%); transition: transform .55s ease;
+}
+.btn-gold:hover::after { transform: translateX(130%); }
 .btn-ghost {
 background: color-mix(in srgb, var(--surface) 55%, transparent); color: var(--ink);
 border: 1.5px solid var(--line);
@@ -254,28 +271,42 @@ border: 1.5px solid var(--line);
 .btn-sm { padding: 9px 16px; min-height: 40px; font-size: .9rem; }
 .btn svg { flex: none; }
 
-/* ---------- hero ---------- */
-.hero { padding: 34px 0 8px; }
-.hero-cover {
-position: relative;
-border-radius: 26px; overflow: hidden; box-shadow: var(--shadow);
-border: 1px solid var(--line-gold);
+/* ---------- hero (Phase 3: full-bleed cinematic) ---------- */
+.hero {
+position: relative; isolation: isolate; overflow: hidden;
+background: var(--navy);
+border-bottom: 1px solid var(--line-gold);
 }
-.hero-cover::after {
-content: ""; position: absolute; inset: 0; pointer-events: none;
-background: linear-gradient(180deg, rgba(6, 13, 30, .06) 40%, rgba(6, 13, 30, .42) 100%);
-box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .06), inset 0 -60px 80px -40px rgba(6, 13, 30, .55);
+.hero-bg { position: absolute; inset: 0; z-index: -2; }
+.hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 36%; }
+.hero::before {
+content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+background:
+radial-gradient(760px 420px at 88% 4%, rgba(227, 179, 65, .20), transparent 62%),
+linear-gradient(97deg, rgba(4, 9, 22, .96) 24%, rgba(4, 9, 22, .82) 55%, rgba(4, 9, 22, .45) 100%);
 }
-.hero-cover img { width: 100%; height: auto; }
-.hero-grid {
-display: grid; grid-template-columns: 1fr; gap: 28px;
-align-items: center; padding: 42px 0 30px;
+.hero::after {
+content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 130px; z-index: -1; pointer-events: none;
+background: linear-gradient(180deg, transparent, var(--bg));
 }
-.hero-grid > div { animation: rise .7s cubic-bezier(.2, .7, .3, 1) both; }
-.hero-grid > div:last-child { animation-delay: .12s; }
-@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-.hero h1 { font-size: clamp(2.1rem, 6.4vw, 3.6rem); font-weight: 800; max-width: 15ch; }
-.hero h1 .goldword { color: var(--gold); }
+.hero-in { position: relative; z-index: 1; padding-top: clamp(54px, 8vw, 96px); padding-bottom: clamp(58px, 7vw, 84px); }
+.hero-eyebrow {
+display: inline-flex; align-items: center; gap: 9px;
+font-family: "Sora", sans-serif; font-weight: 700; font-size: .78rem; letter-spacing: .13em; text-transform: uppercase;
+color: var(--gold-bright);
+background: rgba(8, 18, 38, .55); border: 1px solid rgba(227, 179, 65, .5);
+padding: 7px 15px 7px 8px; border-radius: 999px;
+backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+animation: rise .7s cubic-bezier(.2, .7, .3, 1) both;
+}
+.hero-eyebrow img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1.5px var(--gold); }
+.hero h1 {
+color: #fdf6dd; font-size: clamp(2.5rem, 6.6vw, 4.05rem); font-weight: 800;
+letter-spacing: -.022em; line-height: 1.05; max-width: 17ch; margin-top: 22px;
+text-shadow: 0 2px 26px rgba(0, 0, 0, .45);
+animation: rise .7s .08s cubic-bezier(.2, .7, .3, 1) both;
+}
+.hero h1 .goldword { color: var(--gold-bright); }
 @supports ((-webkit-background-clip: text) or (background-clip: text)) {
 .hero h1 .goldword {
 background: var(--gold-grad);
@@ -283,36 +314,63 @@ background: var(--gold-grad);
 -webkit-text-fill-color: transparent; color: transparent;
 }
 }
-.hero-sub { margin-top: 16px; font-size: 1.12rem; color: var(--ink-soft); max-width: 56ch; }
-.hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
-.hero-coin { justify-self: center; width: min(300px, 72vw); aspect-ratio: 1 / 1; }
+.hero-sub { margin-top: 18px; font-size: 1.13rem; line-height: 1.62; color: #ccd6ee; max-width: 57ch; animation: rise .7s .16s cubic-bezier(.2, .7, .3, 1) both; }
+.hero-sub-2 { font-size: 1rem; color: #9fb0d0; margin-top: 12px; animation-delay: .2s; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; animation: rise .7s .24s cubic-bezier(.2, .7, .3, 1) both; }
+.hero-ctas .btn { padding: 15px 26px; font-size: 1.02rem; }
+.hero .btn-ghost {
+background: rgba(8, 18, 38, .5); color: #f5efdd;
+border-color: rgba(227, 179, 65, .55);
+backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+}
+.hero .btn-ghost:hover { background: rgba(227, 179, 65, .16); color: var(--gold-bright); border-color: var(--gold); }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.trust-strip {
+display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px;
+animation: rise .7s .32s cubic-bezier(.2, .7, .3, 1) both;
+}
+.trust-strip span {
+display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: .9rem; color: #f5efdd;
+background: rgba(8, 18, 38, .55); border: 1px solid rgba(227, 179, 65, .45); border-radius: 999px;
+padding: 8px 15px;
+backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+}
+.trust-strip svg { color: var(--gold-bright); flex: none; }
+.hero-coin {
+position: absolute; z-index: 0; right: clamp(6px, 3.5vw, 52px); top: clamp(84px, 11vw, 128px);
+width: clamp(150px, 21vw, 248px); aspect-ratio: 1 / 1; pointer-events: none;
+}
 .hero-coin img {
-width: 100%; height: 100%; aspect-ratio: 1 / 1; object-fit: cover;
-border-radius: 50%;
-box-shadow: 0 34px 70px -22px rgba(0, 0, 0, .7), 0 0 0 6px var(--gold-tint), 0 0 0 7.5px var(--gold), 0 0 64px -12px rgba(223, 177, 63, .45);
+width: 100%; height: 100%; object-fit: cover; border-radius: 50%;
+box-shadow: 0 34px 70px -22px rgba(0, 0, 0, .75), 0 0 0 6px rgba(227, 179, 65, .16), 0 0 0 7.5px var(--gold), 0 0 74px -10px rgba(227, 179, 65, .5);
 animation: coin-float 7s ease-in-out infinite;
 }
 @keyframes coin-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
-.trust-strip {
-display: flex; flex-wrap: wrap; gap: 10px;
-padding: 6px 2px 2px; margin-bottom: 8px;
-}
-.trust-strip span {
-display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: .92rem;
-background: var(--gold-tint); border: 1px solid var(--line-gold); border-radius: 999px;
-padding: 8px 15px;
-}
-.trust-strip svg { color: var(--gold); flex: none; }
+@media (max-width: 899px) { .hero-coin { display: none; } }
 
 /* ---------- sections ---------- */
-section { padding: 56px 0 8px; }
+section { padding: 64px 0 10px; }
 .sec-head { max-width: 640px; margin-bottom: 26px; }
-.sec-head h2, .sec-head h1 { font-size: clamp(1.55rem, 4vw, 2.15rem); font-weight: 800; }
+.sec-head h2, .sec-head h1 { font-size: clamp(1.72rem, 4.4vw, 2.4rem); font-weight: 800; }
 .sec-head h2::after, .sec-head h1::after {
 content: ""; display: block; width: 54px; height: 4px; border-radius: 99px;
 background: var(--gold-grad); margin-top: 14px;
 }
 .sec-head p { margin-top: 12px; color: var(--ink-soft); }
+.sec-kicker {
+display: inline-flex; align-items: center; gap: 9px;
+font-family: "Sora", sans-serif; font-size: .74rem; font-weight: 800;
+letter-spacing: .17em; text-transform: uppercase; color: var(--gold-deep);
+margin-bottom: 11px;
+}
+.sec-kicker::before { content: ""; width: 22px; height: 2px; border-radius: 2px; background: var(--gold-grad); flex: none; }
+.sec-head-row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 22px; max-width: none; }
+.sec-head-row .sec-more { flex: none; margin-bottom: 4px; }
+.live-dot {
+width: 9px; height: 9px; border-radius: 50%; background: #3ddc84; flex: none;
+box-shadow: 0 0 0 0 rgba(61, 220, 132, .45); animation: live-pulse 2.2s ease-out infinite;
+}
+@keyframes live-pulse { 70% { box-shadow: 0 0 0 8px rgba(61, 220, 132, 0); } 100% { box-shadow: 0 0 0 0 rgba(61, 220, 132, 0); } }
 .crumbs { padding: 14px 0 0; font-size: .92rem; color: var(--ink-soft); }
 .crumbs a { color: var(--gold-deep); text-decoration: none; }
 .crumbs a:hover { text-decoration: underline; }
@@ -861,7 +919,7 @@ color: var(--on-navy); white-space: nowrap;
 .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-/* ---------- hamburger menu ---------- */
+/* ---------- menu: slide-in drawer (Phase 3) ---------- */
 .content { min-width: 0; }
 .hamburger-btn {
 display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
@@ -870,39 +928,73 @@ background: var(--navy); border: 1.5px solid var(--gold); border-radius: 12px;
 cursor: pointer; flex: none; padding: 0;
 transition: background .15s ease, box-shadow .15s ease;
 }
-.hamburger-btn span { display: block; width: 22px; height: 2.5px; background: var(--gold-bright); border-radius: 999px; }
+.hamburger-btn span { display: block; width: 22px; height: 2.5px; background: var(--gold-bright); border-radius: 999px; transition: transform .3s ease, opacity .2s ease; }
+.hamburger-btn[aria-expanded="true"] span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+.hamburger-btn[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.hamburger-btn[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
 .hamburger-btn:hover { background: var(--navy-2); box-shadow: 0 0 0 3px var(--gold-tint); }
 .hamburger-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
-.menu-panel {
-display: none; position: absolute; top: 100%; left: 0; right: 0; z-index: 39;
-background: color-mix(in srgb, var(--surface) 96%, transparent);
-backdrop-filter: blur(14px);
--webkit-backdrop-filter: blur(14px);
-border-bottom: 1px solid var(--line-gold);
-box-shadow: 0 24px 40px -18px rgba(0, 0, 0, .55);
-max-height: calc(100vh - 57px); overflow-y: auto; overflow-x: hidden;
+.menu-scrim {
+position: fixed; inset: 0; z-index: 55;
+background: rgba(3, 6, 14, .62);
+backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px);
+opacity: 0; visibility: hidden; transition: opacity .32s ease, visibility 0s .32s;
 }
-.menu-panel.is-open { display: block; animation: menu-in .22s cubic-bezier(.2, .7, .3, 1) both; }
-@keyframes menu-in { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
-.menu-panel-inner { max-width: 1120px; margin: 0 auto; padding: 10px 20px 12px; }
-.menu-links { display: flex; flex-direction: column; gap: 2px; }
+.menu-scrim.is-open { opacity: 1; visibility: visible; transition: opacity .32s ease; }
+.drawer {
+position: fixed; top: 0; left: 0; bottom: 0; z-index: 60;
+width: min(362px, 88vw);
+display: flex; flex-direction: column;
+background: linear-gradient(205deg, var(--surface-2) 0%, var(--surface) 52%, var(--bg-soft) 100%);
+border-right: 1px solid var(--line-gold);
+box-shadow: 34px 0 64px -28px rgba(0, 0, 0, .75);
+transform: translateX(-106%); visibility: hidden;
+transition: transform .38s cubic-bezier(.32, .72, .24, 1), visibility 0s .38s;
+}
+.drawer.is-open { transform: none; visibility: visible; transition: transform .38s cubic-bezier(.32, .72, .24, 1); }
+.drawer-head {
+display: flex; align-items: center; justify-content: space-between; gap: 12px;
+padding: 16px 18px 14px; border-bottom: 1px solid var(--line);
+}
+.drawer-brand {
+display: inline-flex; align-items: center; gap: 10px;
+font-family: "Sora", sans-serif; font-weight: 800; font-size: .98rem; color: var(--ink);
+}
+.drawer-brand img { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px var(--gold); }
+.drawer-close {
+width: 44px; height: 44px; min-width: 44px; min-height: 44px; flex: none;
+display: grid; place-items: center; cursor: pointer;
+background: var(--bg-soft); color: var(--ink);
+border: 1.5px solid var(--line); border-radius: 12px;
+transition: border-color .15s ease, color .15s ease, transform .3s ease;
+}
+.drawer-close:hover { border-color: var(--gold); color: var(--gold-deep); transform: rotate(90deg); }
+.drawer .menu-links { display: flex; flex-direction: column; gap: 3px; padding: 14px; overflow-y: auto; }
 .menu-links a {
-display: block; width: 100%; box-sizing: border-box;
-color: var(--ink); text-decoration: none; font-weight: 700; font-size: .98rem;
+display: flex; align-items: center; gap: 13px; width: 100%; box-sizing: border-box;
+color: var(--ink); text-decoration: none; font-weight: 700; font-size: .99rem;
 font-family: "Sora", sans-serif;
-padding: 11px 14px; border-radius: 10px; min-height: 48px; line-height: 1.3;
+padding: 12px 14px; border-radius: 12px; min-height: 48px; line-height: 1.3;
 border: 1px solid transparent;
-transition: background .15s ease, color .15s ease;
+transition: background .15s ease, color .15s ease, transform .15s ease;
 }
-.menu-links a:hover { background: var(--gold-tint); }
-.menu-links a.active {
-background: var(--gold-grad);
-color: #221a04;
-}
+.menu-links a svg { color: var(--gold); flex: none; transition: transform .15s ease; }
+.menu-links a:hover { background: var(--gold-tint); transform: translateX(3px); }
+.menu-links a:hover svg { transform: scale(1.12); }
+.menu-links a.active { background: var(--gold-grad); color: #221a04; }
 .menu-links a[aria-current="page"] {
-background: var(--gold-tint); color: var(--gold-deep); font-weight: 700;
-box-shadow: inset 3px 0 0 var(--gold);
+background: var(--gold-grad); color: #221a04;
+box-shadow: 0 10px 22px -10px rgba(227, 179, 65, .55);
 }
+.menu-links a[aria-current="page"] svg { color: #221a04; }
+.drawer-foot {
+margin-top: auto; padding: 16px 18px 20px;
+border-top: 1px solid var(--line);
+background: color-mix(in srgb, var(--bg-soft) 65%, transparent);
+}
+.drawer-foot .btn { width: 100%; }
+.drawer-note { margin-top: 11px; font-size: .84rem; color: var(--ink-soft); text-align: center; }
+body.menu-open { overflow: hidden; }
 
 /* ---------- exchanges ---------- */
 .ex-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
@@ -937,7 +1029,163 @@ let items shrink and long strings wrap. */
 html { scroll-behavior: auto; }
 *, *::before, *::after { transition: none !important; animation: none !important; }
 }
-    </style>
+
+    /* ============================================================
+Phase 3 elevation layer — deeper card system, featured components,
+market overview, exchange monograms, card footers, cost-pill rows.
+Equal-specificity rules here win by source order; the
+reduced-motion block above still kills transitions/animations.
+============================================================ */
+.card {
+background: linear-gradient(168deg, var(--surface-2) 0%, var(--surface) 62%);
+box-shadow: var(--shadow-sm), inset 0 1px 0 var(--hi);
+position: relative;
+}
+.card::before {
+content: ""; position: absolute; top: 0; left: 22px; right: 22px; height: 1px;
+background: linear-gradient(90deg, transparent, var(--line-gold), transparent);
+pointer-events: none;
+}
+.card:hover { box-shadow: var(--shadow), var(--glow-gold); }
+.news-card, .step, .redeem-box, .prose-card, .postal-tool {
+background: linear-gradient(168deg, var(--surface-2) 0%, var(--surface) 62%);
+}
+.news-card { box-shadow: var(--shadow-sm), inset 0 1px 0 var(--hi); }
+.news-card:hover { box-shadow: var(--shadow), var(--glow-gold); }
+.step-num { box-shadow: 0 8px 18px -8px rgba(227, 179, 65, .7), inset 0 1px 0 rgba(255, 255, 255, .35), 0 0 0 5px var(--gold-tint); }
+.tag { background: linear-gradient(135deg, var(--gold-tint), transparent); }
+.article-head {
+background:
+radial-gradient(560px 210px at 90% -20%, rgba(227, 179, 65, .14), transparent 60%),
+var(--navy-grad);
+}
+.article { box-shadow: var(--shadow), inset 0 1px 0 var(--hi); }
+
+/* status + cost pills */
+.airdrop-badge { display: inline-flex; align-items: center; gap: 7px; }
+.airdrop-badge::before {
+content: ""; width: 7px; height: 7px; border-radius: 50%;
+background: #221a04; opacity: .55; flex: none;
+}
+.cost-row { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+.cost { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; }
+.cost::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; flex: none; }
+.airdrop-meta .meta-row span.cost-free { color: var(--ok); }
+.airdrop-meta .meta-row span.cost-funds { color: var(--danger); }
+
+/* card footer (verified / reviewed line) */
+.card-foot {
+margin-top: 12px; padding-top: 11px; border-top: 1px dashed var(--line);
+display: flex; align-items: center; gap: 7px;
+font-size: .8rem; font-weight: 700; color: var(--ink-soft);
+}
+.card-foot svg { color: var(--ok); flex: none; }
+
+/* ended airdrops: muted, unmistakably closed */
+.ended-grid .card { filter: saturate(.72); }
+.ended-grid .airdrop-badge {
+background: linear-gradient(135deg, #66779c, #46536f); color: #e9edf6;
+box-shadow: none;
+}
+.ended-grid .airdrop-badge::before { background: #e9edf6; opacity: .8; }
+.ended-grid .airdrop-logo-img { filter: grayscale(.4); }
+
+/* safety band + icon medallions */
+.safety {
+background:
+radial-gradient(640px 300px at 92% -10%, rgba(227, 179, 65, .13), transparent 60%),
+var(--navy-grad);
+}
+.warn > svg {
+width: 44px; height: 44px; padding: 10px; box-sizing: border-box;
+background: rgba(227, 179, 65, .13); border: 1px solid rgba(227, 179, 65, .35);
+border-radius: 13px;
+}
+.post-row h3 svg {
+width: 40px; height: 40px; padding: 9px; box-sizing: border-box;
+background: var(--gold-tint); border: 1px solid var(--line-gold); border-radius: 12px;
+}
+
+/* gift codes glow */
+.codes-card {
+background:
+radial-gradient(560px 220px at 88% -10%, rgba(227, 179, 65, .17), transparent 62%),
+var(--navy-grad);
+}
+.gift-code {
+background: linear-gradient(180deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .03));
+box-shadow: inset 0 0 24px -10px rgba(227, 179, 65, .45), inset 0 1px 0 rgba(255, 255, 255, .07);
+}
+
+/* exchanges: monogram profile heads */
+.ex-head { display: flex; align-items: center; gap: 13px; }
+.ex-mono {
+width: 46px; height: 46px; flex: none; border-radius: 14px;
+display: grid; place-items: center;
+font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.05rem; color: #221a04;
+background: var(--gold-grad);
+box-shadow: 0 8px 18px -8px rgba(227, 179, 65, .65), inset 0 1px 0 rgba(255, 255, 255, .4);
+}
+.ex-grid .exchange-card:nth-child(even) .ex-mono {
+background: linear-gradient(135deg, #2b4a86, #13264c); color: var(--gold-bright);
+box-shadow: var(--shadow-sm), inset 0 0 0 1px var(--line-gold);
+}
+
+/* home: market overview */
+.market-foot {
+display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+gap: 10px 18px; margin-top: 16px;
+}
+.market-foot .prices-note { margin-top: 0; }
+.market-grid .price-card { height: 208px; min-height: 208px; }
+@media (min-width: 900px) {
+.market-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* home: featured cards */
+.feat-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+.feat-grid > * { min-width: 0; }
+.feat-card {
+background: linear-gradient(168deg, var(--surface-2) 0%, var(--surface) 62%);
+border: 1px solid var(--line); border-radius: var(--radius);
+padding: 24px; display: flex; flex-direction: column; gap: 10px;
+box-shadow: var(--shadow-sm), inset 0 1px 0 var(--hi);
+position: relative;
+transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.feat-card::before {
+content: ""; position: absolute; top: 0; left: 22px; right: 22px; height: 1px;
+background: linear-gradient(90deg, transparent, var(--line-gold), transparent);
+pointer-events: none;
+}
+.feat-card:hover { transform: translateY(-5px); box-shadow: var(--shadow), var(--glow-gold); border-color: var(--line-gold); }
+.feat-card h3 { font-size: 1.22rem; font-weight: 700; }
+.feat-card p { color: var(--ink-soft); font-size: .97rem; }
+.feat-card .since { font-size: .85rem; font-weight: 700; color: var(--ok); }
+.feat-card .pay { padding-top: 12px; border-top: 1px dashed var(--line); font-size: .92rem; color: var(--ink); }
+.feat-card .pay strong { color: var(--gold-deep); }
+.feat-card .card-actions { margin-top: auto; padding-top: 6px; }
+.feat-meta {
+padding-top: 12px; border-top: 1px dashed var(--line);
+display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+}
+.feat-deadline { font-size: .88rem; color: var(--ink-soft); }
+.feat-deadline strong { color: var(--ink); font-family: "Sora", sans-serif; }
+.feat-more {
+font-family: "Sora", sans-serif; font-weight: 700; font-size: .9rem; text-decoration: none;
+display: inline-flex; align-items: center; min-height: 40px; padding: 9px 6px;
+}
+.feat-more:hover { text-decoration: underline; }
+.feat-card.featured { border: 1.5px solid var(--gold); box-shadow: var(--shadow-sm), 0 0 44px -14px rgba(227, 179, 65, .45); }
+@media (min-width: 720px) {
+.feat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1020px) {
+.feat-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.feat-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+</style>
   </head>
   <body>
 <div class="nav">
@@ -963,24 +1211,7 @@ html { scroll-behavior: auto; }
           <svg class="icon-moon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
       </div>
-      <div class="menu-panel" id="menuPanel">
-        <div class="menu-panel-inner">
-          <nav class="menu-links" aria-label="Sections">
-            <a href="../" data-nav="top">Home</a>
-            <a href="../earning-sites/" data-nav="sites">Earning Sites</a>
-            <a href="../live-prices/" data-nav="prices">Live Prices</a>
-            <a href="../airdrops/" data-nav="airdrops">Airdrops</a>
-            <a href="../gift-codes/" data-nav="gift-codes">Gift Codes</a>
-            <a href="../tools/" data-nav="tools">Tools</a>
-            <a href="../exchanges/" data-nav="exchanges" aria-current="page">Exchanges</a>
-            <a href="../news/" data-nav="news">News</a>
-            <a href="../latest-post/" data-nav="latest-post">Latest Post</a>
-            <a href="../faq/" data-nav="faq">FAQ</a>
-            <a href="../about/" data-nav="about">About</a>
-            <a href="../contact/" data-nav="contact">Contact</a>
-          </nav>
-        </div>
-      </div>
+      
     </div>
 
     
@@ -990,12 +1221,13 @@ html { scroll-behavior: auto; }
 <section id="exchanges">
         <div class="wrap">
           <div class="sec-head">
+<span class="sec-kicker">Exchange Directory</span>
             <h1>Crypto Exchange Guides — Accounts, Tasks, Codes &amp; Safety</h1>
             <p>New to crypto exchanges? Start here. For every exchange below you get a plain-English profile: what the exchange is known for, how to create an account step by step, where to find its sign-up tasks and rewards, its gift codes, and the safety rules that keep your money yours. We cover the world's biggest exchanges first and add smaller ones regularly — always check the exchange's own app for the newest tasks, because offers change often. Profiles last updated December 9, 2026.</p>
           </div>
           <div class="ex-grid">
             <article class="card exchange-card">
-              <h3>Binance</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BI</span><h3>Binance</h3></div>
               <p class="ex-known"><strong>Known for:</strong> The world's largest crypto exchange by trading volume, with a huge coin selection, P2P trading and a big rewards ecosystem built around BNB.</p>
               <p class="ex-founded">Founded: 2017</p>
               <h4>How to create an account</h4>
@@ -1011,11 +1243,11 @@ html { scroll-behavior: auto; }
               <p><strong>October 2026 — the largest crypto theft on record:</strong> on 29 October 2026 attackers drained about <strong>$6.3 billion</strong> from Binance hot wallets across multiple blockchains. The FBI attributed the theft to North Korea&rsquo;s TraderTraitor group. Binance suspended withdrawals, then restored them in phases from 1 November; on <strong>26 November 2026</strong> it announced the withdrawal suspension was <strong>fully lifted</strong>. Binance set aside more than <strong>$6.34 billion</strong> of company money and says it fully covered customer losses; about <strong>$2.8 billion</strong> of stolen assets were frozen with partners. Co-CEO Richard Teng apologised on 2 December 2026. The SAFU safety fund now holds about <strong>$500 million in USDC</strong> — half its $1 billion target — with no date given for topping it back up. Withdrawals are working normally, but scammers are still using the hack as bait in phishing messages — Binance will never ask you to send funds or share a recovery phrase. Sources: <a href="https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack" target="_blank" rel="noopener">CoinDesk (26 Nov 2026)</a>; <a href="https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack" target="_blank" rel="noopener">Cointelegraph</a>; <a href="https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open" target="_blank" rel="noopener">CoinDesk (2 Dec 2026)</a>.</p>
               <p class="ex-safety">Stay safe: only use the official site or app linked here — lookalike sites steal accounts. Never share your password or 2FA codes, and remember: a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.binance.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.binance.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Coinbase</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">CO</span><h3>Coinbase</h3></div>
               <p class="ex-known"><strong>Known for:</strong> The biggest US exchange — publicly listed, beginner-friendly and strongly regulated, often the first exchange newcomers try.</p>
               <p class="ex-founded">Founded: 2012</p>
               <h4>How to create an account</h4>
@@ -1030,11 +1262,11 @@ html { scroll-behavior: auto; }
               <p>Coinbase sometimes runs learning rewards (short lessons that pay a little crypto) and quests inside the app. Availability depends on your country — open the app and check its rewards/quests area for anything running now.</p>
               <p class="ex-safety">Stay safe: only use the official site or app linked here — lookalike sites steal accounts. Never share your password or 2FA codes, and remember: a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.coinbase.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.coinbase.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>OKX</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">OK</span><h3>OKX</h3></div>
               <p class="ex-known"><strong>Known for:</strong> Advanced trading tools plus one of the most popular built-in Web3 wallets.</p>
               <p class="ex-founded">Founded: 2017</p>
               <h4>How to create an account</h4>
@@ -1049,11 +1281,11 @@ html { scroll-behavior: auto; }
               <p>OKX shows new-user tasks and campaigns in its in-app rewards area, and runs regular trading and learn campaigns. Check the rewards centre in the OKX app — the tasks and prizes change often.</p>
               <p class="ex-safety">Stay safe: only use the official site or app linked here — lookalike sites steal accounts. Never share your password or 2FA codes, and remember: a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.okx.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.okx.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Bybit</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BY</span><h3>Bybit</h3></div>
               <p class="ex-known"><strong>Known for:</strong> Best known for derivatives and perpetual futures trading, with a large spot market alongside.</p>
               <p class="ex-founded">Founded: 2018</p>
               <h4>How to create an account</h4>
@@ -1068,11 +1300,11 @@ html { scroll-behavior: auto; }
               <p>Bybit's Rewards Hub gives new users deposit and trading tasks to complete. The exact tasks and rewards change regularly — see the Rewards Hub in the Bybit app before you start.</p>
               <p class="ex-safety">Stay safe: only use the official site or app linked here — lookalike sites steal accounts. Never share your password or 2FA codes, and remember: a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.bybit.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.bybit.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>KuCoin</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">KU</span><h3>KuCoin</h3></div>
               <p class="ex-known"><strong>Known for:</strong> Nicknamed 'the People's Exchange' — a very large altcoin selection and free built-in trading bots.</p>
               <p class="ex-founded">Founded: 2017</p>
               <h4>How to create an account</h4>
@@ -1087,11 +1319,11 @@ html { scroll-behavior: auto; }
               <p>KuCoin runs welcome tasks for new users and a rewards centre inside the app, plus regular events. Check the rewards area in the app for the current list — offers change often.</p>
               <p class="ex-safety">Stay safe: only use the official site or app linked here — lookalike sites steal accounts. Never share your password or 2FA codes, and remember: a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.kucoin.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.kucoin.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>MEXC</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">ME</span><h3>MEXC</h3></div>
               <p class="ex-known"><strong>Known for:</strong> Famous for listing new and small altcoins very early, with low trading fees.</p>
               <p class="ex-founded">Founded: 2018</p>
               <h4>How to create an account</h4>
@@ -1106,11 +1338,11 @@ html { scroll-behavior: auto; }
               <p>MEXC has a new-user task centre with beginner tasks, and runs frequent events and airdrop-style campaigns. Open the task centre in the MEXC app to see what is available — tasks change often.</p>
               <p class="ex-safety">Stay safe: only use the official site or app linked here — lookalike sites steal accounts. Never share your password or 2FA codes, and remember: a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.mexc.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.mexc.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Gate.io</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">GA</span><h3>Gate.io</h3></div>
               <p class="ex-known"><strong>Known for:</strong> One of the oldest exchanges still running, with thousands of listed tokens.</p>
               <p class="ex-founded">Founded: 2013</p>
               <h4>How to create an account</h4>
@@ -1125,11 +1357,11 @@ html { scroll-behavior: auto; }
               <p>Gate.io runs tasks, its Startup launch area and regular campaigns inside the app. Check the rewards/tasks area in the Gate.io app for what is running — offers change often.</p>
               <p class="ex-safety">Stay safe: only use the official site or app linked here — lookalike sites steal accounts. Never share your password or 2FA codes, and remember: a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.gate.io" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.gate.io" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Bitget</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BI</span><h3>Bitget</h3></div>
               <p class="ex-known"><strong>Known for:</strong> Best known for copy trading — following experienced traders automatically — alongside a large futures market.</p>
               <p class="ex-founded">Founded: 2018</p>
               <h4>How to create an account</h4>
@@ -1144,11 +1376,11 @@ html { scroll-behavior: auto; }
               <p>Bitget has a rewards centre with beginner tasks for new users inside the app. The tasks and rewards change regularly — check the rewards centre before you begin.</p>
               <p class="ex-safety">Stay safe: only use the official site or app linked here — lookalike sites steal accounts. Never share your password or 2FA codes, and remember: a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.bitget.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.bitget.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>BingX</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BI</span><h3>BingX</h3></div>
               <p class="ex-known"><strong>Known for:</strong> A social-trading exchange built around copy trading, designed to be easy for beginners.</p>
               <p class="ex-founded">Founded: 2018</p>
               <h4>How to create an account</h4>
@@ -1163,11 +1395,11 @@ html { scroll-behavior: auto; }
               <p>BingX shows new-user rewards and tasks in its in-app welfare/rewards centre. Check there for the current offers — they change often.</p>
               <p class="ex-safety">Stay safe: only use the official site or app linked here — lookalike sites steal accounts. Never share your password or 2FA codes, and remember: a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.bingx.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.bingx.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Kraken</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">KR</span><h3>Kraken</h3></div>
               <p class="ex-known"><strong>Known for:</strong> One of the oldest exchanges in the world, known for security and for pioneering proof of reserves.</p>
               <p class="ex-founded">Founded: 2011</p>
               <h4>How to create an account</h4>
@@ -1182,11 +1414,11 @@ html { scroll-behavior: auto; }
               <p>Kraken runs fewer promotions than most exchanges and focuses on security and support. Check the Kraken website or app for any current offers before assuming a bonus exists.</p>
               <p class="ex-safety">Stay safe: only use the official site or app linked here — lookalike sites steal accounts. Never share your password or 2FA codes, and remember: a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.kraken.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.kraken.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>HTX (formerly Huobi)</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">HT</span><h3>HTX (formerly Huobi)</h3></div>
               <p class="ex-known"><strong>Known for:</strong> One of the oldest big exchanges — founded as Huobi, rebranded to HTX in September 2023. Serves 100+ countries with 400+ coins listed; native token $HTX. Headquartered in the Seychelles, with offices in Hong Kong, South Korea, Japan and the US.</p>
               <p class="ex-founded">Founded: 2013 in Beijing, China, by Leon Li (as Huobi / Huobi Global)</p>
               <h4>How to create an account</h4>
@@ -1205,11 +1437,11 @@ html { scroll-behavior: auto; }
               <p><strong>Regulation is weak — a real warning:</strong> HTX has no MiCA or UK authorisation; it has been on the UK FCA Warning List since 8 October 2023; UK sanctions were imposed on Huobi Global S.A. on 26 May 2026; an EU transaction ban applies from August 2026; and HTX blocked the entire EU from 1 July 2026 rather than seek MiCA authorisation. Restricted countries include mainland China, the US, Cuba, Iran, North Korea, Sudan, Syria, Venezuela, Hong Kong, the UK, Singapore, Myanmar, Russia, Crimea/Donetsk/Luhansk/Kherson/Zaporizhzhia/Sevastopol, and all EU member states. Afghanistan is not named on that list — but check availability in the app before signing up.</p>
               <p class="ex-safety">Incident history: about 5,000 ETH (about $8M) was stolen in September 2023; about 95% was recovered by negotiation, a 5% white-hat bounty was paid, and no user losses were reported. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.htx.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.htx.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Crypto.com Exchange</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">CE</span><h3>Crypto.com Exchange</h3></div>
               <p class="ex-known"><strong>Known for:</strong> The order-book exchange of the Crypto.com group, which also offers the mobile App, a Visa card, Earn/staking, a DeFi wallet and an NFT marketplace. The group claims 150 million users in 90 countries and lists 350+ cryptocurrencies; native token CRO (Cronos).</p>
               <p class="ex-founded">Founded: the group on 30 June 2016 in Hong Kong as Monaco (renamed Crypto.com in 2018; founders Kris Marszalek, Bobby Bao, Gary Or and Rafael Melo; headquarters now Singapore). The Exchange itself opened to the public in December 2019.</p>
               <h4>How to create an account</h4>
@@ -1231,7 +1463,7 @@ html { scroll-behavior: auto; }
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Bitstamp (Bitstamp by Robinhood)</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BI</span><h3>Bitstamp (Bitstamp by Robinhood)</h3></div>
               <p class="ex-known"><strong>Known for:</strong> One of the oldest crypto exchanges still operating — spot trading of 80–100+ cryptocurrencies against USD, EUR and GBP, with a mobile app (Basic and Pro modes), staking and lending through Bitstamp Earn, perpetual futures for eligible EU customers, and institutional services and APIs. Now owned by Robinhood, but it continues as a separate brand. Bitstamp does not pay in the &ldquo;free faucet&rdquo; sense — there is no free-earning programme here.</p>
               <p class="ex-founded">Founded: 2011 in Slovenia by Nejc Kodrič and Damijan Merlak. Legal base: Luxembourg (Bitstamp Europe S.A.); London address 5 New Street Square, London EC4A 3TW, UK. Acquired by Robinhood Markets, Inc. — completed 2 June 2025 for about $200 million in cash.</p>
               <h4>How to create an account</h4>
@@ -1253,11 +1485,11 @@ html { scroll-behavior: auto; }
               <p><strong>Country restrictions:</strong> the published restricted list is narrow — Russia, the occupied Ukrainian regions, China, North Korea, Iran, Syria, Cuba and Sudan, plus Canada and the US states of Hawaii and Nevada. Afghanistan is not on Bitstamp's published restricted list, but availability is not confirmed — check the country list during sign-up before registering.</p>
               <p class="ex-safety">Incident history: in January 2015, hackers stole just under 19,000 BTC (about $5 million at the time) from Bitstamp's hot wallet after a phishing attack on employees. Bitstamp suspended service, rebuilt its systems, resumed on 9 January 2015, and honoured all customer balances in full from cold storage; no comparable breach has been reported since. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.bitstamp.net/" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.bitstamp.net/" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Gemini</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">GE</span><h3>Gemini</h3></div>
               <p class="ex-known"><strong>Known for:</strong> A US exchange built around regulation and custody — spot trading of 80–100+ cryptocurrencies, staking, custody for institutions, its own US-dollar stablecoin Gemini Dollar (GUSD), a crypto-rewards credit card with no annual fee, ActiveTrader for advanced traders, and tokenised US stocks and prediction markets in the US. Note: Gemini the exchange is not the same as Google's Gemini AI assistant. Gemini does not pay in the &ldquo;free faucet&rdquo; sense — its rewards are one-off referral bonuses for funded, verified traders.</p>
               <p class="ex-founded">Founded: 2014 by Cameron and Tyler Winklevoss; headquarters New York, United States. Listed on Nasdaq since 12 September 2025 under the ticker GEMI — the IPO was priced at $28 per share, raising about $425 million at a valuation of about $3.3 billion; the Winklevoss twins kept about 94.5% of the voting power.</p>
               <h4>How to create an account</h4>
@@ -1279,11 +1511,11 @@ html { scroll-behavior: auto; }
               <p><strong>Country restrictions:</strong> Gemini now serves only about 50 countries, concentrated in the Americas plus Singapore, Israel, Turkey, Egypt, Ghana and South Africa. Afghanistan is NOT on Gemini's availability list, so people in Afghanistan cannot open a Gemini account.</p>
               <p class="ex-safety">Past incident, stated honestly: Gemini's Earn lending programme (launched February 2021, lending customer crypto to Genesis Global Capital) froze in November 2022 when Genesis defaulted on about $1 billion of Earn loans; over 200,000 Earn customers could not access their crypto, and Genesis filed for bankruptcy in January 2023. In a settlement with the NYDFS on 28 February 2024, Gemini committed to return at least $1.1 billion to Earn customers, contributed $40 million to the Genesis bankruptcy, and paid a $37 million fine. Earn users were repaid their crypto in kind by mid-2024, and the Earn programme is now closed. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.gemini.com/" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.gemini.com/" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Phemex</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">PH</span><h3>Phemex</h3></div>
               <p class="ex-known">Phemex is a Singapore-based exchange founded in November 2019 by former Morgan Stanley executives (founder Jack Tao; CEO Federico Variola since March 2023). It has more than 10 million registered users and lists 480+ cryptocurrencies across 600+ trading pairs. It offers spot trading and perpetual futures with low fees, copy trading, trading bots, staking, P2P and prediction markets.</p>
               <h4>Account creation</h4>
               <ol class="ex-steps">
@@ -1303,11 +1535,11 @@ html { scroll-behavior: auto; }
               <p><strong>Important: Phemex does NOT serve Afghanistan</strong> — Afghanistan is named in the exchange's own Terms of Use, §1.26 &ldquo;Restricted Territories&rdquo; (updated 10 July 2025), and Afghan residents cannot open an account. Fiat deposits are also blocked for Afghanistan.</p>
               <p class="ex-safety">Past incident, stated honestly: on 23 January 2025 Phemex's hot wallets were hacked for an estimated $69–85 million across 13–16 chains. Cold wallets were untouched. Withdrawals resumed in stages on 24–26 January 2025 and fully in February 2025. Phemex promised a compensation plan; no public final account of how it was applied has been found. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://phemex.com/" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://phemex.com/" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Bitfinex</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BI</span><h3>Bitfinex</h3></div>
               <p class="ex-known">Bitfinex is one of the oldest crypto exchanges still operating, founded in 2012 in Hong Kong by Giancarlo Devasini and Raphael Nicolle. Its operator is iFinex Inc. (also the parent of Tether/USDT), registered in the British Virgin Islands, and its CEO is Paolo Ardoino. It lists 170+ cryptocurrencies, 250+ spot pairs and 60+ perpetual contracts, and serves 150+ countries (the US is excluded). It offers spot, margin trading (up to 10x), perpetual derivatives, a peer-to-peer margin funding market where you can lend crypto to earn interest, OTC, tokenised securities and Bitfinex Borrow. Its native token is UNUS SED LEO (LEO).</p>
               <h4>Account creation</h4>
               <ol class="ex-steps">
@@ -1325,11 +1557,11 @@ html { scroll-behavior: auto; }
               <p><strong>Country note:</strong> Afghanistan is NOT on Bitfinex's prohibited-countries list, but fiat deposits and withdrawals are blocked for Afghanistan through its banking partner OpenPayd, and fiat wires need Full verification with a $10,000 minimum — so Afghan users could only use crypto deposits. Check eligibility at sign-up.</p>
               <p class="ex-safety">Past incident, stated honestly: on 2 August 2016 Bitfinex was hacked for about 119,756 BTC (around $72 million at the time). Every account took a 36.067% haircut and received BFX tokens ($1 each); all BFX tokens were redeemed at par within 8 months or converted to iFinex equity. In February 2022 US authorities seized more than 94,000 BTC (about $3.6 billion) from the hack, and the thief pleaded guilty in August 2023 and was sentenced to 5 years in November 2024. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.bitfinex.com/" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.bitfinex.com/" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>LBank</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">LB</span><h3>LBank</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> LBank's official User Service Agreement (dated 18 November 2026) states: &ldquo;This Platform does not accept registration or investment from individuals in the following countries or regions: Iran, North Korea, Myanmar, <strong>Afghanistan</strong>, Bangladesh, Egypt, Mainland China, the United States, Hong Kong, Uruguay, Canada, Pakistan, Crimea, Cuba, Donetsk, Luhansk, Central African Republic, Sudan and Darfur, Syria, India, United Arab Emirates.&rdquo; People in Afghanistan <strong>cannot open an LBank account</strong>, and funds sent there would not be protected. This profile is information only, for readers abroad.</p>
               <p class="ex-known"><strong>Known for:</strong> Very fast listings of new and meme coins — 800+ cryptocurrencies, 1,000+ spot pairs and 600+ futures pairs, with 25 million+ registered users in 160+ countries and about $10.5B in daily trading volume (the exchange's own About-page claim). Operated by LBK Blockchain Co., Limited (British Virgin Islands).</p>
               <p class="ex-founded">Founded: 2015 (platform launched September 2017) by Eric He and Allen Wei — Allen Wei is CEO</p>
@@ -1349,11 +1581,11 @@ html { scroll-behavior: auto; }
               <p><strong>Regulation is thin:</strong> LBank holds only anti-money-laundering registrations — Canada FINTRAC MSB M22603388 (expires 3 October 2027) and US FinCEN MSB 31000328501557. These are <strong>not</strong> exchange operating licences. Japan's FSA warned LBank on 14 June 2024 over unregistered services to Japanese residents, and the Ontario Securities Commission warned on 27 August 2025.</p>
               <p class="ex-safety">Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://lbank.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://lbank.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>WhiteBIT</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">WH</span><h3>WhiteBIT</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> WhiteBIT's Help Center (&ldquo;How to sign up on WhiteBIT&rdquo;) states: &ldquo;Currently, we do not accept identity documents from citizens or residents of the following countries and territories: <strong>Afghanistan</strong>, …&rdquo; — and the same list appears in its AML Policy; Afghanistan is also blocked when you select your country of legal residence at sign-up. People in Afghanistan <strong>cannot register or verify</strong> on WhiteBIT. This profile is information only, for readers abroad.</p>
               <p class="ex-known"><strong>Known for:</strong> One of Europe's larger exchanges — 8 million+ users, 330+ listed coins, 780+ trading pairs and 9 fiat currencies. Part of W Group (Whitepay, Whitechain, the WBT token and WhitePool). Note: WhiteBIT has <strong>no copy trading</strong>.</p>
               <p class="ex-founded">Founded: 2018 in Ukraine by Volodymyr Nosov; now headquartered in Zug, Switzerland, with its EU arm WB-Shield Innovations GmbH in Vienna, Austria</p>
@@ -1373,11 +1605,11 @@ html { scroll-behavior: auto; }
               <p><strong>Security record:</strong> no publicly reported hack was found (that is not a guarantee); 96% of assets are held in cold wallets. A Hacken proof-of-reserves report from November 2024 showed 238% total collateral (BTC 507%, ETH 269%, USDT 108%) — but that is the latest published report and it is two years old. <strong>Regulation:</strong> WhiteBIT EU holds a MiCA licence authorised by Austria's FMA on 18–19 June 2026, passported across the EEA (30 countries, excluding Malta), and a whitebit.eu platform is being prepared for EEA users. WhiteBIT also holds VASP registrations in Lithuania, Spain, Poland, Czech Republic, Bulgaria, Italy, Kazakhstan, Turkey, Georgia, Croatia, Australia and Switzerland.</p>
               <p class="ex-safety">Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://whitebit.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://whitebit.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Deribit</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">DE</span><h3>Deribit</h3></div>
               <p class="ex-known"><strong>Known for:</strong> The world's largest crypto options venue by volume and open interest — a professional derivatives exchange, now owned by Coinbase. <strong>Read this first: Deribit is NOT a free-earning site.</strong> There are no tasks, no sign-up bonus and no easy earnings here — it is high-risk leveraged trading for experienced traders, and most beginners lose money on options and futures.</p>
               <p class="ex-founded">Founded: 2016 in Amsterdam, Netherlands, by brothers John Jansen and Marius Jansen (John was a former options market maker). Headquarters now Dubai, UAE (since 2024; operated as Deribit FZE, with global activities migrated to Deribit FZE from 1 January 2025). CEO: Luuk Strijers (since April 2024). Acquired by Coinbase — announced 8 May 2025, closed 14 August 2025, for about $2.9 billion ($700M cash + 11M Coinbase shares). Deribit keeps its own name and website and is now the derivatives engine of Coinbase's &ldquo;Coinbase Global Exchange&rdquo;; integration completed 1 October 2026 (Coinbase International Exchange perpetuals migrated onto Deribit, and about 90% of client assets had moved to Coinbase custody by late August 2026). Parent Coinbase Global, Inc. is Nasdaq-listed.</p>
               <h4>How to create an account</h4>
@@ -1400,11 +1632,11 @@ html { scroll-behavior: auto; }
               <p><strong>Afghanistan note:</strong> Afghanistan is NOT on Deribit's official <a href="https://support.deribit.com/hc/en-us/articles/25944487427741-Restricted-Jurisdictions" target="_blank" rel="noopener">restricted-jurisdictions list</a> (which covers Belarus, Canada, Central African Republic, Congo, Cuba, Guam, Iran, Iraq, Japan, North Korea, Libya, Myanmar, Panama (retail spot only), Puerto Rico, Russia, American Samoa, Somalia, South Sudan, Sudan, Syria, Ukraine (sanctioned regions only), UAE (retail spot only), UK (retail not allowed), US, US Virgin Islands and Yemen). But absence from the list does NOT guarantee an Afghan resident can open and use an account — sign-up may route to Coinbase onboarding depending on your country, and eligibility is only confirmed at sign-up/KYC. Deribit is not confirmed available in Afghanistan.</p>
               <p class="ex-safety">Past incident, stated honestly: on 1 November 2022 Deribit's hot wallet was compromised and about $28 million was stolen (BTC, ETH, USDC). No client funds were lost (99% of assets were in cold storage), the loss was covered from company reserves, the hot-wallet setup moved to Fireblocks, and all withdrawals now need manual confirmation. No other hack was found in the last 24 months. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://deribit.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://deribit.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Upbit</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">UP</span><h3>Upbit</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Upbit is <strong>NOT available to Afghan residents</strong> — and this is effectively impossible, not just unconfirmed. A full Upbit Korea account requires South Korean residency, a Korean mobile number in your own name, a Korean ID (or Alien Registration Card) and a real-name K Bank account. There is no Afghanistan-specific statement because the exchange is built for Korean residents only. This profile is information only, for readers abroad.</p>
               <p class="ex-known"><strong>Known for:</strong> South Korea's dominant spot exchange — KRW, BTC and USDT markets only. <strong>Read this first: Upbit is NOT a free-earning site.</strong> There is no standing sign-up bonus and no referral programme — it is a regulated spot exchange for Korean residents.</p>
               <p class="ex-founded">Launched: October 2017. Operator: Dunamu Inc. (founded 3 April 2012 by Song Chi-hyung, chairman, and Kim Hyoung-nyon). Current CEO: Oh Kyoung-suk. Headquarters: Seoul, South Korea. A share exchange agreed on 26 November 2025 would make Dunamu a wholly owned subsidiary of Naver Financial (Naver Corp's fintech arm) at about $10–11.2 billion — it has NOT closed: completion was delayed from 30 June 2026 to 30 September, then 31 December 2026, and now to 31 March 2027, pending Korea Fair Trade Commission review.</p>
@@ -1424,11 +1656,11 @@ html { scroll-behavior: auto; }
               <p><strong>Proof of reserves:</strong> there is NO standard third-party proof-of-reserves audit. Upbit publishes a daily self-computed reconciliation page showing, per asset, the ratio of coins in its wallets versus coins owed to members (for example, 22 October 2026: BTC 100.0%, ETH 100.1%, USDT 102.3%). An external accounting firm has run agreed-upon procedures over reserves quarterly since 2018, most recently about 103.27%. These figures cover assets only — not liabilities or solvency — and are not a full audit.</p>
               <p class="ex-safety">Past incidents, stated honestly: on 27 November 2019, 342,000 ETH (about $49.3M at the time) was stolen from Upbit's Ethereum hot wallet; Upbit covered the loss itself, and in November 2024 South Korean police attributed the theft to North Korea's Lazarus and Andariel groups — only 4.8 BTC was ever recovered. On 27 November 2025, exactly six years later, about ₩54 billion (about $36–37M) in Solana-network tokens was drained from a hot wallet in 54 minutes; Upbit suspended deposits and withdrawals, froze about $8M of LAYER tokens, and pledged to cover the full loss from its own assets. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://upbit.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://upbit.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Poloniex</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">PO</span><h3>Poloniex</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Poloniex is <strong>CONFIRMED RESTRICTED</strong> for Afghanistan — Afghanistan is explicitly on Poloniex's &ldquo;Restricted Territory&rdquo; / prohibited-countries list. <strong>Afghan residents cannot use Poloniex.</strong> This profile is information only, for readers abroad.</p>
               <p class="ex-known"><strong>Known for:</strong> One of the oldest crypto exchanges still running, founded in the US in 2014 and controlled by Tron founder Justin Sun's investor group since 2019. <strong>Read this first: Poloniex is NOT a free-earning site.</strong> Its welcome tasks pay small, variable amounts — it is a trading exchange, and trading can lose you money.</p>
               <p class="ex-founded">Founded: January 2014 in the United States by Tristan D'Agosta. Acquired by Circle Internet Financial in 2018 for about $400 million; spun out in October/November 2019 to Polo Digital Assets, Ltd. (Seychelles), backed by investors linked to Justin Sun, who has controlled it since. <strong>The legal entity is murky:</strong> Poloniex's own user agreement (last revised 1 April 2026) does NOT name the operating company — it says services come from &ldquo;the relevant Polo group entity&rdquo; for the user's country and is governed by the laws of Panama. On 25 March 2026 the Seychelles FSA warned that Polo Digital Assets Ltd never held authorisation under the Seychelles VASP Act 2024 and was dissolved on 1 January 2022 — treat any &ldquo;Seychelles-regulated&rdquo; claim as false. Scale today: about 139+ cryptocurrencies, about 840 markets, 24h spot volume about $692–740M, and on-chain reserves about $2.21–2.22B (DefiLlama, 28 November 2026).</p>
@@ -1450,11 +1682,11 @@ html { scroll-behavior: auto; }
               <p><strong>Proof of reserves:</strong> Yes — monthly Merkle-tree proof of reserves, and users can verify their own balance in the tree. The 1 October 2026 snapshot showed a total reserve ratio of 100.47% (BTC 100.1%, ETH 100.6%, USDT 100.3%, TRX 100.8%, XRP 104.6%, SOL 102.5%), and a November 2026 report (published about 23 November 2026) again confirmed 100%+ ratios on all listed assets. In April 2026 Poloniex announced a $100 million User Protection Fund. Note honestly: the Merkle proofs have no named outside attestor, and the Protection Fund's trigger conditions have not been spelled out.</p>
               <p class="ex-safety">Past incidents, stated honestly: on 4 March 2014 a withdrawal-code bug let an attacker drain 97 BTC (12.3% of Poloniex's BTC, about $50,000–67,500); the owner took responsibility, balances were temporarily cut by 12.3%, and the loss was repaid from fees. On 10 November 2023 the hot-wallet private keys were compromised and about $126 million was drained across Ethereum, Tron and Bitcoin; Justin Sun pledged full reimbursement, deposits and withdrawals resumed in phases from 30 November 2023, and users were reported made whole. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://poloniex.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://poloniex.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>XT.com</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">XT</span><h3>XT.com</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan note — not confirmed:</strong> Afghanistan is <strong>not named</strong> on the restricted lists verified on November 29, 2026 (the US, Canada, mainland China and Singapore are excluded), but XT’s own full restricted-countries list could not be confirmed. <strong>Not confirmed — check before signing up.</strong></p>
               <p class="ex-known"><strong>Known for:</strong> Very wide altcoin listings and early-stage tokens — spot, futures (up to 125x), margin, copy trading, trading bots, Launchpad, Earn, loans and P2P/OTC, plus its own XT token and XT Smart Chain. <strong>Read this first: XT.com is NOT a free-earning site.</strong> It is a trading exchange, and trading can lose you money.</p>
               <p class="ex-founded">Founded: 2018, by Weber Woo; current CEO Albin Warin. Registered in Seychelles; XT stated in 2023 that its headquarters is in Dubai. Scale today: about 479 spot coins, 1,304 markets in total, and 24h spot volume of about $550–590 million. <strong>The operating company is named inconsistently:</strong> a Quebec regulator decision names “XT.COM Exchange and BZ Limited” (Hong Kong), DefiLlama names Fibtc Ltd, and XT’s current terms name no operating entity at all.</p>
@@ -1475,11 +1707,11 @@ html { scroll-behavior: auto; }
               <p><strong>Proof of reserves:</strong> XT publishes a Merkle-tree proof-of-reserves page; the latest snapshot (October 7, 2026) showed BTC 112.67%, ETH 111.19%, USDT 112.73% and USDC 110.43%. Only 4 assets are covered, no third-party auditor is named, and snapshots are irregular.</p>
               <p class="ex-safety">Past incidents, stated honestly: on November 28, 2024, about $1.7 million was stolen from an XT platform hot wallet (PeckShield estimate; XT’s own post-mortem says about $1M USDT across 12 coins), swapped to 461.58 ETH. Withdrawals were paused for about a day. XT said the funds were its own reserves, not user funds, and that it holds reserves of 1.5x user assets. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.xt.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.xt.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Bitrue</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BI</span><h3>Bitrue</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan note — restricted for some services, unconfirmed for general spot trading:</strong> Bitrue’s own support pages explicitly list <strong>Afghanistan among the excluded regions for its TradFi/stock-token services and for token sales</strong>. For general spot trading, its terms bar the US, Canada, mainland China, Hong Kong, India, Singapore, the EEA and OFAC-sanctioned countries — Afghanistan is not named there, so <strong>general access is NOT confirmed</strong>.</p>
               <p class="ex-known"><strong>Known for:</strong> An XRP-friendly exchange with many XRP trading pairs, plus Power Piggy earn products, staking/lending, Launchpool, copy trading and (new in 2026) an AI trading bot. It claims 40M+ users. <strong>Read this first: Bitrue is NOT a free-earning site.</strong> It is a trading exchange, and trading can lose you money.</p>
               <p class="ex-founded">Founded: July 2018, in Singapore. Founder/CEO Curis Wang. Scale today: 700+ cryptocurrencies, 1,000+ trading pairs, and 24h spot volume of about $193 million. The operator named in its Terms of Use (amended June 15, 2025) is straLink Innovations Technologies Limitada, registered in Costa Rica. Bitrue also cites a Lithuanian VASP registration (2024) — that is an AML filing, not a MiCA licence.</p>
@@ -1500,11 +1732,11 @@ html { scroll-behavior: auto; }
               <p><strong>Proof of reserves: NONE published.</strong> Bitrue promised an audited proof of reserves in November 2022 — as of checks on October 29, 2026, no report exists on its website. Treat with caution: one November 2026 review flagged that Bitrue claims a 25M XRP insurance fund while its disclosed multisig wallet held about 9.5M XRP — a single-source claim.</p>
               <p class="ex-safety">Past incidents, stated honestly: on June 27, 2019, 9.3M XRP + 2.5M ADA (about $4.2–4.5M) was stolen through a hot-wallet/risk-review flaw; affected users were reimbursed. On April 14, 2023 (07:18 UTC), about $23M was stolen from a hot wallet (ETH, QNT, GALA, SHIB, HOT, MATIC); the wallet held under 5% of funds, withdrawals were suspended until April 18, 2023, and Bitrue pledged full compensation to affected users. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.bitrue.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.bitrue.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Bitvavo</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BI</span><h3>Bitvavo</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Bitvavo is <strong>NOT available in Afghanistan</strong>. Bitvavo only serves residents of the SEPA zone / EEA (about 25–29 countries) plus the UK; its own help centre says &ldquo;You must reside in one of the supported countries to create an account&rdquo; and &ldquo;It is not possible to create an account from countries outside this region&rdquo;, and Afghanistan is on its restricted list. This profile is information only, for readers abroad. <strong>Read this first: Bitvavo is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> A centralised, euro-focused spot exchange — the largest EUR spot exchange by volume (The Block / Kaiko Research, 2026). About <strong>421 coins and 431 trading pairs</strong> (CoinGecko, November 2026); most pairs are quoted in EUR, some in USDC. No futures or options; margin trading is offered. 24h volume is about <strong>$100–200M a day</strong> (CoinGecko, late November 2026). CoinGecko Trust Score <strong>9/10</strong>, and over <strong>2 million customers</strong> claimed (2026).</p>
               <p class="ex-founded">Founded: 2018 in Amsterdam, Netherlands, by Tim Baardse, Jelle de Boer and Mark Nuvelstijn. Company: Bitvavo B.V., Keizersgracht 281, 1016 ED Amsterdam, Netherlands. In July 2025 co-founder/CEO Mark Nuvelstijn stepped down; CFO Johan van Olffen became interim CEO.</p>
@@ -1525,11 +1757,11 @@ html { scroll-behavior: auto; }
               <p><strong>⚠ Warning:</strong> staking and lending (Earn) products are explicitly <strong>OUTSIDE MiCA protection</strong> — the 2022 Genesis episode below is the proof of why that matters.</p>
               <p class="ex-safety">Safety history, stated honestly: there is <strong>NO hack of customer funds on record</strong>. One serious incident: in December 2022 about <strong>€280M</strong> Bitvavo had placed with Genesis (DCG&rsquo;s lending arm) was frozen when Genesis halted withdrawals after the FTX collapse; Bitvavo publicly guaranteed the full amount from its own resources, withdrawals stayed open, no customer lost money, and it later reached an agreement to recover most of the claim. Also, in September 2022 a misconfiguration briefly exposed the personal data of 8 users (about 15 minutes, no funds affected, reported to the Dutch data authority). Sources: Bitvavo official help centre (sign-up steps updated 28 November 2026), CoinGecko, The Block/Kaiko, Wikipedia. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://bitvavo.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://bitvavo.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Coincheck</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">CO</span><h3>Coincheck</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Coincheck is <strong>NOT available in Afghanistan — Japan residents only</strong>. Accounts are for people living in Japan, aged 18–74 (help centre, updated 6 August 2026); the signup form is served worldwide but the refusal comes at identity verification, and the app is only offered in Japan and cannot be downloaded from overseas. Foreign nationals living in Japan with a residence card CAN open an account; a Japanese national living abroad cannot. This profile is information only, for readers abroad. <strong>Read this first: Coincheck is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> A Japan-focused centralised exchange — a simple buy/sell marketplace (sales desk, from 500 JPY) plus an order-book exchange in the browser, plus staking and crypto lending; fiat is <strong>JPY only</strong>. About <strong>21 coins / 21 pairs</strong> on the order book (CoinGecko, November 2026); the sales desk sells around 30 coins — Japanese listing rules keep the list deliberately narrow. 24h volume is about <strong>$35–55M a day</strong> (CoinGecko, late November 2026); BTC/JPY is by far the biggest pair.</p>
               <p class="ex-founded">Founded: the company was founded in August 2012 as ResuPress, Inc.; the Coincheck service launched in August 2014. Founders: Koichiro Wada and Yusuke Otsuka. Company: Coincheck, Inc., Shibuya, Tokyo, Japan. Owned by Monex Group; the parent Coincheck Group N.V. (Amsterdam) listed on Nasdaq on 11 December 2024 under ticker CNCK (warrants CNCKW), after a SPAC merger with Thunder Bridge Capital Partners IV; Monex held about 71–80% of the shares after listing.</p>
@@ -1551,11 +1783,11 @@ html { scroll-behavior: auto; }
               <p><strong>⚠ PROMINENT SAFETY WARNING — the 2018 hack:</strong> on <strong>26 January 2018</strong> Coincheck was hacked: about <strong>523 million NEM (XEM) tokens, worth about $530 million</strong>, were stolen from a single hot wallet with no multi-signature protection; the theft went unnoticed for about 8 hours, and it was then the largest single exchange theft in history. Coincheck <strong>reimbursed all ~260,000 affected customers</strong> in yen from its own funds (88.549 JPY per NEM, about ¥46.3 billion / ~$420M), completing reimbursement by March–April 2018. The FSA ordered it to improve security. In April 2018 Monex Group bought Coincheck for ¥3.6 billion (~$33.4M) and rebuilt it; it received its full FSA registration in January 2019. No comparable incident since 2018 (no incident in 2025–2026 on record).</p>
               <p class="ex-safety">Sources: Coincheck official pages, Nasdaq press release, Monex announcement, Wikipedia, CoinDesk (March 2018 reimbursement), CoinGecko, Revain. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://coincheck.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://coincheck.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Bitpanda</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BI</span><h3>Bitpanda</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Bitpanda is <strong>NOT available in Afghanistan</strong>. Bitpanda verifies residents of 40+ countries, almost all in Europe (every EU member state, Iceland, Liechtenstein, Norway, Switzerland, Turkey, Serbia, the UK through a separate company, and a few others). Afghanistan is not on its list, and verification is not possible from unsupported countries. This profile is information only, for readers abroad. <strong>Read this first: Bitpanda is NOT a free-earning site</strong> — it is a regulated investment broker, and investing can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> One of Europe&rsquo;s most licensed crypto investment platforms — a regulated <strong>broker</strong>, not an order-book exchange: in the app, Bitpanda itself is the counterparty to every trade, while its advanced terminal <strong>Bitpanda Fusion</strong> aggregates prices from more than a dozen exchanges and liquidity providers. It offers <strong>500+ cryptocurrencies</strong> (counts vary, roughly 560–650 by list) plus thousands of real stocks, ETFs/ETCs, precious metals, crypto indices and a Visa debit card, with staking on 50+ proof-of-stake assets. Because it is a broker, there is <strong>no public 24h exchange volume</strong> to quote. Over 7 million clients claimed; 800+ staff; offices in Vienna, Berlin and Barcelona.</p>
               <p class="ex-founded">Founded: 2014 in Vienna, Austria (as Coinimal GmbH; renamed Bitpanda in 2018). Founders: Eric Demuth, Paul Klanschek and Christian Trummer. Company: Bitpanda GmbH, Vienna, Austria.</p>
@@ -1575,11 +1807,11 @@ html { scroll-behavior: auto; }
               <p><strong>Regulation:</strong> one of the most licensed crypto firms in the EU, with <strong>three MiCA crypto-asset service provider (CASP) authorisations</strong> — <strong>BaFin (Germany) 24 January 2025, MFSA (Malta) 27 January 2025 and FMA (Austria) 9 April 2025</strong> — passported across the EEA. It is also a MiFID II investment firm and a PSD2 payment institution, and Bitpanda Broker UK Ltd is registered with the UK FCA (February 2025). <strong>Fine:</strong> on 14 August 2026 Austria&rsquo;s FMA published a <strong>€70,000 fine</strong> against Bitpanda GmbH for MiCA breaches concerning a crypto white paper and marketing; on 1 October 2026 the FMA opened a review, at Bitpanda&rsquo;s request, of whether publishing that notice was lawful. <strong>Proof of reserves:</strong> NO published proof-of-reserves report. Bitpanda says reserves are verified by regular KPMG audits, client assets are backed 1:1 and over 95% are held in geographically distributed multi-signature cold storage — but no report, date, scope or frequency is public, and there is no page where clients can check their own balance. Client crypto is kept separate from Bitpanda&rsquo;s own assets, mostly in cold wallets with multi-signature controls; Bitpanda is ISO 27001 certified with a SOC 2 Type II report. <strong>Safety history:</strong> no reported hack of customer funds since launch in 2014. A planned Frankfurt stock-market listing reported in January 2026 was postponed in September 2026.</p>
               <p class="ex-safety">Sources: bitpanda.com (Tell-a-Friend page; &ldquo;How to buy Bitcoin&rdquo; steps, updated 29 November 2026), Bitpanda staking product terms, and reviews on bitcompare.net, coinweb.com, datawallet.com and others. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real platform NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.bitpanda.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.bitpanda.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Bithumb</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BI</span><h3>Bithumb</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Bithumb is <strong>NOT available in Afghanistan — effectively impossible</strong>. A full account needs South Korean residency, a Korean mobile number in your own name, a Korean ID (or Alien Registration Card) and a real-name bank account at KB Kookmin Bank. Bithumb stopped accepting new overseas registrations in 2021. This profile is information only, for readers abroad. <strong>Read this first: Bithumb is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> South Korea&rsquo;s second-largest crypto exchange by KRW volume and one of the country&rsquo;s oldest — <strong>spot trading only, in Korean won</strong>. It was the country&rsquo;s largest exchange for years before Upbit overtook it. About <strong>480 coins and about 490 trading pairs</strong> (CoinGecko: 474 coins / 483 pairs, read 1 December 2026); almost all pairs are against Korean won (KRW), with USDT/KRW the biggest pair, then BTC/KRW and XRP/KRW. 24h volume is roughly <strong>$130–390 million a day</strong> in late November / early December 2026 (sources differ by time of day); in busier market periods it has ranged from about $500 million to $3 billion a day. CoinMarketCap exchange score 9.1/10; CoinGecko trust score 6–7/10. Over 8 million registered users claimed.</p>
               <p class="ex-founded">Founded: January 2014 as BTC Korea.com, launched as Xcoin, rebranded Bithumb in 2015. Founder: Lee Jung-hoon. Company: Bithumb Co., Ltd., headquartered in Gangnam District, Seoul, South Korea.</p>
@@ -1600,11 +1832,11 @@ html { scroll-behavior: auto; }
               <p><strong>Update — October 2026 breach was wider than first disclosed:</strong> in a revised security notice on <strong>25 November 2026</strong>, Bithumb confirmed its October breach of its internal DaouOffice mobile groupware ran from <strong>12 October to 27 October 2026</strong> (about 15 days, not the roughly one hour first reported), with additional victims beyond the first 7,159 people (no revised total given). <strong>19 categories of data</strong> may have been exposed, including passport numbers, driver&rsquo;s licence numbers, bank account numbers, copies of ID documents, transaction history and crypto wallet addresses. Bithumb says its trading systems and customer asset database were <strong>NOT directly breached</strong>; it has set up a victim support desk and promised compensation for confirmed harm. It also warned that fake websites, emails and texts impersonating Bithumb are circulating — <strong>never click a link in a message claiming to be from Bithumb</strong>. Sources: <a href="https://bitcoinmagazine.com/news/bithumb-hack-exposed-passports-wallet-addresses" target="_blank" rel="noopener">Bitcoin Magazine (25 Nov 2026)</a>; <a href="https://www.gadgets360.com/cryptocurrency/news/bithumb-confirms-wider-data-breach-affecting-ids-bank-details-and-wallet-addresses-crypto-data-hacks-scams-recovery-usdt-12376138" target="_blank" rel="noopener">Gadgets 360</a>.</p>
               <p class="ex-safety">Sources: Wikipedia (Bithumb), CoinGecko, CoinMarketCap data via p2p.army, LiquidityFinder (updated 1 December 2026), koinize.com, revain.org and others. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.bithumb.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.bithumb.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>bitFlyer</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BI</span><h3>bitFlyer</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> bitFlyer is <strong>NOT available in Afghanistan</strong> — Afghanistan is named <strong>first</strong> on bitFlyer&rsquo;s restricted-country list (63 countries), and bitFlyer serves only <strong>Japan, the US and the EU/EEA</strong>. <strong>Afghan residents cannot use bitFlyer.</strong> This profile is information only, for readers abroad. <strong>Read this first: bitFlyer is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> Japan&rsquo;s largest Bitcoin exchange by BTC trading volume (company claim) — a centralised exchange with a simple dealer desk (<strong>Buy/Sell</strong>), an order book (<strong>bitFlyer Lightning</strong>) and crypto CFDs. Best for Japanese residents buying Bitcoin with yen. The coin list is <strong>small</strong>: CoinGecko tracks <strong>5 coins / 9 spot pairs</strong> (crawl 15 October 2026) — other counts are higher because they include Buy/Sell assets and regional arms — and <strong>BTC/JPY alone is about 71% of volume</strong>. 24h volume is about <strong>$23–29M</strong> (read 2 December 2026). CoinGecko Trust Score <strong>7/10</strong>; <strong>3 million+ users</strong> claimed.</p>
               <p class="ex-founded">Founded: 9 January 2014 in Tokyo, Japan, by Yuzo Kano (a former Goldman Sachs trader). Company: bitFlyer, Inc. (Japan); bitFlyer USA, Inc.; bitFlyer EUROPE S.A. (Luxembourg).</p>
@@ -1626,11 +1858,11 @@ html { scroll-behavior: auto; }
               <p><strong>Regulation:</strong> Japan — a registered crypto-asset exchange service provider, <strong>Kanto Local Finance Bureau No. 00003</strong> (registered 29 September 2017), one of Japan&rsquo;s first; also a Type I financial instruments business operator. USA — a New York <strong>BitLicense</strong> plus state money-transmitter licences in <strong>49 states + DC</strong>. EU — a <strong>MiCA CASP licence</strong> from Luxembourg&rsquo;s CSSF (26 June 2026), passported across the EU. <strong>Proof of reserves:</strong> NO public Merkle-tree proof of reserves (CertiK lists &ldquo;Proof of Reserves: No&rdquo;). That is normal in Japan: the law requires customer crypto to be <strong>segregated</strong> from company assets, at least <strong>95% held in cold wallets</strong>, customer cash held in trust at a bank, and FSA audits.</p>
               <p class="ex-safety">Safety history, stated honestly: there has been <strong>NO hack and no theft of customer funds in bitFlyer&rsquo;s whole history</strong> (founded 2014). Two regulatory penalties, stated plainly: in <strong>June 2018</strong> the FSA issued a business improvement order over AML/ID controls, and bitFlyer voluntarily stopped accepting new customers for about a year; on <strong>1 May 2023</strong> NYDFS fined bitFlyer USA <strong>$1.2 million</strong> for shortcomings in its cybersecurity programme (no breach, no customer losses). In <strong>July 2024</strong> bitFlyer acquired <strong>FTX Japan (100%)</strong> — FTX Japan&rsquo;s customers had been repaid in full thanks to Japan&rsquo;s asset-segregation rules. Sources: Wikipedia (BitFlyer); bitflyer.com (fees; how-to-start; FAQ 25-1); CoinGecko; satoabc.com; koinize.com; top100cex.com. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://bitflyer.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://bitflyer.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Bitso</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BI</span><h3>Bitso</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Bitso is <strong>NOT available in Afghanistan</strong>. Bitso retail serves only <strong>Mexico, Argentina and Colombia</strong> (Brazil retail exited on 30 October 2026). <strong>A person in Afghanistan cannot open a Bitso retail account.</strong> This profile is information only, for readers abroad. <strong>Read this first: Bitso is NOT a free-earning site</strong> — it is a trading platform, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> Latin America&rsquo;s biggest crypto platform, and the first to let people trade crypto against the <strong>Mexican peso</strong>. It is built for Latin America first: local-currency bank rails (<strong>SPEI</strong> in Mexico, <strong>PIX</strong> in Brazil, <strong>PSE</strong> in Colombia, <strong>CBU/CVU</strong> in Argentina), remittances and business payments. About <strong>28–29 coins and 43–52 trading pairs</strong> (CoinGecko: 29 coins / 52 pairs on an older crawl); quote markets include MXN, ARS, BRL, COP, USDC, USDT, USDS and BTC. 24h volume is about <strong>$18M</strong> (read 30 November – 1 December 2026). CoinGecko Trust Score <strong>8/10</strong>; <strong>10 million+ users</strong> (company blog, November 2026).</p>
               <p class="ex-founded">Founded: 2014 in Mexico City, Mexico, by Pablo González, Ben Peters and Daniel Vogel (Vogel is CEO). Company: crypto services are provided by The Badger Technology Company Limited (&ldquo;Bitso International&rdquo;, Gibraltar).</p>
@@ -1651,11 +1883,11 @@ html { scroll-behavior: auto; }
               <p><strong>Regulation:</strong> Gibraltar DLT licence <strong>FSC1348B</strong> (8 October 2019); Mexico IFPE payments licence (Nvio Pagos México, CNBV P022/2020); Argentina PSAV No. 164 (18 March 2026); Brazil payment institution (BCB) — <strong>BUT retail services in Brazil STOPPED on 30 October 2026</strong> (retail balances were migrated to Mercado Bitcoin); Colombia operates via the Banco de Bogotá sandbox. <strong>No MiCA licence.</strong> <strong>Proof of reserves:</strong> YES — Bitso publishes a <strong>zero-knowledge proof of solvency via Proven</strong> (zk-SNARK proofs) in a public smart contract on Ethereum. Caution: one checker found the latest published report undated / more than 6 months old on 16 November 2026.</p>
               <p class="ex-safety">Safety history, stated honestly: there has been <strong>NO hack resulting in lost customer funds</strong> (company claim; 0 incidents in the BlockBoard archive). In <strong>2017</strong> Bitso disclosed a technical security breach to Mexico&rsquo;s central bank; user funds were not affected. Business changes in 2026: about a <strong>20% staff cut in July 2026</strong> and a pull-back from some markets (including the EU) from 1 September 2026. Sources: bitso.com (fees; blog — perps launch 9 November 2026); support.bitso.com (referral articles); CoinGecko; top100cex.com (30 November 2026); wealth.cat; revain.org. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://bitso.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://bitso.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>CoinDCX</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">CO</span><h3>CoinDCX</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> CoinDCX is <strong>NOT available in Afghanistan</strong> — CoinDCX serves <strong>Indian users only</strong>. <strong>A person in Afghanistan cannot open a CoinDCX account.</strong> This profile is information only, for readers abroad. <strong>Read this first: CoinDCX is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> one of India&rsquo;s biggest crypto exchanges and <strong>India&rsquo;s first crypto unicorn (2021)</strong>, built for Indian traders: INR spot pairs, USDT pairs, P2P (USDT/INR), futures, options on BTC/ETH/SOL, margin, SIP/recurring buys from ₹100 and a Web3 mode, with <strong>500+ coins</strong>. It reports <strong>23,338,273 registered users as of 31 October 2026</strong> (its official monthly transparency report). 24h volume is only about <strong>$1 million a day</strong> on CoinGecko, which gives it a <strong>Trust Score of 3/10</strong> — most of its activity is app-based INR trading that trackers see only partly.</p>
               <p class="ex-founded">Founded: 2018 in Mumbai, India, by Sumit Gupta (CEO) and Neeraj Khandelwal. Operated by Neblio Technologies Pvt. Ltd. Backed by investors including Coinbase Ventures.</p>
@@ -1674,12 +1906,12 @@ html { scroll-behavior: auto; }
               <p><strong>Regulation:</strong> registered with India&rsquo;s Financial Intelligence Unit (<strong>FIU-IND</strong>) — the first Indian exchange to register — and <strong>ISO 27001:2022 certified</strong>. <strong>Proof of reserves:</strong> CoinDCX was the first Indian exchange to publish proof of reserves (November–December 2022, with Nansen); it publishes quarterly reserve disclosures plus monthly transparency reports, and its January 2025 disclosure stated about <strong>1.48% excess reserves</strong>. There is no live proof-of-reserves dashboard.</p>
               <p class="ex-safety">Safety history, stated honestly — two real losses, both absorbed by the company: <strong>(1) 19 July 2025:</strong> about <strong>$44.2M</strong> was stolen from an internal operational (liquidity) account on a partner exchange after a social-engineering attack on an employee&rsquo;s laptop. CoinDCX said customer funds in segregated cold wallets were untouched and it covered the loss from its treasury. <strong>(2) October 2026:</strong> a further <strong>~$15.99M USDT (plus ~5,784 TRX)</strong> was drained on 21 October 2026 from old, deprecated wallet addresses compromised in the July 2025 incident. CEO Sumit Gupta first called reports &ldquo;a false alarm&rdquo; on 22 October, then CoinDCX confirmed the loss days later (after on-chain investigator ZachXBT flagged it); CoinDCX said it absorbed the loss, customer balances were credited, and about <strong>$2.21M was frozen by Tether</strong>. Also: on <strong>12 November 2026</strong> India&rsquo;s Enforcement Directorate searched CoinDCX offices over alleged illegal cross-border trades; the outcome has not yet been published, so no finding is stated here. <strong>Verdict:</strong> a serious, regulated exchange for Indian traders — and not an option at all for readers in Afghanistan. Sources: coindcx.com (fees; transparency reports); CoinGecko. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://coindcx.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://coindcx.com" target="_blank" rel="noopener">Official Website</a>
                 <a class="btn btn-ghost btn-sm" href="https://coindcx.com/fees" target="_blank" rel="noopener">Official fee page</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Luno</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">LU</span><h3>Luno</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Luno is <strong>NOT available in Afghanistan</strong> — Afghanistan is explicitly listed in Luno&rsquo;s <strong>&ldquo;Unsupported countries&rdquo;</strong> list. Luno&rsquo;s official help centre lists its supported countries as <strong>South Africa, Nigeria, Kenya (new sign-ups currently paused), Malaysia and Indonesia</strong>. <strong>A person in Afghanistan cannot open a Luno account.</strong> This profile is information only, for readers abroad. <strong>Read this first: Luno is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money. Source: <a href="https://guide.luno.com/hc/en-gb/articles/11035628803101-Which-countries-can-I-use-my-Luno-account-in" target="_blank" rel="noopener">Luno help centre — supported countries</a>.</p>
               <p class="ex-known"><strong>Known for:</strong> one of the oldest beginner-friendly exchanges still running — a simple app for buying a small list of about <strong>50 coins (~95 trading pairs)</strong> with local currency in a handful of home markets. <strong>Spot only — no futures, no margin, no derivatives.</strong> 24h volume is about <strong>$6.4–8.8M</strong>. The company says it has <strong>&ldquo;millions of customers&rdquo;</strong> — no exact user count is published, so none is stated here.</p>
               <p class="ex-founded">Founded: 2013 in London as BitX, rebranded to Luno in 2016/2017. Owned by Digital Currency Group (acquired outright in 2020). CEO: James Lanigan since 2023.</p>
@@ -1699,11 +1931,11 @@ html { scroll-behavior: auto; }
               <p><strong>⚠ 2026 shrinkage — read this if you ever held a Luno account in Europe:</strong> Luno wound down its European business in 2026 rather than seek a MiCA licence: deposits/buys stopped <strong>1 June 2026</strong>, crypto withdrawals to external wallets stopped <strong>29 June 2026</strong>, selling/withdrawals were disabled <strong>31 August 2026</strong>, and EU accounts closed <strong>1 September 2026</strong>. Users who missed the deadline can only withdraw via customer support, and Luno charges a <strong>$2/month inactivity fee from 1 October 2026 plus a $50/month dormancy fee from December 2026 (total $52/month)</strong> on leftover balances. In July 2026 the CEO confirmed cutting about <strong>20% of global staff</strong> and shifting focus toward institutional clients and B2B services.</p>
               <p class="ex-safety">Safety history, stated honestly: there has been <strong>no major hack or loss of customer funds in 13+ years</strong>; about <strong>95% of customer crypto is held in &ldquo;Deep Freeze&rdquo; cold storage</strong>, and Luno runs a bug bounty of up to $7,500. <strong>Verdict:</strong> a trustworthy, simple exchange for people in its few home markets — and completely closed to readers in Afghanistan. Sources: luno.com; Luno help centre (supported countries); independent reviews updated November–December 2026. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.luno.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.luno.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>CEX.IO</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">CE</span><h3>CEX.IO</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> CEX.IO is <strong>NOT available in Afghanistan</strong> — Afghanistan is named in CEX.IO&rsquo;s own Terms of Use restricted-countries list. <strong>Afghan residents cannot use CEX.IO.</strong> This profile is information only, for readers abroad. <strong>Read this first: CEX.IO is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> one of the oldest surviving centralised exchanges — <strong>13 years</strong> in business. It started as a Bitcoin cloud-mining pool, then became a fiat-to-crypto exchange with bank transfers, cards and an order book, listing <strong>100+ coins</strong>. 24h volume is around <strong>$30–70 million a day</strong> (CoinGecko trust score <strong>7/10</strong>, ranked about #65). The company does not publish one agreed user count, so none is stated here beyond <strong>millions of users</strong>.</p>
               <p class="ex-founded">Founded: 2013 in London, UK.</p>
@@ -1722,11 +1954,11 @@ html { scroll-behavior: auto; }
               <p><strong>Regulation:</strong> UK <strong>FCA cryptoasset registration</strong> (CEX.IO Markets UK Ltd, entered 11 March 2026); US <strong>FinCEN</strong> money services business; Gibraltar <strong>GFSC DLT licence</strong>; Lithuania and Spain VASP registrations. <strong>EEA warning:</strong> CEX.IO Europe has applied to Spain&rsquo;s CNMV for MiCA authorisation — still under review as of 29 October 2026 and <strong>NOT in ESMA&rsquo;s MiCA register</strong>; EEA users currently see a notice that deposits and trading are unavailable (balance viewing and withdrawals still work). <strong>Proof of reserves:</strong> <strong>no public proof-of-reserves dashboard was confirmed</strong> — CoinGecko lists &ldquo;reserve data available&rdquo;, but no user-verifiable dashboard was found. Also note: inactive accounts (over 12 months) can be charged a monthly fee of the greater of <strong>0.3% of the balance or $30</strong> (£30 in the UK).</p>
               <p class="ex-safety">Safety history, stated honestly: there has been <strong>no major hack or loss of customer funds in 13+ years</strong>. The majority of funds are held in cold storage, with $250M crime insurance reported, PCI DSS compliance and 2FA. <strong>Verdict:</strong> a trustworthy, well-regulated old exchange for people in the countries it serves — and completely closed to readers in Afghanistan. Sources: CEX.IO Help Centre; CoinGecko. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://cex.io" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://cex.io" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>WazirX</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">WA</span><h3>WazirX</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> WazirX is <strong>NOT available in Afghanistan</strong> — WazirX is <strong>India-only</strong>: sign-up and referral rewards require KYC-verified Indian users with a PAN linked to Aadhaar. <strong>A person in Afghanistan cannot open a WazirX account.</strong> This profile is information only, for readers in India. <strong>Read this first: WazirX is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> one of India&rsquo;s best-known exchanges, with <strong>over 15 million registered users</strong> (company figure — not all are active; post-hack market share is only about 7–10% of Indian trading). It claims <strong>300+ coins</strong>, with INR spot pairs, USDT pairs, P2P and QuickBuy, plus INR-settled perpetual futures (launched 13 May 2026, BTC/ETH first, up to 10x leverage). 24h volume is only a few hundred thousand dollars a day since the relaunch — far below its pre-hack size.</p>
               <p class="ex-founded">Founded: 8 March 2018 in Mumbai, India, by Nischal Shetty, Siddharth Menon and Sameer Mhatre. Operated in India by Zanmai Labs Pvt. Ltd.; parent Zettai Pte Ltd (Singapore).</p>
@@ -1746,11 +1978,11 @@ html { scroll-behavior: auto; }
               <p><strong>⚠ PROMINENT SAFETY WARNING — the July 2024 hack and what followed:</strong> <strong>(1) 18 July 2024:</strong> about <strong>$234.9 million</strong> was stolen from a multi-signature wallet under third-party custody (Liminal Custody) — close to half of the exchange&rsquo;s reported reserves at the time. The theft was attributed to North Korea&rsquo;s Lazarus Group, and trading, deposits and withdrawals were suspended. <strong>(2) Restructuring:</strong> parent Zettai Pte Ltd applied for a Singapore court moratorium (August 2024); creditors voted about 95.7% in favour; the High Court of Singapore sanctioned the scheme on 13 October 2025 and it became binding on 15 October 2025. <strong>(3) Relaunch:</strong> trading resumed in phases from 24 October 2025 (zero fees for 30 days). Within about 10 business days, eligible users received about <strong>85% of their approved claim values</strong> in rebalanced assets. The remaining about 15% was issued as <strong>non-tradable, non-withdrawable Recovery Tokens</strong> (allocation completed 9 January 2026), payable only from future recoveries and platform profits — <strong>no confirmed buyback timeline</strong> as of mid-2026. Some users reported receiving less than expected and disputed the calculations. <strong>(4) Post-relaunch security:</strong> custody moved to BitGo Trust Company (institutional, insured cold storage); Fireblocks was integrated in January 2026 (MPC wallets, transaction policy controls); biometric 2FA was added.</p>
               <p class="ex-safety"><strong>Verdict:</strong> a real comeback story for Indian traders who accept the history — and not an option at all for readers in Afghanistan. Sources: WazirX blog (fee structure; Refer &amp; Earn). Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://wazirx.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://wazirx.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>eToro</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">ET</span><h3>eToro</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> eToro is <strong>NOT available in Afghanistan</strong> — Afghanistan is named on eToro&rsquo;s own restricted-countries list. <strong>Afghan residents cannot use eToro.</strong> This profile is information only, for readers abroad. <strong>Read this first: eToro is NOT a free-earning site</strong> — it is a broker where you invest your own money, and investing can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> a multi-asset broker — <strong>NOT a pure crypto exchange</strong>. Crypto is traded alongside stocks, ETFs, options, commodities and forex in one account. Its signature feature is <strong>CopyTrader</strong>: automatically copy vetted &ldquo;Popular Investors&rdquo; in real time, with no extra management fee. It lists <strong>150+ cryptocurrencies</strong> (eToro&rsquo;s own figure) plus stocks, ETFs, options, commodities, forex and Smart Portfolios, and offers a <strong>$100,000 virtual demo portfolio</strong> to practise with. Company figures: <strong>40M+ registered users in 75 countries, 4.3M+ funded accounts, $17.5B assets under administration</strong>. Because eToro is a broker, there is <strong>no order-book trading volume figure</strong> — none is stated here.</p>
               <p class="ex-founded">Founded: 2007 in Tel Aviv, Israel, by Yoni Assia, Ronen Assia and David Ring. Headquarters: Bnei Brak, Israel. Listed on Nasdaq on 14 May 2025 (ticker ETOR) at a valuation of about $4.2B.</p>
@@ -1770,11 +2002,11 @@ html { scroll-behavior: auto; }
               <p><strong>Regulation:</strong> EU <strong>MiCA licence via CySEC</strong> (February 2025), UK <strong>FCA</strong>, Australia <strong>ASIC</strong>, Abu Dhabi <strong>ADGM FSRA</strong>, and in the US a <strong>FINRA/SEC-registered broker-dealer</strong> plus FinCEN registration. As a Nasdaq-listed company it files audited quarterly financials with the SEC. <strong>Safety:</strong> no major hack of customer funds in about 19 years; the platform is custodial, with mandatory KYC, 2FA, segregated client fiat accounts and institutional cold storage. <strong>Two honest notes:</strong> (1) eToro publishes <strong>NO public proof of reserves</strong> — you cannot independently check its crypto holdings, only trust its audits; (2) in September 2024 its US arm paid a <strong>$1.5M SEC penalty</strong> for operating an unregistered broker, and US crypto was cut to only BTC, BCH and ETH for months (back above 100 coins since August 2025). Source: <a href="https://www.sec.gov/newsroom/press-releases/2024-125" target="_blank" rel="noopener">SEC — 2024 settlement</a>.</p>
               <p class="ex-safety"><strong>Verdict:</strong> a well-regulated, beginner-friendly place to invest in crypto alongside stocks — for people in the countries it serves — and far too expensive for active crypto trading. Completely closed to readers in Afghanistan. Not a free-earning site. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real broker NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.etoro.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.etoro.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Pionex</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">PI</span><h3>Pionex</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Pionex is <strong>NOT available in Afghanistan</strong> — Afghanistan is named in Pionex&rsquo;s own Terms of Service (effective 9 July 2024) restricted list. <strong>Afghan residents cannot use Pionex.</strong> This profile is information only, for readers abroad. <strong>Read this first: Pionex is NOT a free-earning site</strong> — it is a trading exchange, and trading (including with bots) can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> its <strong>16 free built-in trading bots</strong> — grid, DCA, infinity grid, rebalancing, futures grid and more — with <strong>no bot usage fee</strong>: you pay only the normal trading fee on each fill, and bots can be copied from lead traders. It lists about <strong>280 coins / 303 pairs</strong> and claims <strong>5M+ registered users</strong> (company claim). Reported daily volume is several billion dollars, mostly BTC/USDT (no precise figure is stated here). CoinGecko gives it a <strong>Trust Score of 8/10, ranked #42</strong> (December 2026 reading; it was 6/10 in October) and shows exchange reserves of about <strong>$125M</strong>.</p>
               <p class="ex-founded">Founded: 2019 (24 June 2019), incubated by BitUniverse. The operator of pionex.com is Marketa Trading Inc. (terms effective 9 July 2024). Sources disagree on a legal home — CoinGecko says British Virgin Islands, CoinMarketCap says Singapore — so none is stated here.</p>
@@ -1794,11 +2026,11 @@ html { scroll-behavior: auto; }
               <p><strong>Proof of reserves:</strong> Pionex publishes a Merkle-tree proof of reserves (its help centre says it is updated weekly), but the only third-party report ever published is an agreed-upon-procedures snapshot dated <strong>13 December 2022</strong>: BTC 117.60%, ETH 110.00%, <strong>USDT 90.02%, USDC 28.15%</strong> — on that date it did <strong>NOT</strong> hold enough USDT or USDC alone to cover all users&rsquo; balances (the shortfall was offset by a BUSD surplus). Treat that as a 2022 snapshot, not current proof. <strong>Terms warning:</strong> Pionex may hold your assets with third-party wallet providers and counterparty exchanges and is <strong>NOT responsible for a loss caused by one of those providers failing</strong>; its liability is capped at your account balance or $10,000, whichever is less, and disputes go to private arbitration in Belize. Account protections include passkeys, Google Authenticator, email/SMS codes and a withdrawal whitelist (new addresses usable only after 24 hours).</p>
               <p class="ex-safety">Security history, stated honestly: on <strong>6 March 2022 Pionex was attacked and froze all deposits and withdrawals</strong>. Pionex says all affected users were 100% compensated, but it never disclosed the amount stolen or how the attack worked. <strong>Verdict:</strong> cheap fees and genuinely useful free bots for traders in the countries it serves — but the weakest regulation of any exchange on this page, an old reserve report, and a 2022 attack it never fully explained. Not an option at all for readers in Afghanistan. Not a free-earning site. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.pionex.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.pionex.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>BTCC</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BT</span><h3>BTCC</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> BTCC is <strong>NOT available in Afghanistan</strong> — Afghanistan is named on BTCC&rsquo;s restricted-countries list, and users from restricted countries cannot verify their identity on the platform. <strong>A person in Afghanistan cannot use BTCC.</strong> This profile is information only, for readers abroad. <strong>Read this first: BTCC is NOT a free-earning site</strong> — it is a trading exchange, and trading (especially with leverage) can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> being the <strong>first Bitcoin exchange in China</strong> — founded as BTCChina — and today a <strong>futures-first</strong> exchange: perpetual futures with leverage up to <strong>500x</strong>, plus spot trading, copy trading, demo trading and tokenised gold, oil, forex and stock-index futures. It claims <strong>12 million+ registered users in 190+ countries</strong> and lists around <strong>340 coins</strong>. CoinGecko gives it a <strong>Trust Score of 3/10 (ranked #139)</strong>. Reported daily volume is several billion dollars, but CoinGecko&rsquo;s adjusted volume is far lower, so treat the headline figure with caution.</p>
               <p class="ex-founded">Founded: June 2011 in Shanghai as BTCChina, by Bobby Lee, Yang Linke and Huang Xiaoyu. It was once one of the three biggest exchanges in the world, closed its China business when Beijing banned crypto exchanges in 2017, was sold in 2018 and relaunched as an international platform. Operator today is BTCC Poland Limited. (Sources disagree on a single headquarters — Lithuania / London / Grand Cayman — so none is stated here.)</p>
@@ -1817,11 +2049,11 @@ html { scroll-behavior: auto; }
               <p><strong>The strongest and weakest points together.</strong> BTCC has <strong>never been hacked in 15 years</strong> — the cleanest security record of any exchange on this page — and it publishes monthly proof-of-reserves ratios (October 2026: BTC 147%, ETH 123%, USDT 115%). But it publishes <strong>only ratios, never amounts</strong>, and names <strong>no outside auditor</strong>, so you cannot check the figures yourself. And regulators keep warning about it: Hong Kong&rsquo;s <strong>SFC put BTCC on its suspicious-platform list in October 2026</strong>, South Korea blocked its website the same month, and the UK, Spain, India and Quebec have all warned about it too. <strong>No formal licence has been found.</strong> On Trustpilot, 55% of its 307 reviews are one-star, mostly about withdrawals and support.</p>
               <p class="ex-safety"><strong>Verdict:</strong> a historic name with an unmatched no-hack record and genuinely cheap futures after the rebate — but the priciest spot trading on this page, 500x leverage that can destroy an account in minutes, a pile of regulator warnings, and reserves you cannot verify yourself. Completely closed to readers in Afghanistan. Not a free-earning site. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase. Sources: <a href="https://www.sfc.hk/en/alert-list/3543" target="_blank" rel="noopener">Hong Kong SFC warning</a>.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.btcc.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.btcc.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Independent Reserve</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">IR</span><h3>Independent Reserve</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Independent Reserve is <strong>NOT available in Afghanistan</strong> — its own terms say the platform is only available to residents of the countries on its list, and Afghanistan is not one of them. <strong>A person in Afghanistan cannot open an Independent Reserve account.</strong> This profile is information only, for readers abroad. <strong>Read this first: Independent Reserve is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> being one of the <strong>oldest regulated crypto exchanges in Asia-Pacific</strong>, with <strong>400,000–500,000+ users</strong>. It is the only exchange on this page with <strong>two full licences in its home markets</strong>: registered with Australia&rsquo;s <strong>AUSTRAC</strong> and holding a <strong>Major Payment Institution licence from Singapore&rsquo;s central bank (MAS)</strong> — the first crypto exchange ever to receive one, in October 2021. In January 2026 it was bought by <strong>IG Group</strong>, the London-listed trading company, which now owns 70% of it. It trades only about <strong>$10–20 million a day</strong>, mostly in Bitcoin against the Australian dollar, and lists a deliberately narrow range of around <strong>40 coins</strong>. CoinGecko Trust Score <strong>5–6/10</strong> (sources differ), ranked around <strong>#106</strong>.</p>
               <p class="ex-founded">Founded: 2013 in Sydney, Australia.</p>
@@ -1840,11 +2072,11 @@ html { scroll-behavior: auto; }
               <p>Independent Reserve has <strong>never been hacked in 12+ years</strong>, keeps most client crypto in <strong>cold storage with an insured qualified custodian</strong>, segregates client money from its own, and carries no debt. It says it holds client assets <strong>1:1</strong> and never lends them out — but it does <strong>not</strong> publish a live proof-of-reserves dashboard you can check yourself; its assurance comes from an <strong>annual external audit</strong>, its licences and its insured custody instead. It also holds <strong>ISO 27001</strong> security certification. Its strength is regulation and custody, not low cost or a wide coin list.</p>
               <p class="ex-safety"><strong>Verdict:</strong> the best-regulated, most custody-careful exchange on this page — and the right choice for security-first traders in Australia, New Zealand and Singapore who accept a 0.50% fee and a small coin list. Completely closed to readers in Afghanistan. Not a free-earning site. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.independentreserve.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.independentreserve.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>CoinSpot</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">CO</span><h3>CoinSpot</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> CoinSpot is <strong>NOT AVAILABLE in Afghanistan</strong> — its own Terms of Use (clause 6) say: &ldquo;Our Platform and Services have been designed for Australian residents and are not intended to be offered or made available to any person who resides outside of Australia.&rdquo; Opening an account needs an Australian mobile number and Australian ID; minimum age 16. Not even New Zealand residents can join. <strong>A person in Afghanistan cannot open a CoinSpot account.</strong> This profile is information only, for readers abroad. <strong>Read this first: CoinSpot is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> being <strong>Australia&rsquo;s largest exchange by user count</strong>, with <strong>3 million+ customers</strong> (its own claim) and <strong>460+ coins</strong>. AUD is the only fiat. It is <strong>spot only — no futures, no margin, no leveraged trading</strong>. CoinSpot Markets is a real order book but covers only <strong>15–16 coins / 16 pairs</strong>; everything else is bought through Instant Buy/Swap. It also runs an OTC desk for large orders, a small NFT marketplace (~50 collections), crypto Bundles, recurring buys, SMSF/trust/company accounts, and the CoinSpot Mastercard (a digital prepaid card spending a CoinSpot balance in AUD). CoinGecko Trust Score <strong>4/10</strong>.</p>
               <p class="ex-founded">Founded: 2013 in Melbourne, Australia, by Russell Wilson; operated by Casey Block Services Pty Ltd (ABN 19 619 574 186); headquarters Melbourne.</p>
@@ -1863,11 +2095,11 @@ html { scroll-behavior: auto; }
               <p><strong>Regulation:</strong> registered with <strong>AUSTRAC</strong> as a Digital Currency Exchange since 8 May 2018. It holds an Australian Financial Services Licence (<strong>AFSL 562554</strong>, from 29 April 2026) — but that covers <strong>non-cash payment facilities ONLY; spot crypto is NOT covered by the AFSL</strong>, so CoinSpot is not &ldquo;ASIC-licensed for crypto trading&rdquo;. Member of Blockchain Australia; voluntary member of the Australian Financial Complaints Authority (AFCA). <strong>ISO 27001</strong> certified. First Australian exchange to complete an external statutory financial audit. <strong>Proof of reserves:</strong> CoinSpot says its reserves have been audited by Mazars — but it does <strong>NOT publish a live proof-of-reserves page</strong> you can check yourself. Account protections: mandatory KYC, app-based 2FA, anti-phishing phrase, geo-lock logins, phone verification phrase; the vast majority of assets are in cold/offline storage. <strong>Earn/staking was suspended on 1 September 2023</strong> (citing changing regulations), assets returned to users; no staking product was live in November 2026.</p>
               <p class="ex-safety">Safety history, stated honestly: mostly clean, with one real incident — a <strong>November 2023 hot-wallet theft: ~1,262 ETH (about $2.4 million)</strong> moved from a known CoinSpot hot wallet to an attacker address, flagged by ZachXBT on 8 November 2023; CertiK called it a probable private-key compromise of at least one hot wallet. <strong>No customer losses were reported</strong> — the loss appears to have been absorbed by CoinSpot — but CoinSpot made no public statement and published no post-mortem, which reviewers criticise. Before that, no significant hack since 2013. A December 2021 phishing campaign targeted CoinSpot users with fake withdrawal-confirmation emails. <strong>Verdict:</strong> the best-regulated, easiest Australian exchange for beginners who use the 0.10% Markets screen — but expensive on the default 1% button, spot-only, thin liquidity, and completely closed to readers in Afghanistan. Not a free-earning site. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.coinspot.com.au" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.coinspot.com.au" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>DigiFinex</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">DI</span><h3>DigiFinex</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan — NOT CONFIRMED (not explicitly blocked):</strong> Afghanistan is <strong>NOT on DigiFinex&rsquo;s published restricted list</strong> (United States, Canada, United Kingdom, Singapore, mainland China, Hong Kong, the Balkans, Cuba, Democratic Republic of Congo, Iran, Iraq, North Korea, Sudan, Syria; South Korea also appears on one list) — but DigiFinex has never said it accepts Afghan residents, and whether you can pass its identity checks depends on its verification partners accepting Afghan documents. <strong>Do not deposit before asking DigiFinex support whether Afghan documents pass KYC.</strong> This is not confirmed available. <strong>Read this first: DigiFinex is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> a wide altcoin list and cheap futures. It claims <strong>6 million+ users</strong>. CoinGecko tracks <strong>~309–311 coins and 319 trading pairs</strong> (Trust Score <strong>7/10</strong>, rank <strong>#47</strong>, read 7 December 2026); DigiFinex&rsquo;s own listings and CoinMarketCap claim <strong>700+ coins and 900+ pairs</strong> — the CoinGecko count is the independent one. Reported 24h volume is roughly <strong>$1.5–3.5 billion</strong> depending on the reading — treat the headline figure with caution. <strong>All spot markets are crypto-to-crypto (USDT/USDC-settled) — no direct fiat trading pairs.</strong> Products: spot, margin up to 10x, perpetual futures up to 100x (<strong>warning: 100x leverage can wipe out an account in minutes</strong>), leveraged ETFs, staking/fixed-term savings, launchpad, copy trading, P2P, cloud mining, and DiCard (USDT Mastercard; $5 application fee, 1.5% FX fee on non-USD payments, country list NOT published).</p>
               <p class="ex-founded">Founded: 2017 (CoinGecko lists 2018). Operational base Singapore; legal entity DigiFinex Limited, registered in the Seychelles.</p>
@@ -1885,11 +2117,11 @@ html { scroll-behavior: auto; }
               <p><strong>Regulation — light, stated plainly:</strong> registered in the <strong>Seychelles only; no licence from a top-tier regulator</strong> (no SEC, FCA or MAS authorisation). DigiFinex&rsquo;s own help-centre disclaimer says the platform &ldquo;does not accept US and Singapore citizen to register&rdquo;. <strong>Proof of reserves:</strong> a self-attested Merkle-tree proof — BTC 102%, ETH 105%, USDT 103% as of May 2026 — <strong>NOT third-party audited</strong>. No deposit insurance fund and no bug bounty programme. Trustpilot <strong>2.5/5 from 300+ reviews</strong>, with a recurring stream of <strong>unverified</strong> online complaints about withdrawal delays and support responsiveness — unverified complaints, not proven facts.</p>
               <p class="ex-safety">Safety history, stated honestly: there has been <strong>no confirmed platform hack since launch (2017/2018–2026)</strong>. Cold storage holds the bulk of customer assets, with mandatory 2FA on withdrawals, withdrawal address whitelisting, anti-phishing code and biometric login. <strong>Verdict:</strong> a serviceable mid-tier exchange with genuinely cheap futures, a wide altcoin list and a clean hack record — but offshore with the lightest regulation on this page, reserves you cannot independently verify, and no insurance if things go wrong. For Afghanistan, unproven: check first, never deposit blind. Not a free-earning site. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.digifinex.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.digifinex.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Uphold</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">UP</span><h3>Uphold</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Uphold is <strong>NOT available in Afghanistan</strong> — Uphold&rsquo;s own support page lists Afghanistan under &ldquo;locations where we are unable to offer new accounts&rdquo;. <strong>People in Afghanistan cannot open a new Uphold account.</strong> This profile is for readers abroad — do not try to sign up from Afghanistan with a VPN or false details; the account will be closed. <strong>Read this first: Uphold is NOT a free-earning site</strong> — it is a trading platform, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> one wallet for crypto, dollars and metals. Its signature feature is <strong>&ldquo;anything to anything&rdquo;</strong>: convert crypto directly into dollars, another coin, or gold in a single step, with no separate trading fee — the cost is built into the price as a spread. It lists <strong>300+ cryptocurrencies</strong> plus <strong>27 national currencies</strong>, four precious metals (gold, silver, platinum, palladium) and — for US customers since July 2026 — more than <strong>4,000 US stocks and ETFs</strong>. <strong>10 million+ users in 140+ countries.</strong></p>
               <p class="ex-founded">Founded: 2013 as Bitreserve, relaunched as Uphold in October 2015. Run by Uphold HQ Inc., headquartered in New York, United States.</p>
@@ -1911,11 +2143,11 @@ html { scroll-behavior: auto; }
               <p><strong>No hack of Uphold itself is on record.</strong> It publishes a live transparency page showing assets and liabilities (updated every 30 seconds) and says it always holds more than 100% reserves and never lends out customer assets — but the detailed breakdown is shown only to logged-in users and names no independent auditor. Security: 2FA, encryption, SOC 2 Type 2, ISO 27001, PCI DSS. <strong>Serious black mark:</strong> in April 2026 Uphold paid more than <strong>$5 million</strong> to settle New York Attorney General claims that it promoted the CredEarn yield product (by Cred LLC) as a safe, insured savings product; Cred collapsed in 2020 and Uphold users lost more than $34 million. Uphold also paid a US sanctions settlement in 2023. Lesson: treat any yield/&ldquo;earn&rdquo; product on any exchange as a separate risk with its own terms.</p>
               <p class="ex-safety"><strong>Verdict:</strong> one of the oldest multi-asset platforms, simple &ldquo;anything to anything&rdquo; conversions and strong US/UK regulation — but expensive for crypto (about 2% per side), and completely closed to readers in Afghanistan. Not a free-earning site. Sources: <a href="https://uphold.com/en-eu/get-started/service-fees" target="_blank" rel="noopener">Uphold fee schedule</a>; <a href="https://uphold.com/legal/uphold-referral-program-terms" target="_blank" rel="noopener">referral terms</a>; <a href="https://support.uphold.com/hc/en-us/articles/360026786712-Is-my-location-supported" target="_blank" rel="noopener">supported locations</a>. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://uphold.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://uphold.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Swyftx</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">SW</span><h3>Swyftx</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Swyftx is <strong>NOT available in Afghanistan</strong> — Swyftx serves <strong>residents of Australia and New Zealand only</strong>; its terms require it, and its funding rails are AUD/NZD only. <strong>People in Afghanistan cannot open an account.</strong> This profile is for readers in Australia/New Zealand. <strong>Read this first: Swyftx is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> Australia&rsquo;s beginner-friendly exchange, with a <strong>demo trading account</strong> so beginners can practise with fake money before risking real money. It lists <strong>430+ cryptocurrencies</strong> (some sources say 440+) and claims <strong>700,000–800,000+ users</strong>. It won <strong>Best Beginner Crypto Trading Platform at the Finder Awards 2025</strong>.</p>
               <p class="ex-founded">Founded: 2018 (its About page says 2019), by Alex Harper and Angus Goldman. Headquarters: Milton, Brisbane, Australia. Operator: Swyftx Pty Ltd (ABN 72 623 556 730).</p>
@@ -1937,11 +2169,11 @@ html { scroll-behavior: auto; }
               <p><strong>Clean record: no platform hack on record since launch.</strong> ISO 27001 information-security certification (certificate 500-14180-IS, recertified 22 July 2025, current until 21 July 2028). Customer crypto is held 1:1, segregated from company funds, mostly in cold storage, with multi-signature controls, and Swyftx says it does not lend out customer assets without instruction. <strong>Honest gaps:</strong> Swyftx does NOT publish a public proof-of-reserves attestation, and it runs no insurance fund or compensation scheme — if the platform itself failed, customers could be treated as unsecured creditors. On 30 October 2026 Swyftx posted that it found no evidence it was affected by incidents at other global exchanges. Note: in November 2026 the former CEO (Jason Titman, sacked in March) sued Swyftx and its directors for $94 million — these are allegations in a court claim, not findings.</p>
               <p class="ex-safety"><strong>Verdict:</strong> Australia&rsquo;s beginner-friendly exchange with a demo account, local support and a clean hack record — but a 0.6% fee plus spread is expensive, no public proof of reserves and no insurance fund, and completely closed to readers in Afghanistan. Not a free-earning site. Sources: <a href="https://swyftx.com/terms-of-use" target="_blank" rel="noopener">Swyftx terms of use</a>; <a href="https://support.swyftx.com/en/articles/12014713-redeeming-bonuses-rewards-and-promotions" target="_blank" rel="noopener">Swyftx rewards help</a>. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://swyftx.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://swyftx.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Bitkub</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">BI</span><h3>Bitkub</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Bitkub is <strong>NOT available in Afghanistan</strong> — Bitkub is built for people living in Thailand with a Thai bank account. Foreigners can only join with Thai residence documents and a Thai bank account, and US citizens are blocked entirely. <strong>People in Afghanistan cannot open or use a Bitkub account.</strong> This profile is for readers in Thailand. <strong>Read this first: Bitkub is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> Thailand&rsquo;s largest crypto exchange — a licensed Thai-baht (THB) on-ramp with a real order book. Spot-only: around <strong>250 coins against THB</strong> plus its own KUB token. <strong>No futures, no margin, no leverage.</strong></p>
               <p class="ex-founded">Founded: February 2018 by Jirayut Srupsrisopa. Run by Bitkub Online Co., Ltd., headquartered in Bangkok, Thailand.</p>
@@ -1962,11 +2194,11 @@ html { scroll-behavior: auto; }
               <p>In May 2021 a cyberattack took about <strong>1.7 billion baht (about $50 million)</strong> of customer coins off the exchange. On <strong>23 July 2026</strong> the Thai SEC filed a criminal complaint against Bitkub Online and two former directors, alleging the firm hid that loss from its daily regulatory reports from May to October 2021. Bitkub says customer assets were never affected and a September 2025 SEC inspection found client funds intact; the case is now with police investigators. <strong>A criminal complaint is not a finding of guilt — but do not ignore it.</strong> Earlier, the SEC fined Bitkub THB 3.9 million in 2021 for eight violations including system outages, and temporarily blocked new registrations in early 2021 after outages. Proof of reserves: Bitkub was the first Thai exchange to publish proof of reserves on CoinMarketCap (2024) and published a June 2026 report — but an independent review in September 2026 found no proof-of-reserves attestation a customer can actually check. Trustpilot reviews are poor (1.5/5 in one December 2026 review, mostly withdrawal delays and foreigner-KYC trouble).</p>
               <p class="ex-safety"><strong>Verdict:</strong> Thailand&rsquo;s biggest licensed exchange, a real baht on-ramp with a real order book — but a 0.25% fee is expensive, the 2021 hack and the 2026 SEC complaint must be weighed, and it is completely closed to readers in Afghanistan. Not a free-earning site. Campaign: <a href="https://www.bitkub.com/en/blog/bitkub-x-the-social-warrior-ss3-2026nov13-Rl1q4lIeqLUKZSc8xvcQfA" target="_blank" rel="noopener">Bitkub x The Social Warrior SS3</a>. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.bitkub.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.bitkub.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>Rain</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">RA</span><h3>Rain</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ Afghanistan warning — read first:</strong> Rain is <strong>NOT available in Afghanistan</strong> — Rain serves residents of Bahrain, the UAE, Saudi Arabia, Kuwait, Oman, Qatar and Türkiye (one review also lists Egypt, Morocco and Jordan). Afghanistan is on no supported-countries list, and all funding rails are Gulf local currencies (BHD, AED, SAR, KWD, OMR, QAR) and Turkish lira. <strong>People in Afghanistan cannot open a Rain account.</strong> This profile is for readers in the Gulf and Türkiye. <strong>Read this first: Rain is NOT a free-earning site</strong> — it is a trading platform, and trading can lose you money.</p>
               <p class="ex-known"><strong>Known for:</strong> the Middle East&rsquo;s original licensed crypto platform — a brokerage first and an exchange second: the simple app quotes one buy/sell price, while <strong>Rain Pro</strong> is a real order book for experienced traders. <strong>150+ digital assets</strong> in the app, and 40+ assets / 300+ pairs on Rain Pro. <strong>No futures and no margin trading.</strong> Extras: staking for Ether and Solana; gold tokens PAX Gold and Tether Gold (since 11 Feb 2026); tokenized US stocks — 10 Kraken xStocks (Tesla, Apple, NVIDIA, SpaceX and others) launched 10 June 2026, for Bahraini customers only, trade-only (cannot be withdrawn, no dividends). About 45 listed coins have been cleared by the Shariyah Review Bureau, a Central Bank of Bahrain-licensed Shariah adviser — the coin list is Shariah-reviewed. More than <strong>2 million registered customers</strong> across 10 Middle Eastern markets, with over <strong>$12 billion traded since 2019</strong>.</p>
               <p class="ex-founded">Founded: 2017 in Manama, Bahrain, by Abdullah Almoaiqel, AJ Nelson, Joseph Dallago and Yehia Badawy (Dallago is CEO). Owned by Rain Financial Inc. Raised $110 million in January 2022 (led by Paradigm and Kleiner Perkins) at a reported $500 million valuation.</p>
@@ -1987,19 +2219,19 @@ html { scroll-behavior: auto; }
               <p>On 29 April 2024 about <strong>$14.8 million</strong> in Bitcoin, Ether, Solana and XRP left Rain&rsquo;s wallets. Rain said nothing for two weeks, until the investigator ZachXBT reported the transfers on 13 May; co-founder AJ Nelson then said Rain had replaced all assets from its own funds. On 14 January 2025 a joint statement by the United States, Japan and South Korea attributed a <strong>$16.13 million</strong> theft from Rain Management to North Korea (the TraderTraitor method — social engineering leading an employee to install malware). Rain says it keeps 98% of customer crypto in cold storage (regulatory minimum 90%), splits private keys across bank safety deposit boxes, holds customer cash in CBB-regulated bank accounts, backs assets one-to-one, undergoes periodic independent audits and carries insurance including fraud cover — but it names no auditor or insurer and gives no coverage limit. <strong>Honest gap: Rain publishes NO public proof of reserves.</strong> Account protections: 2FA, trusted-device email approval for new logins, address whitelisting for crypto sends, and eKey 2.0 (Bahrain&rsquo;s national digital ID) for new Bahraini customers since September 2026. Trustpilot is low: 2.2/5 from 210 reviews.</p>
               <p class="ex-safety"><strong>Verdict:</strong> the Gulf&rsquo;s first licensed exchange, with three real licences, a Shariah-reviewed coin list and very cheap Rain Pro fees — but a $14.8 million breach disclosed two weeks late, no public proof of reserves, and it is completely closed to readers in Afghanistan. Not a free-earning site. Links: <a href="https://www.rain.com/offers/rain-affiliate-program" target="_blank" rel="noopener">Affiliate programme</a> · <a href="https://Rainturk.com/offers/rain-referral-program-adgm" target="_blank" rel="noopener">Referral programme</a> · <a href="https://www.rain.com/landing/rain-pro" target="_blank" rel="noopener">Rain Pro</a>. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://www.rain.com" target="_blank" rel="noopener">Visit the official site</a>
+                <a class="btn btn-gold btn-sm" href="https://www.rain.com" target="_blank" rel="noopener">Official Website</a>
               </div>
             </article>
             <article class="card exchange-card">
-              <h3>BitMart — CLOSED (warning)</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">B—</span><h3>BitMart — CLOSED (warning)</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ BitMart is closing — do not deposit.</strong> BitMart announced an orderly wind-down on 26 July 2026: new registrations stopped that day, all spot and futures trading ceased on 26 August 2026, and platform operations officially end on 31 January 2027. A restructuring proposal dated 30 September 2026 admits an asset-balance shortfall tied to the December 2021 hack (about $150–196M stolen) and offers users a pro-rata distribution, a Restitution Token or a Continuum Token — not yet court-approved. <strong>Update (7 December 2026): hacked again 3 Nov 2026 (~$391,000); shutdown now set for 31 Jan 2027; court approval sought Dec 2026–Jan 2027.</strong> BitMart was hacked AGAIN on 3 November 2026 — suspicious withdrawals of about $391,000 from BitMart-linked wallets across three blockchains; founder Sheldon Xia said the damage was limited but did not disclose the exact loss, and Bitquery linked the attacking wallet to the Mercado Bitcoin hack the same day. Xia also said the security team is severely understaffed as staff leave during restructuring. BitMart said in July 2026 it would cease operations in January 2027 (shutdown date now 31 January 2027); since then it has faced withdrawal delays and account freezes, proposed a restructuring plan (distribution of liquid assets + recovery-linked tokens), and plans to seek court approval in December 2026 or January 2027. <strong>Do not transfer any further assets to a BitMart account.</strong> Source: <a href="https://bitmart.zendesk.com/hc/en-us/articles/53544595916059-Important-Notice-Regarding-the-Orderly-Cessation-of-BitMart-Operations" target="_blank" rel="noopener">BitMart Help Centre</a>.</p>
             </article>
             <article class="card exchange-card">
-              <h3>CoinEx — CLOSED (warning)</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">C—</span><h3>CoinEx — CLOSED (warning)</h3></div>
               <p class="ex-afghan-warning"><strong>⚠️ CoinEx is closing — do not sign up, existing users must withdraw.</strong> CoinEx announced on 15 September 2026 that it has decided to cease operations and enter an orderly cessation process: new registrations stopped that day, all spot trading ceased 29 September 2026, and the platform ceases operations on <strong>22 December 2026 at 02:00 UTC</strong>. Withdrawals remain available until 22 December 2026, 02:00 UTC; after that, unclaimed USDT goes into independent custody with a 5% monthly custody fee, and claims are possible via support@coinex.com until 22 August 2028. CoinEx says its 15 September notice was its final announcement — any later &lsquo;new CoinEx announcement&rsquo; is fraudulent, and CoinEx will never ask for private keys, passwords or verification codes. CoinEx Wallet and CoinEx Vault are separate products and are NOT part of the shutdown. Source: <a href="https://www.coinex.com/en/announcements/detail/53539656293908" target="_blank" rel="noopener">CoinEx official announcement</a>.</p>
             </article>
             <article class="card exchange-card">
-              <h3>AscendEX — CLOSED (warning)</h3>
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">A—</span><h3>AscendEX — CLOSED (warning)</h3></div>
               <p class="ex-afghan-warning"><strong>⚠️ CLOSED — AscendEX shut down on 1 July 2026.</strong> After withdrawal delays in June 2026, the exchange stopped all trading, deposits and new accounts, and said it cannot guarantee users will get their money back. Withdrawals are under manual review only. <strong>Do NOT deposit anything into AscendEX</strong>, and do not trust any site or account claiming it has reopened. If you had funds there, keep your account records and report to your local regulator or police, as investigator ZachXBT advised. Background: launched 2018 as BitMax, rebranded March 2021; official notice 6 July 2026 cited lack of an EU MiCA licence plus &ldquo;regulatory, financial and operational considerations&rdquo; and said it &ldquo;cannot guarantee the timing or amount of any asset recovery&rdquo;; on 26 June 2026 ZachXBT warned of withdrawal delays and near-empty hot wallets, after a $240M+ one-day reserve drop on 20 June 2026; in December 2021 a ~$77–78M hot-wallet hack (Lazarus Group) hit the exchange — users were said to be fully reimbursed; no public proof of reserves was ever published and it held no top-tier licence; India&rsquo;s FIU issued a non-compliance notice in 2025. Sources: <a href="https://cryptonews.com/news/ascendex-collapse-liquidity-crisis-user-funds/" target="_blank" rel="noopener">CryptoNews</a>; <a href="https://cryptobriefing.com/ascendex-ceases-operations-zachxbt-warning/" target="_blank" rel="noopener">Crypto Briefing</a>.</p>
             </article>
           </div>
@@ -2035,23 +2267,60 @@ html { scroll-behavior: auto; }
         </div>
       </div>
     </footer>
+<div class="drawer" id="menuPanel">
+<div class="drawer-head">
+<span class="drawer-brand"><img src="../images/logo-gold-coin.webp" alt="" width="32" height="32"> Crypto Earning Tips</span>
+<button class="drawer-close" id="menuClose" type="button" aria-label="Close menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<nav class="menu-links" aria-label="Menu">
+<a href="../" data-nav="top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg> Home</a>
+<a href="../earning-sites/" data-nav="sites"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.2c-.6-1-1.7-1.4-3-1.4-1.7 0-3 .9-3 2.2 0 2.9 6 1.5 6 4 0 1.3-1.3 2.2-3 2.2-1.3 0-2.4-.5-3-1.4"/></svg> Earning Sites</a>
+<a href="../live-prices/" data-nav="prices"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14.5 4-4.5 3 2.5L19 7"/></svg> Live Prices</a>
+<a href="../airdrops/" data-nav="airdrops"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.3 6 10.5A6 6 0 0 1 6 13.5C6 9.3 12 3 12 3z"/></svg> Airdrops</a>
+<a href="../gift-codes/" data-nav="gift-codes"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4"/><path d="M5 12v9h14v-9M12 8v13"/><path d="M12 8c-1.5 0-4-.3-4-2.2C8 4 10 3.5 11 4.4 11.8 5.2 12 8 12 8zm0 0c1.5 0 4-.3 4-2.2 0-1.8-2-2.3-3-1.4C12.2 5.2 12 8 12 8z"/></svg> Gift Codes</a>
+<a href="../tools/" data-nav="tools"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg> Tools</a>
+<a href="../exchanges/" data-nav="exchanges" aria-current="page"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h13M13.5 3.5 17 7l-3.5 3.5M20 17H7M10.5 13.5 7 17l3.5 3.5"/></svg> Exchanges</a>
+<a href="../news/" data-nav="news"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2V5z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h6M7 13h6M7 17h6"/></svg> News</a>
+<a href="../latest-post/" data-nav="latest-post"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg> Latest Post</a>
+<a href="../faq/" data-nav="faq"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3A2.6 2.6 0 0 1 12 7.5c1.4 0 2.5 1 2.5 2.2 0 1.7-2.3 2-2.3 3.6"/><path d="M12 17h.01"/></svg> FAQ</a>
+<a href="../about/" data-nav="about"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg> About</a>
+<a href="../contact/" data-nav="contact"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg> Contact</a>
+</nav>
+<div class="drawer-foot">
+<a class="btn btn-gold" href="https://t.me/CryptoEarningTips" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 18.8 19.3c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.3-4.7L19.2 7c.4-.3-.1-.5-.6-.2L7.6 13.2 3 11.8c-1-.3-1-1 .2-1.5l18-6.9c.8-.3 1.6.2 1.3.7Z"/></svg> Join the Telegram Group</a>
+<p class="drawer-note">Free guides — checked before we share them.</p>
+</div>
+</div>
+<div class="menu-scrim" id="menuScrim"></div>
 <script>
-      (function () {
-        var btn = document.getElementById("menuBtn");
-        var panel = document.getElementById("menuPanel");
-        if (!btn || !panel) return;
-        function close() { panel.classList.remove("is-open"); btn.setAttribute("aria-expanded", "false"); }
-        btn.addEventListener("click", function (e) {
-          e.stopPropagation();
-          var open = panel.classList.toggle("is-open");
-          btn.setAttribute("aria-expanded", open ? "true" : "false");
-        });
-        document.addEventListener("click", function (e) {
-          if (!panel.contains(e.target) && e.target !== btn) close();
-        });
-        document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
-        panel.addEventListener("click", function (e) { if (e.target.closest("a")) close(); });
-      })();
-    </script>
+(function () {
+var btn = document.getElementById("menuBtn");
+var panel = document.getElementById("menuPanel");
+var scrim = document.getElementById("menuScrim");
+var closeBtn = document.getElementById("menuClose");
+if (!btn || !panel) return;
+function setOpen(open) {
+panel.classList.toggle("is-open", open);
+if (scrim) scrim.classList.toggle("is-open", open);
+document.body.classList.toggle("menu-open", open);
+btn.setAttribute("aria-expanded", open ? "true" : "false");
+}
+function close() { setOpen(false); }
+btn.addEventListener("click", function (e) {
+e.stopPropagation();
+var open = !panel.classList.contains("is-open");
+setOpen(open);
+if (open && closeBtn) closeBtn.focus();
+});
+if (closeBtn) closeBtn.addEventListener("click", function () { close(); btn.focus(); });
+if (scrim) scrim.addEventListener("click", function () { close(); });
+document.addEventListener("keydown", function (e) {
+if (e.key === "Escape" && panel.classList.contains("is-open")) { close(); btn.focus(); }
+});
+panel.addEventListener("click", function (e) {
+if (e.target.closest("a")) close();
+});
+})();
+</script>
   </body>
 </html>
