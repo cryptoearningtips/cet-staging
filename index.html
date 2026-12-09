@@ -308,7 +308,8 @@ border-bottom: 1px solid var(--line-gold);
 content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
 background:
 radial-gradient(760px 420px at 88% 4%, rgba(227, 179, 65, .20), transparent 62%),
-linear-gradient(97deg, rgba(4, 9, 22, .96) 24%, rgba(4, 9, 22, .82) 55%, rgba(4, 9, 22, .45) 100%);
+linear-gradient(0deg, rgba(4, 9, 22, .55), rgba(4, 9, 22, 0) 48%),
+linear-gradient(97deg, rgba(4, 9, 22, .97) 30%, rgba(4, 9, 22, .86) 55%, rgba(4, 9, 22, .45) 100%);
 }
 .hero::after {
 content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 130px; z-index: -1; pointer-events: none;
@@ -519,9 +520,9 @@ font-size: .78rem; color: var(--ink-soft); margin-top: 10px;
 
 /* airdrops */
 .airdrop-badge {
-font-size: .72rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase;
+font-size: .7rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase;
 background: var(--gold-grad); color: #221a04;
-padding: 5px 10px; border-radius: 999px; max-width: 100%; text-align: center;
+padding: 5px 9px; border-radius: 999px; max-width: 100%; text-align: center; line-height: 1.3; text-wrap: balance;
 box-shadow: 0 6px 14px -6px rgba(223, 177, 63, .6);
 }
 .airdrop-id { display: flex; align-items: center; gap: 12px; min-width: 0; }
@@ -540,7 +541,7 @@ object-fit: cover; border: 1px solid var(--line-gold); background: var(--surface
 .airdrop-steps li::marker { color: var(--gold-deep); font-weight: 800; }
 .airdrop-steps li strong { color: var(--ink); }
 .airdrop-meta {
-margin-top: auto; padding-top: 12px; border-top: 1px dashed var(--line);
+padding-top: 12px; border-top: 1px dashed var(--line);
 display: flex; flex-direction: column; gap: 7px; font-size: .92rem;
 }
 .airdrop-meta .meta-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 14px; }
@@ -1209,6 +1210,21 @@ display: inline-flex; align-items: center; min-height: 40px; padding: 9px 6px;
 .feat-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .feat-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* ============================================================
+Phase 3 polish (2026-12-09): bottom-pinned card footers. Each card
+system carries exactly ONE margin-top:auto, so a stretched card's
+free space lands in a single gap directly above its pinned footer
+cluster (button + verified line) — never between content blocks
+(e.g. warning box / deadline) and never below the button. Grid
+cards are explicitly full-height.
+============================================================ */
+.cards > .card, .ex-grid > .card, .feat-grid > .feat-card, .news-grid > .news-card, .steps > .step { height: 100%; }
+.airdrop-meta ~ .card-actions { margin-top: auto; }
+.exchange-card .card-actions { margin-top: auto; }
+.feat-card .pay, .feat-card .feat-meta { margin-top: auto; }
+.feat-card .card-actions { margin-top: 6px; }
+.redeem-note { margin-top: auto; }
 
 </style>
   </head>
