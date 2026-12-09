@@ -517,6 +517,7 @@ border-bottom: 1px solid var(--line-gold);
 content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
 background:
 radial-gradient(760px 420px at 88% 4%, rgba(227, 179, 65, .20), transparent 62%),
+radial-gradient(900px 360px at 27% 57%, rgba(4, 9, 22, .36), rgba(4, 9, 22, 0) 72%),
 linear-gradient(0deg, rgba(4, 9, 22, .55), rgba(4, 9, 22, 0) 48%),
 linear-gradient(97deg, rgba(4, 9, 22, .97) 30%, rgba(4, 9, 22, .86) 55%, rgba(4, 9, 22, .45) 100%);
 }
@@ -611,7 +612,7 @@ box-shadow: 0 0 0 0 rgba(61, 220, 132, .45); animation: live-pulse 2.2s ease-out
 .crumbs a:hover { text-decoration: underline; }
 
 /* steps */
-.steps { display: grid; gap: 14px; grid-template-columns: 1fr; }
+.steps { display: grid; gap: 14px; grid-template-columns: 1fr; align-items: start; }
 .step {
 background: var(--card-grad);
 border: 1px solid var(--line); border-radius: var(--radius);
@@ -641,7 +642,7 @@ transition: background .15s ease, color .15s ease, border-color .15s ease, trans
 [data-theme="light"] .chip[aria-pressed="true"] { background: var(--navy); color: var(--on-navy); border-color: var(--navy); box-shadow: var(--shadow-sm); }
 
 /* site cards — one card system for every grid on the site */
-.cards { display: grid; gap: 16px; grid-template-columns: 1fr; }
+.cards { display: grid; gap: 16px; grid-template-columns: 1fr; align-items: start; }
 .card {
 background: var(--card-grad);
 border: 1px solid var(--line); border-radius: var(--radius);
@@ -774,7 +775,7 @@ display: flex; gap: 14px; align-items: flex-start;
 .airdrop-safety strong { font-family: "Sora", sans-serif; }
 
 /* gift codes */
-.gift-layout { display: grid; gap: 16px; grid-template-columns: 1fr; }
+.gift-layout { display: grid; gap: 16px; grid-template-columns: 1fr; align-items: start; }
 .redeem-box {
 background: var(--card-grad);
 border: 1px solid var(--line); border-radius: var(--radius);
@@ -932,7 +933,7 @@ display: flex; flex-direction: column; gap: 10px;
 }
 
 /* news */
-.news-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+.news-grid { display: grid; gap: 16px; grid-template-columns: 1fr; align-items: start; }
 .news-card {
 background: var(--card-grad);
 border: 1px solid var(--line); border-radius: var(--radius);
@@ -1232,7 +1233,7 @@ background: color-mix(in srgb, var(--bg-soft) 65%, transparent);
 body.menu-open { overflow: hidden; }
 
 /* ---------- exchanges ---------- */
-.ex-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+.ex-grid { display: grid; gap: 16px; grid-template-columns: 1fr; align-items: start; }
 @media (min-width: 900px) { .ex-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .exchange-card h4 { font-family: "Sora", sans-serif; font-size: 1rem; margin-top: 6px; color: var(--ink); }
 .ex-known { color: var(--ink-soft); font-size: .97rem; }
@@ -1378,7 +1379,7 @@ gap: 10px 18px; margin-top: 16px;
 }
 
 /* home: featured cards */
-.feat-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+.feat-grid { display: grid; gap: 16px; grid-template-columns: 1fr; align-items: start; }
 .feat-grid > * { min-width: 0; }
 .feat-card {
 background: linear-gradient(168deg, var(--surface-2) 0%, var(--surface) 62%);
@@ -1421,14 +1422,13 @@ display: inline-flex; align-items: center; min-height: 40px; padding: 9px 6px;
 }
 
 /* ============================================================
-Phase 3 polish (2026-12-09): bottom-pinned card footers. Each card
-system carries exactly ONE margin-top:auto, so a stretched card's
-free space lands in a single gap directly above its pinned footer
-cluster (button + verified line) — never between content blocks
-(e.g. warning box / deadline) and never below the button. Grid
-cards are explicitly full-height.
+Phase 3 polish + fix 2 (2026-12-09): NATURAL card heights — every
+card grid sets align-items:start and there is NO height:100%
+stretch rule, so each card is exactly as tall as its own content
+(no blank voids inside short cards). Each card system still
+carries ONE margin-top:auto pinning below: harmless at natural
+height, and it keeps any residual stretched case tidy.
 ============================================================ */
-.cards > .card, .ex-grid > .card, .feat-grid > .feat-card, .news-grid > .news-card, .steps > .step { height: 100%; }
 .airdrop-meta ~ .card-actions { margin-top: auto; }
 .exchange-card .card-actions { margin-top: auto; }
 .feat-card .pay, .feat-card .feat-meta { margin-top: auto; }
