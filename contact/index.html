@@ -1201,6 +1201,16 @@ height, and it keeps any residual stretched case tidy.
 .feat-card .card-actions { margin-top: 6px; }
 .redeem-note { margin-top: auto; }
 
+
+/* ===== Phase 4 broadcast layer ===== */
+.cet-strip,.cet-breaking,.cet-panel,.cet-market-card,.cet-lower-third,.cet-newsroom,.cet-endcard,.cet-segment,.cet-live-bug,.cet-clock{--cet-up:#2ee59d;--cet-down:#ff6b5e;--cet-live:#e5322d;--cet-plate:linear-gradient(165deg,var(--navy-2,#13264c),var(--navy,#081226) 70%);--cet-on-plate:var(--on-navy,#f5efdd);--cet-on-plate-soft:var(--on-navy-soft,#b3c0da);--cet-hair:var(--line-gold,rgba(227,179,65,.42));font-variant-numeric:tabular-nums;}[data-theme="light"] .cet-panel,[data-theme="light"] .cet-market-card,[data-theme="light"] .cet-newsroom{--cet-up:#0e7a45;--cet-down:#b42318;}.cet-live-bug{display:inline-flex;align-items:center;gap:7px;flex:none;padding:4px 10px 4px 8px;border:1px solid var(--cet-hair);border-radius:999px;background:rgba(4,9,22,.55);color:var(--cet-on-plate-soft);font-family:"Sora","Manrope",system-ui,sans-serif;font-size:.68rem;font-weight:800;letter-spacing:.16em;line-height:1;text-transform:uppercase;white-space:nowrap}.cet-live-bug .cet-dot{width:8px;height:8px;border-radius:50%;flex:none;background:#8a94a6;box-shadow:0 0 0 3px rgba(138,148,166,.18)}.cet-live-bug.cet-is-live{color:#fff;border-color:rgba(229,50,45,.65);background:linear-gradient(180deg,#c81e1a,#a3120f)}.cet-live-bug.cet-is-live .cet-dot{background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.55);animation:cet-pulse 1.6s ease-out infinite}.cet-live-bug.cet-is-offline{color:var(--cet-on-plate-soft)}@keyframes cet-pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.5)}70%{box-shadow:0 0 0 7px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}.cet-header-bug{display:none}@media(min-width:900px){.cet-header-bug{display:inline-flex}}.cet-strip{position:relative;display:flex;align-items:stretch;gap:0;background:var(--cet-plate);color:var(--cet-on-plate);border-block:1px solid var(--cet-hair);overflow:hidden}.cet-strip-label{display:flex;align-items:center;gap:8px;flex:none;padding:7px 10px 7px 14px;border-right:1px solid var(--cet-hair);background:rgba(4,9,22,.45);z-index:2}.cet-strip-clock{display:none;color:var(--cet-on-plate-soft);font-size:.72rem;font-weight:700;letter-spacing:.08em;white-space:nowrap}@media(min-width:720px){.cet-strip-clock{display:inline}}.cet-ticker{flex:1 1 auto;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent);mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent)}.cet-ticker-track{display:flex;width:max-content;animation:cet-crawl 42s linear infinite}.cet-strip:hover .cet-ticker-track,.cet-strip:focus-within .cet-ticker-track,.cet-strip.cet-ticker-paused .cet-ticker-track{animation-play-state:paused}@keyframes cet-crawl{from{transform:translateX(0)}to{transform:translateX(-50%)}}.cet-ticker-group{display:flex;align-items:center;flex:none}.cet-tick{display:inline-flex;align-items:baseline;gap:7px;padding:8px 16px;border-right:1px solid rgba(227,179,65,.16);white-space:nowrap;font-size:.82rem}.cet-tick-sym{font-family:"Sora","Manrope",system-ui,sans-serif;font-weight:800;letter-spacing:.06em;color:var(--gold-bright,#f6d67c)}.cet-tick-price{font-weight:700;color:var(--cet-on-plate)}.cet-tick-change{font-weight:700;font-size:.78rem}.cet-strip-pause{flex:none;align-self:center;margin:0 8px;width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--cet-hair);border-radius:50%;background:rgba(4,9,22,.45);color:var(--cet-on-plate);cursor:pointer;font-size:.7rem}.cet-strip-pause:hover{border-color:var(--gold,#e3b341)}.cet-strip-pause:focus-visible,.cet-strip a:focus-visible{outline:2px solid var(--gold,#e3b341);outline-offset:2px}.cet-up{color:var(--cet-up)}.cet-down{color:var(--cet-down)}.cet-flat{color:var(--cet-on-plate-soft,#a9b7d4)}[data-theme="light"] .cet-panel .cet-flat,[data-theme="light"] .cet-market-card .cet-flat{color:var(--ink-soft,#4a5872)}.cet-flash-up,.cet-flash-down{border-radius:4px;transition:background-color .25s ease}.cet-flash-up{background:rgba(46,229,157,.22)}.cet-flash-down{background:rgba(255,107,94,.22)}.cet-breaking{display:flex;align-items:stretch;gap:0;overflow:hidden;background:var(--cet-plate);color:var(--cet-on-plate);border:1px solid var(--cet-hair);border-radius:var(--radius-sm,14px)}.cet-breaking-tag{flex:none;display:flex;align-items:center;padding:10px 14px;background:linear-gradient(180deg,#c81e1a,#a3120f);color:#fff;font-family:"Sora","Manrope",system-ui,sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.cet-breaking-body{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:10px 16px;min-width:0}.cet-breaking-body strong{font-family:"Sora","Manrope",system-ui,sans-serif;font-size:1rem;line-height:1.3}.cet-breaking-body span{color:var(--cet-on-plate-soft);font-size:.86rem}.cet-breaking-body time{color:var(--gold-bright,#f6d67c);font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}.cet-breaking a{color:inherit;text-decoration:none}.cet-breaking a:hover strong{text-decoration:underline;text-underline-offset:3px}.cet-segment{display:flex;align-items:center;gap:12px;margin:0 0 14px;min-width:0}.cet-segment-tag{flex:none;padding:5px 12px 5px 10px;color:#1a1206;background:var(--gold-grad,linear-gradient(135deg,#f8dc85,#e3b341 48%,#c78f14));clip-path:polygon(0 0,100% 0,calc(100% - 9px) 100%,0 100%);font-family:"Sora","Manrope",system-ui,sans-serif;font-size:.7rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase;white-space:nowrap}.cet-segment-rule{flex:1;height:1px;background:linear-gradient(90deg,var(--cet-hair),transparent)}.cet-segment-note{flex:none;color:var(--ink-soft,#a9b7d4);font-size:.76rem;font-weight:700;letter-spacing:.05em;white-space:nowrap}@media(max-width:479px){.cet-segment-note{display:none}}.cet-lower-third{position:relative;padding:16px 18px 16px 22px;overflow:hidden;background:linear-gradient(90deg,rgba(4,9,22,.88),rgba(8,18,38,.72) 72%,rgba(8,18,38,.35));border-block:1px solid var(--cet-hair);color:var(--cet-on-plate)}.cet-lower-third::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--gold-grad,linear-gradient(180deg,#f8dc85,#c78f14))}.cet-lower-third .cet-lt-kicker{display:inline-block;margin:0 0 7px;padding:3px 9px;background:rgba(227,179,65,.16);border:1px solid var(--cet-hair);border-radius:4px;color:var(--gold-bright,#f6d67c);font-family:"Sora","Manrope",system-ui,sans-serif;font-size:.68rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.cet-lower-third h2,.cet-lower-third h3{margin:0;font-family:"Sora","Manrope",system-ui,sans-serif;font-size:clamp(1.25rem,3.4vw,1.9rem);line-height:1.18;letter-spacing:-.01em;text-wrap:balance}.cet-lower-third p{margin:7px 0 0;color:var(--cet-on-plate-soft);font-size:.94rem;line-height:1.5;max-width:62ch}.cet-lower-third a{color:inherit;text-decoration:none}.cet-lower-third a:hover h2,.cet-lower-third a:hover h3{text-decoration:underline;text-underline-offset:4px}.cet-panel{position:relative;background:var(--card-grad,linear-gradient(168deg,#12234a,#0b1830 62%));border:1px solid var(--line,#22355e);border-radius:var(--radius,22px);box-shadow:var(--shadow-sm,0 12px 32px -14px rgba(0,0,0,.6));overflow:hidden}.cet-panel::before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,var(--gold,#e3b341),transparent)}.cet-panel-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:13px 18px;border-bottom:1px solid var(--line,#22355e);background:linear-gradient(180deg,rgba(227,179,65,.07),transparent)}.cet-panel-title{margin:0;font-family:"Sora","Manrope",system-ui,sans-serif;font-size:.82rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ink,#f5efdd)}.cet-panel-meta{margin-left:auto;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;color:var(--ink-soft,#a9b7d4);font-size:.76rem;font-weight:600}.cet-panel-body{padding:18px}.cet-source-note{color:var(--ink-soft,#a9b7d4);font-size:.78rem;line-height:1.5}.cet-data-msg{color:var(--ink-soft,#a9b7d4);font-size:.82rem;font-weight:600}.cet-data-msg.cet-data-error{color:var(--danger,#ff9d8f)}.cet-market-grid{display:grid;grid-template-columns:1fr;gap:14px;align-items:start}@media(min-width:480px){.cet-market-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:900px){.cet-market-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}.cet-market-card{position:relative;padding:16px 18px 14px;min-width:0;background:var(--card-grad,linear-gradient(168deg,#12234a,#0b1830 62%));border:1px solid var(--line,#22355e);border-radius:var(--radius-sm,14px)}.cet-market-card::before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,var(--cet-hair),transparent)}.cet-mc-head{display:flex;align-items:baseline;gap:9px;min-width:0}.cet-mc-sym{font-family:"Sora","Manrope",system-ui,sans-serif;font-size:1.02rem;font-weight:800;letter-spacing:.05em;color:var(--ink,#f5efdd)}.cet-mc-name{color:var(--ink-soft,#a9b7d4);font-size:.82rem;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cet-mc-pair{margin-left:auto;flex:none;color:var(--ink-soft,#a9b7d4);font-size:.68rem;font-weight:800;letter-spacing:.12em}.cet-mc-price{margin:9px 0 2px;font-family:"Sora","Manrope",system-ui,sans-serif;font-size:clamp(1.45rem,5.4vw,1.8rem);font-weight:800;line-height:1.1;letter-spacing:-.01em;color:var(--ink,#f5efdd);white-space:nowrap}.cet-change-pill{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;font-size:.78rem;font-weight:800;line-height:1.25;white-space:nowrap;background:rgba(138,148,166,.14);color:var(--ink-soft,#a9b7d4)}.cet-change-pill.cet-up{background:rgba(46,229,157,.14);color:var(--cet-up)}.cet-change-pill.cet-down{background:rgba(255,107,94,.14);color:var(--cet-down)}[data-theme="light"] .cet-change-pill.cet-up{background:#e4f3ea}[data-theme="light"] .cet-change-pill.cet-down{background:#fbeae7}.cet-mc-window{color:var(--ink-soft,#a9b7d4);font-size:.74rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}.cet-spark{display:block;width:100%;height:38px;margin:11px 0 4px;color:#8a94a6}.cet-spark svg{display:block;width:100%;height:100%}.cet-spark.cet-up{color:var(--cet-up)}.cet-spark.cet-down{color:var(--cet-down)}.cet-spark-empty{display:grid;place-items:center;height:38px;margin:11px 0 4px;color:var(--ink-soft,#a9b7d4);font-size:.76rem;font-weight:600;border-block:1px dashed var(--line,#22355e)}.cet-mc-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;padding-top:11px;border-top:1px solid var(--line,#22355e)}.cet-mc-stat{min-width:0}.cet-mc-stat dt{color:var(--ink-soft,#a9b7d4);font-size:.66rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}.cet-mc-stat dd{margin:2px 0 0;color:var(--ink,#f5efdd);font-size:.86rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cet-newsroom{display:grid;grid-template-columns:1fr;gap:0;align-items:start}@media(min-width:900px){.cet-newsroom{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}.cet-lead{padding:20px 18px;min-width:0}@media(min-width:900px){.cet-lead{padding:24px 26px;border-right:1px solid var(--line,#22355e)}}.cet-lead h3{margin:9px 0 0;font-family:"Sora","Manrope",system-ui,sans-serif;font-size:clamp(1.35rem,3.6vw,2rem);line-height:1.2;letter-spacing:-.01em;text-wrap:balance}.cet-lead p{margin:10px 0 0;color:var(--ink-soft,#a9b7d4);line-height:1.6;max-width:64ch}.cet-lead a{color:var(--ink,#f5efdd);text-decoration:none}.cet-lead a:hover h3{text-decoration:underline;text-underline-offset:4px}.cet-story-meta{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;color:var(--ink-soft,#a9b7d4);font-size:.76rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}.cet-story-meta time{color:var(--gold,#e3b341)}.cet-rundown{list-style:none;margin:0;padding:6px 18px 14px;min-width:0}@media(min-width:900px){.cet-rundown{padding:10px 22px 16px}}.cet-rundown li{padding:13px 0;border-bottom:1px solid var(--line,#22355e)}.cet-rundown li:last-child{border-bottom:0}.cet-rundown h4{margin:5px 0 0;font-family:"Sora","Manrope",system-ui,sans-serif;font-size:1rem;line-height:1.35;text-wrap:balance}.cet-rundown a{color:var(--ink,#f5efdd);text-decoration:none}.cet-rundown a:hover h4{text-decoration:underline;text-underline-offset:3px}.cet-rundown p{margin:5px 0 0;color:var(--ink-soft,#a9b7d4);font-size:.9rem;line-height:1.55}.cet-endcard{margin-top:44px;background:var(--cet-plate);color:var(--cet-on-plate);border-top:1px solid var(--cet-hair)}.cet-endcard-in{padding:34px 0 26px}.cet-endcard-brand{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}.cet-endcard-word{font-family:"Sora","Manrope",system-ui,sans-serif;font-size:clamp(1.4rem,4.6vw,2rem);font-weight:800;letter-spacing:-.01em}.cet-endcard-word .cet-gold{color:var(--gold-bright,#f6d67c)}.cet-endcard-strap{margin:8px 0 0;color:var(--cet-on-plate-soft);max-width:62ch;line-height:1.55}.cet-endcard-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 22px;margin:22px 0 0;padding:18px 0 0;border-top:1px solid rgba(227,179,65,.22)}@media(min-width:720px){.cet-endcard-links{grid-template-columns:repeat(4,minmax(0,1fr))}}.cet-endcard-links a{color:var(--cet-on-plate);text-decoration:none;font-weight:650;padding:7px 0;border-bottom:1px solid rgba(227,179,65,.12)}.cet-endcard-links a:hover{color:var(--gold-bright,#f6d67c)}.cet-endcard-links a:focus-visible{outline:2px solid var(--gold,#e3b341);outline-offset:2px}.cet-endcard-fine{margin:20px 0 0;color:var(--cet-on-plate-soft);font-size:.8rem;line-height:1.6}@media(max-width:479px){.cet-strip-label{padding:6px 8px 6px 10px}.cet-tick{padding:8px 12px;font-size:.8rem}.cet-panel-body{padding:14px}.cet-panel-head{padding:12px 14px}.cet-panel-meta{margin-left:0;width:100%}.cet-breaking{flex-direction:column}.cet-breaking-tag{padding:6px 14px}.cet-lower-third{padding:14px 14px 14px 18px}.cet-mc-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.cet-mc-stat dd{font-size:.8rem}}@media(prefers-reduced-motion:reduce){.cet-ticker{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.cet-ticker-track{animation:none}.cet-live-bug.cet-is-live .cet-dot{animation:none}.cet-flash-up,.cet-flash-down{transition:none}}
+/* Phase 4 integration extras */
+.chip, .btn-sm { min-height: 44px; }
+.cet-strip-pause { min-width: 44px; min-height: 44px; }
+.cet-hero-bug { margin-bottom: 14px; }
+.news-card.cet-lead-story { border-color: var(--gold); box-shadow: var(--shadow), var(--glow-gold, 0 0 0 1px var(--gold)); }
+.cet-tv-label { margin: 26px 0 10px; font-weight: 700; color: var(--ink-soft); }
+
 </style>
   </head>
   <body>
@@ -1216,6 +1226,7 @@ height, and it keeps any residual stretched case tidy.
           <span>Crypto Earning Tips</span>
         </a>
 
+        <span class="cet-live-bug cet-header-bug" data-live-bug role="status" aria-label="Market data connecting"><span class="cet-dot" aria-hidden="true"></span><span data-live-bug-label>Connecting</span></span>
         <span class="nav-cta">
           <a class="btn btn-gold btn-sm" href="https://t.me/CryptoEarningTips" target="_blank" rel="noopener">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 18.8 19.3c-.2 1-.8 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L7.6 13.2 2.9 11.7c-1-.3-1-1 .2-1.5l18.3-7c.8-.3 1.6.2 1.5.8Z"/></svg>
@@ -1231,12 +1242,14 @@ height, and it keeps any residual stretched case tidy.
     </div>
 
     
-    <div class="content">
+    <div class="cet-strip" data-live-strip aria-label="Live crypto prices"><div class="cet-strip-label"><span class="cet-live-bug " data-live-bug role="status" aria-label="Market data connecting"><span class="cet-dot" aria-hidden="true"></span><span data-live-bug-label>Connecting</span></span><span class="cet-strip-clock cet-clock" data-live-clock aria-hidden="true">--:--:--</span></div><div class="cet-ticker"><div class="cet-ticker-track"><div class="cet-ticker-group"><span class="cet-tick"><span class="cet-tick-sym">BTC</span> <span class="cet-tick-price" data-live-symbol="BTC" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="BTC" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">ETH</span> <span class="cet-tick-price" data-live-symbol="ETH" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="ETH" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">SOL</span> <span class="cet-tick-price" data-live-symbol="SOL" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="SOL" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">XRP</span> <span class="cet-tick-price" data-live-symbol="XRP" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="XRP" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">BNB</span> <span class="cet-tick-price" data-live-symbol="BNB" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="BNB" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">DOGE</span> <span class="cet-tick-price" data-live-symbol="DOGE" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="DOGE" data-live-field="change">—</span></span></div><div class="cet-ticker-group" aria-hidden="true"><span class="cet-tick"><span class="cet-tick-sym">BTC</span> <span class="cet-tick-price" data-live-symbol="BTC" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="BTC" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">ETH</span> <span class="cet-tick-price" data-live-symbol="ETH" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="ETH" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">SOL</span> <span class="cet-tick-price" data-live-symbol="SOL" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="SOL" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">XRP</span> <span class="cet-tick-price" data-live-symbol="XRP" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="XRP" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">BNB</span> <span class="cet-tick-price" data-live-symbol="BNB" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="BNB" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">DOGE</span> <span class="cet-tick-price" data-live-symbol="DOGE" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="DOGE" data-live-field="change">—</span></span></div></div></div><button class="cet-strip-pause" type="button" data-live-pause aria-pressed="false" aria-label="Pause live ticker">❚❚</button></div>
+<div class="content">
 <nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><a href="../">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">Contact</span></div></nav>
 <main>
 <section id="contact">
         <div class="wrap">
-          <div class="sec-head">
+          <p class="cet-segment"><span class="cet-segment-tag">Community</span><span class="cet-segment-rule" aria-hidden="true"></span></p>
+<div class="sec-head">
 <span class="sec-kicker">Contact</span>
             <h1>Contact</h1>
             <p>Questions, corrections, and business inquiries — one email reaches the owner directly.</p>
@@ -1259,8 +1272,9 @@ height, and it keeps any residual stretched case tidy.
     
 </main>
     </div>
-<footer>
+<footer class="cet-endcard">
       <div class="wrap">
+        <div class="cet-endcard-brand"><img src="../images/logo-gold-coin.webp" alt="" width="40" height="40"><span class="cet-endcard-word">Crypto <span class="cet-gold">Earning</span> Tips</span><span class="cet-live-bug " data-live-bug role="status" aria-label="Market data connecting"><span class="cet-dot" aria-hidden="true"></span><span data-live-bug-label>Connecting</span></span></div><p class="cet-endcard-strap">Free-earning guides, checked by hand — costs stated on every card, scam warnings included, no income guarantees.</p>
         <div class="foot-in">
           <strong style="font-family:'Sora',sans-serif; color:var(--ink)">Crypto Earning Tips</strong>
           <nav aria-label="Footer">
@@ -1341,5 +1355,342 @@ if (e.target.closest("a")) close();
 });
 })();
 </script>
-  </body>
+  <script>
+/* Crypto Earning Tips — Phase 4 live market data (vanilla JS, no keys).
+   Primary: Binance public market data (data-api.binance.vision),
+   one 24hr ticker request for all six symbols.
+   Fallback: CoinGecko simple/price (price + 24h change only).
+   Honesty contract: nothing is labelled LIVE until real data has
+   arrived and is <2 minutes old; placeholders are "—", never
+   invented numbers; on failure the last real values stay, clearly
+   stamped with their update time, or "never" if none arrived. */
+(function () {
+  "use strict";
+  if (window.__cetLiveInit) return;
+  window.__cetLiveInit = true;
+
+  var COINS = [
+    { sym: "BTC", pair: "BTCUSDT", cg: "bitcoin" },
+    { sym: "ETH", pair: "ETHUSDT", cg: "ethereum" },
+    { sym: "SOL", pair: "SOLUSDT", cg: "solana" },
+    { sym: "XRP", pair: "XRPUSDT", cg: "ripple" },
+    { sym: "BNB", pair: "BNBUSDT", cg: "binancecoin" },
+    { sym: "DOGE", pair: "DOGEUSDT", cg: "dogecoin" }
+  ];
+  var POLL_MS = 45000, FRESH_MS = 120000, SPARK_MS = 300000, TIMEOUT_MS = 8000;
+
+  var last = {};          // sym -> {price, change, high, low, quoteVol}
+  var lastOkAt = 0;       // epoch ms of last successful fetch
+  var lastSparkAt = 0;
+  var source = "";        // "Binance" | "CoinGecko" | "Binance + CoinGecko"
+  var paused = false, inFlight = false, timer = null;
+  var reduceMotion = false;
+  try {
+    reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  } catch (e) { /* keep false */ }
+
+  function $(sel, root) {
+    return Array.prototype.slice.call((root || document).querySelectorAll(sel));
+  }
+  function num(v) {
+    var n = typeof v === "number" ? v : parseFloat(v);
+    return isFinite(n) ? n : NaN;
+  }
+  function fmtPrice(p) {
+    if (!isFinite(p)) return "—";
+    var d = p >= 100 ? 2 : p >= 1 ? 4 : p >= 0.01 ? 4 : 6;
+    try {
+      return new Intl.NumberFormat("en-US", {
+        style: "currency", currency: "USD",
+        minimumFractionDigits: d, maximumFractionDigits: d
+      }).format(p);
+    } catch (e) { return "$" + p.toFixed(d); }
+  }
+  function fmtChange(c) {
+    if (!isFinite(c)) return "—";
+    var arrow = c > 0 ? "▲ " : c < 0 ? "▼ " : "";
+    return arrow + (c > 0 ? "+" : c < 0 ? "−" : "") + Math.abs(c).toFixed(2) + "%";
+  }
+  function fmtCompact(v) {
+    if (!isFinite(v)) return "—";
+    try {
+      return new Intl.NumberFormat("en-US", {
+        style: "currency", currency: "USD",
+        notation: "compact", maximumFractionDigits: 2
+      }).format(v);
+    } catch (e) { return fmtPrice(v); }
+  }
+  function clock(ts) {
+    var d = new Date(ts), p = function (n) { return (n < 10 ? "0" : "") + n; };
+    return p(d.getHours()) + ":" + p(d.getMinutes()) + ":" + p(d.getSeconds());
+  }
+  function dirClass(c) { return c > 0 ? "cet-up" : c < 0 ? "cet-down" : "cet-flat"; }
+
+  function fetchJSON(url) {
+    var opts = { headers: { "Accept": "application/json" } };
+    var ctl = null, kill = null;
+    try {
+      if (window.AbortController) {
+        ctl = new AbortController();
+        opts.signal = ctl.signal;
+        kill = setTimeout(function () { try { ctl.abort(); } catch (e) {} }, TIMEOUT_MS);
+      }
+    } catch (e) { /* fetch without timeout */ }
+    return fetch(url, opts).then(function (r) {
+      if (kill) clearTimeout(kill);
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }, function (err) {
+      if (kill) clearTimeout(kill);
+      throw err;
+    });
+  }
+
+  function fromBinance() {
+    var symbols = encodeURIComponent(JSON.stringify(COINS.map(function (c) { return c.pair; })));
+    return fetchJSON("https://data-api.binance.vision/api/v3/ticker/24hr?symbols=" + symbols)
+      .then(function (rows) {
+        if (!Array.isArray(rows)) throw new Error("bad shape");
+        var out = {};
+        rows.forEach(function (r) {
+          var coin = null;
+          COINS.forEach(function (c) { if (c.pair === r.symbol) coin = c; });
+          if (!coin) return;
+          var price = num(r.lastPrice), change = num(r.priceChangePercent);
+          if (!(price > 0) || !isFinite(change)) return;
+          out[coin.sym] = {
+            price: price, change: change,
+            high: num(r.highPrice), low: num(r.lowPrice),
+            quoteVol: num(r.quoteVolume)
+          };
+        });
+        return out;
+      });
+  }
+
+  function fromCoinGecko() {
+    var ids = COINS.map(function (c) { return c.cg; }).join(",");
+    return fetchJSON("https://api.coingecko.com/api/v3/simple/price?ids=" + ids +
+        "&vs_currencies=usd&include_24hr_change=true")
+      .then(function (data) {
+        if (!data || typeof data !== "object") throw new Error("bad shape");
+        var out = {};
+        COINS.forEach(function (c) {
+          var row = data[c.cg];
+          if (!row) return;
+          var price = num(row.usd), change = num(row.usd_24h_change);
+          if (!(price > 0) || !isFinite(change)) return;
+          out[c.sym] = { price: price, change: change, high: NaN, low: NaN, quoteVol: NaN };
+        });
+        return out;
+      });
+  }
+
+  function count(o) { return Object.keys(o).length; }
+
+  function render() {
+    COINS.forEach(function (c) {
+      var d = last[c.sym];
+      if (!d) return;
+      $("[data-live-symbol='" + c.sym + "']").forEach(function (el) {
+        var field = el.getAttribute("data-live-field");
+        try {
+          if (field === "price") {
+            var prev = el.__cetPrice;
+            el.textContent = fmtPrice(d.price);
+            if (!reduceMotion && isFinite(prev) && prev !== d.price) {
+              var cls = d.price > prev ? "cet-flash-up" : "cet-flash-down";
+              el.classList.remove("cet-flash-up", "cet-flash-down");
+              void el.offsetWidth; /* restart the flash */
+              el.classList.add(cls);
+              setTimeout(function () { el.classList.remove(cls); }, 900);
+            }
+            el.__cetPrice = d.price;
+          } else if (field === "change") {
+            el.textContent = fmtChange(d.change);
+            el.classList.remove("cet-up", "cet-down", "cet-flat");
+            el.classList.add(dirClass(d.change));
+          } else if (field === "high") {
+            el.textContent = isFinite(d.high) ? fmtPrice(d.high) : "—";
+          } else if (field === "low") {
+            el.textContent = isFinite(d.low) ? fmtPrice(d.low) : "—";
+          } else if (field === "volume") {
+            el.textContent = fmtCompact(d.quoteVol);
+          }
+        } catch (e) { /* one bad node never breaks the rest */ }
+      });
+    });
+    var stamp = lastOkAt ? "Last updated " + clock(lastOkAt) : "Last updated never";
+    $("[data-live-updated]").forEach(function (el) { el.textContent = stamp; });
+    $("[data-live-source]").forEach(function (el) {
+      el.textContent = source ? "Source: " + source : "";
+    });
+    updateBug();
+  }
+
+  function updateBug() {
+    var live = lastOkAt > 0 && (Date.now() - lastOkAt) < FRESH_MS && !paused;
+    $("[data-live-bug]").forEach(function (el) {
+      el.classList.toggle("cet-is-live", live);
+      el.classList.toggle("cet-is-offline", !live);
+      var label = el.querySelector("[data-live-bug-label]");
+      if (label) label.textContent = live ? "Live" : (paused ? "Paused" : "Offline");
+      el.setAttribute("aria-label", live
+        ? "Live market data, updated " + clock(lastOkAt)
+        : "Market data offline" + (lastOkAt ? ", last updated " + clock(lastOkAt) : ""));
+    });
+    $("[data-live-clock]").forEach(function (el) {
+      el.textContent = lastOkAt ? clock(lastOkAt) : "--:--:--";
+    });
+  }
+
+  function setMessage(text, isError) {
+    $("[data-live-message]").forEach(function (el) {
+      el.textContent = text;
+      el.classList.toggle("cet-data-error", !!isError);
+    });
+  }
+
+  function drawSpark(el, closes, change) {
+    var min = Math.min.apply(null, closes), max = Math.max.apply(null, closes);
+    var span = (max - min) || 1;
+    var pts = closes.map(function (v, i) {
+      var x = (i / (closes.length - 1)) * 100;
+      var y = 30 - ((v - min) / span) * 26;
+      return x.toFixed(1) + "," + y.toFixed(1);
+    }).join(" ");
+    el.classList.remove("cet-spark-empty", "cet-up", "cet-down", "cet-flat");
+    el.classList.add("cet-spark", dirClass(change));
+    el.innerHTML = "<svg viewBox='0 0 100 32' preserveAspectRatio='none' aria-hidden='true'>" +
+      "<polyline points='" + pts + "' fill='none' stroke='currentColor' " +
+      "stroke-width='1.8' stroke-linejoin='round' stroke-linecap='round'/></svg>";
+  }
+
+  function refreshSparks() {
+    var holders = $("[data-live-spark]");
+    if (!holders.length) return;
+    if (Date.now() - lastSparkAt < SPARK_MS && lastSparkAt > 0) return;
+    lastSparkAt = Date.now();
+    var wanted = {};
+    holders.forEach(function (el) { wanted[el.getAttribute("data-live-spark")] = true; });
+    COINS.forEach(function (c) {
+      if (!wanted[c.sym]) return;
+      fetchJSON("https://data-api.binance.vision/api/v3/klines?symbol=" + c.pair +
+          "&interval=1h&limit=24")
+        .then(function (rows) {
+          if (!Array.isArray(rows) || rows.length < 2) throw new Error("bad klines");
+          var closes = rows.map(function (r) { return num(r[4]); })
+                           .filter(function (v) { return v > 0; });
+          if (closes.length < 2) throw new Error("bad closes");
+          var change = last[c.sym] ? last[c.sym].change
+                                   : (closes[closes.length - 1] - closes[0]) / closes[0] * 100;
+          $("[data-live-spark='" + c.sym + "']").forEach(function (el) {
+            try {
+              drawSpark(el, closes, change);
+              el.setAttribute("role", "img");
+              el.setAttribute("aria-label", c.sym + " price trend over the last 24 hours, " +
+                (change >= 0 ? "up " : "down ") + Math.abs(change).toFixed(2) + " percent");
+            } catch (e) { /* leave placeholder */ }
+          });
+        })
+        .catch(function () {
+          $("[data-live-spark='" + c.sym + "']").forEach(function (el) {
+            if (!el.querySelector("svg")) el.textContent = "24h chart unavailable";
+          });
+        });
+    });
+  }
+
+  function apply(data, srcLabel) {
+    Object.keys(data).forEach(function (sym) { last[sym] = data[sym]; });
+    source = srcLabel;
+    lastOkAt = Date.now();
+    render();
+    setMessage("", false);
+    refreshSparks();
+  }
+
+  function fail() {
+    render(); /* keeps last real values + their stamp; bug goes offline when stale */
+    setMessage(lastOkAt
+      ? "Data unavailable — last updated " + clock(lastOkAt) +
+        ". Prices shown are the last received, not live."
+      : "Data unavailable — last updated never. No prices to show yet.", true);
+    updateBug();
+  }
+
+  function refresh() {
+    if (inFlight || paused || document.hidden) return Promise.resolve();
+    inFlight = true;
+    return fromBinance()
+      .then(function (data) {
+        if (count(data) === COINS.length) { apply(data, "Binance (USDT pairs)"); return null; }
+        if (count(data) === 0) throw new Error("empty");
+        /* partial Binance: try to fill the gaps from CoinGecko */
+        return fromCoinGecko().then(function (cg) {
+          var merged = {}, filled = false;
+          COINS.forEach(function (c) {
+            if (data[c.sym]) merged[c.sym] = data[c.sym];
+            else if (cg[c.sym]) { merged[c.sym] = cg[c.sym]; filled = true; }
+          });
+          apply(merged, filled ? "Binance + CoinGecko" : "Binance (USDT pairs)");
+        }, function () { apply(data, "Binance (USDT pairs)"); });
+      })
+      .catch(function () {
+        return fromCoinGecko().then(function (cg) {
+          if (count(cg) === 0) throw new Error("empty");
+          apply(cg, "CoinGecko (USD)");
+        });
+      })
+      .catch(function () { fail(); })
+      .then(function () { inFlight = false; });
+  }
+
+  function schedule() {
+    if (timer) clearTimeout(timer);
+    timer = setTimeout(function tick() {
+      refresh().then(schedule, schedule);
+    }, POLL_MS);
+  }
+
+  function setPaused(next) {
+    paused = next;
+    $("[data-live-strip]").forEach(function (el) {
+      el.classList.toggle("cet-ticker-paused", paused);
+    });
+    $("[data-live-pause]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", paused ? "true" : "false");
+      btn.setAttribute("aria-label", paused ? "Resume live ticker" : "Pause live ticker");
+      btn.textContent = paused ? "▶" : "❚❚";
+    });
+    updateBug();
+    if (!paused) refresh();
+  }
+
+  function init() {
+    try {
+      $("[data-live-pause]").forEach(function (btn) {
+        btn.addEventListener("click", function () { setPaused(!paused); });
+      });
+      document.addEventListener("visibilitychange", function () {
+        if (!document.hidden && !paused && Date.now() - lastOkAt > POLL_MS) refresh();
+        updateBug();
+      });
+      setInterval(updateBug, 5000); /* bug must age out even if polls keep failing */
+      updateBug();
+      refresh().then(schedule, schedule);
+    } catch (e) { /* page stays fully usable without live data */ }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else { init(); }
+
+  /* small handle for the parent's integration tests */
+  window.CETLive = { refresh: refresh, setPaused: setPaused,
+                     _fmtPrice: fmtPrice, _fmtChange: fmtChange };
+})();
+
+</script>
+</body>
 </html>
