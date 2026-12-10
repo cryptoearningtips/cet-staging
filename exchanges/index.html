@@ -1201,6 +1201,16 @@ height, and it keeps any residual stretched case tidy.
 .feat-card .card-actions { margin-top: 6px; }
 .redeem-note { margin-top: auto; }
 
+
+/* ===== Phase 4 broadcast layer ===== */
+.cet-strip,.cet-breaking,.cet-panel,.cet-market-card,.cet-lower-third,.cet-newsroom,.cet-endcard,.cet-segment,.cet-live-bug,.cet-clock{--cet-up:#2ee59d;--cet-down:#ff6b5e;--cet-live:#e5322d;--cet-plate:linear-gradient(165deg,var(--navy-2,#13264c),var(--navy,#081226) 70%);--cet-on-plate:var(--on-navy,#f5efdd);--cet-on-plate-soft:var(--on-navy-soft,#b3c0da);--cet-hair:var(--line-gold,rgba(227,179,65,.42));font-variant-numeric:tabular-nums;}[data-theme="light"] .cet-panel,[data-theme="light"] .cet-market-card,[data-theme="light"] .cet-newsroom{--cet-up:#0e7a45;--cet-down:#b42318;}.cet-live-bug{display:inline-flex;align-items:center;gap:7px;flex:none;padding:4px 10px 4px 8px;border:1px solid var(--cet-hair);border-radius:999px;background:rgba(4,9,22,.55);color:var(--cet-on-plate-soft);font-family:"Sora","Manrope",system-ui,sans-serif;font-size:.68rem;font-weight:800;letter-spacing:.16em;line-height:1;text-transform:uppercase;white-space:nowrap}.cet-live-bug .cet-dot{width:8px;height:8px;border-radius:50%;flex:none;background:#8a94a6;box-shadow:0 0 0 3px rgba(138,148,166,.18)}.cet-live-bug.cet-is-live{color:#fff;border-color:rgba(229,50,45,.65);background:linear-gradient(180deg,#c81e1a,#a3120f)}.cet-live-bug.cet-is-live .cet-dot{background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.55);animation:cet-pulse 1.6s ease-out infinite}.cet-live-bug.cet-is-offline{color:var(--cet-on-plate-soft)}@keyframes cet-pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.5)}70%{box-shadow:0 0 0 7px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}.cet-header-bug{display:none}@media(min-width:900px){.cet-header-bug{display:inline-flex}}.cet-strip{position:relative;display:flex;align-items:stretch;gap:0;background:var(--cet-plate);color:var(--cet-on-plate);border-block:1px solid var(--cet-hair);overflow:hidden}.cet-strip-label{display:flex;align-items:center;gap:8px;flex:none;padding:7px 10px 7px 14px;border-right:1px solid var(--cet-hair);background:rgba(4,9,22,.45);z-index:2}.cet-strip-clock{display:none;color:var(--cet-on-plate-soft);font-size:.72rem;font-weight:700;letter-spacing:.08em;white-space:nowrap}@media(min-width:720px){.cet-strip-clock{display:inline}}.cet-ticker{flex:1 1 auto;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent);mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent)}.cet-ticker-track{display:flex;width:max-content;animation:cet-crawl 42s linear infinite}.cet-strip:hover .cet-ticker-track,.cet-strip:focus-within .cet-ticker-track,.cet-strip.cet-ticker-paused .cet-ticker-track{animation-play-state:paused}@keyframes cet-crawl{from{transform:translateX(0)}to{transform:translateX(-50%)}}.cet-ticker-group{display:flex;align-items:center;flex:none}.cet-tick{display:inline-flex;align-items:baseline;gap:7px;padding:8px 16px;border-right:1px solid rgba(227,179,65,.16);white-space:nowrap;font-size:.82rem}.cet-tick-sym{font-family:"Sora","Manrope",system-ui,sans-serif;font-weight:800;letter-spacing:.06em;color:var(--gold-bright,#f6d67c)}.cet-tick-price{font-weight:700;color:var(--cet-on-plate)}.cet-tick-change{font-weight:700;font-size:.78rem}.cet-strip-pause{flex:none;align-self:center;margin:0 8px;width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--cet-hair);border-radius:50%;background:rgba(4,9,22,.45);color:var(--cet-on-plate);cursor:pointer;font-size:.7rem}.cet-strip-pause:hover{border-color:var(--gold,#e3b341)}.cet-strip-pause:focus-visible,.cet-strip a:focus-visible{outline:2px solid var(--gold,#e3b341);outline-offset:2px}.cet-up{color:var(--cet-up)}.cet-down{color:var(--cet-down)}.cet-flat{color:var(--cet-on-plate-soft,#a9b7d4)}[data-theme="light"] .cet-panel .cet-flat,[data-theme="light"] .cet-market-card .cet-flat{color:var(--ink-soft,#4a5872)}.cet-flash-up,.cet-flash-down{border-radius:4px;transition:background-color .25s ease}.cet-flash-up{background:rgba(46,229,157,.22)}.cet-flash-down{background:rgba(255,107,94,.22)}.cet-breaking{display:flex;align-items:stretch;gap:0;overflow:hidden;background:var(--cet-plate);color:var(--cet-on-plate);border:1px solid var(--cet-hair);border-radius:var(--radius-sm,14px)}.cet-breaking-tag{flex:none;display:flex;align-items:center;padding:10px 14px;background:linear-gradient(180deg,#c81e1a,#a3120f);color:#fff;font-family:"Sora","Manrope",system-ui,sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.cet-breaking-body{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:10px 16px;min-width:0}.cet-breaking-body strong{font-family:"Sora","Manrope",system-ui,sans-serif;font-size:1rem;line-height:1.3}.cet-breaking-body span{color:var(--cet-on-plate-soft);font-size:.86rem}.cet-breaking-body time{color:var(--gold-bright,#f6d67c);font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}.cet-breaking a{color:inherit;text-decoration:none}.cet-breaking a:hover strong{text-decoration:underline;text-underline-offset:3px}.cet-segment{display:flex;align-items:center;gap:12px;margin:0 0 14px;min-width:0}.cet-segment-tag{flex:none;padding:5px 12px 5px 10px;color:#1a1206;background:var(--gold-grad,linear-gradient(135deg,#f8dc85,#e3b341 48%,#c78f14));clip-path:polygon(0 0,100% 0,calc(100% - 9px) 100%,0 100%);font-family:"Sora","Manrope",system-ui,sans-serif;font-size:.7rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase;white-space:nowrap}.cet-segment-rule{flex:1;height:1px;background:linear-gradient(90deg,var(--cet-hair),transparent)}.cet-segment-note{flex:none;color:var(--ink-soft,#a9b7d4);font-size:.76rem;font-weight:700;letter-spacing:.05em;white-space:nowrap}@media(max-width:479px){.cet-segment-note{display:none}}.cet-lower-third{position:relative;padding:16px 18px 16px 22px;overflow:hidden;background:linear-gradient(90deg,rgba(4,9,22,.88),rgba(8,18,38,.72) 72%,rgba(8,18,38,.35));border-block:1px solid var(--cet-hair);color:var(--cet-on-plate)}.cet-lower-third::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:var(--gold-grad,linear-gradient(180deg,#f8dc85,#c78f14))}.cet-lower-third .cet-lt-kicker{display:inline-block;margin:0 0 7px;padding:3px 9px;background:rgba(227,179,65,.16);border:1px solid var(--cet-hair);border-radius:4px;color:var(--gold-bright,#f6d67c);font-family:"Sora","Manrope",system-ui,sans-serif;font-size:.68rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.cet-lower-third h2,.cet-lower-third h3{margin:0;font-family:"Sora","Manrope",system-ui,sans-serif;font-size:clamp(1.25rem,3.4vw,1.9rem);line-height:1.18;letter-spacing:-.01em;text-wrap:balance}.cet-lower-third p{margin:7px 0 0;color:var(--cet-on-plate-soft);font-size:.94rem;line-height:1.5;max-width:62ch}.cet-lower-third a{color:inherit;text-decoration:none}.cet-lower-third a:hover h2,.cet-lower-third a:hover h3{text-decoration:underline;text-underline-offset:4px}.cet-panel{position:relative;background:var(--card-grad,linear-gradient(168deg,#12234a,#0b1830 62%));border:1px solid var(--line,#22355e);border-radius:var(--radius,22px);box-shadow:var(--shadow-sm,0 12px 32px -14px rgba(0,0,0,.6));overflow:hidden}.cet-panel::before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,var(--gold,#e3b341),transparent)}.cet-panel-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:13px 18px;border-bottom:1px solid var(--line,#22355e);background:linear-gradient(180deg,rgba(227,179,65,.07),transparent)}.cet-panel-title{margin:0;font-family:"Sora","Manrope",system-ui,sans-serif;font-size:.82rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ink,#f5efdd)}.cet-panel-meta{margin-left:auto;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;color:var(--ink-soft,#a9b7d4);font-size:.76rem;font-weight:600}.cet-panel-body{padding:18px}.cet-source-note{color:var(--ink-soft,#a9b7d4);font-size:.78rem;line-height:1.5}.cet-data-msg{color:var(--ink-soft,#a9b7d4);font-size:.82rem;font-weight:600}.cet-data-msg.cet-data-error{color:var(--danger,#ff9d8f)}.cet-market-grid{display:grid;grid-template-columns:1fr;gap:14px;align-items:start}@media(min-width:480px){.cet-market-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:900px){.cet-market-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}.cet-market-card{position:relative;padding:16px 18px 14px;min-width:0;background:var(--card-grad,linear-gradient(168deg,#12234a,#0b1830 62%));border:1px solid var(--line,#22355e);border-radius:var(--radius-sm,14px)}.cet-market-card::before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,var(--cet-hair),transparent)}.cet-mc-head{display:flex;align-items:baseline;gap:9px;min-width:0}.cet-mc-sym{font-family:"Sora","Manrope",system-ui,sans-serif;font-size:1.02rem;font-weight:800;letter-spacing:.05em;color:var(--ink,#f5efdd)}.cet-mc-name{color:var(--ink-soft,#a9b7d4);font-size:.82rem;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cet-mc-pair{margin-left:auto;flex:none;color:var(--ink-soft,#a9b7d4);font-size:.68rem;font-weight:800;letter-spacing:.12em}.cet-mc-price{margin:9px 0 2px;font-family:"Sora","Manrope",system-ui,sans-serif;font-size:clamp(1.45rem,5.4vw,1.8rem);font-weight:800;line-height:1.1;letter-spacing:-.01em;color:var(--ink,#f5efdd);white-space:nowrap}.cet-change-pill{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;font-size:.78rem;font-weight:800;line-height:1.25;white-space:nowrap;background:rgba(138,148,166,.14);color:var(--ink-soft,#a9b7d4)}.cet-change-pill.cet-up{background:rgba(46,229,157,.14);color:var(--cet-up)}.cet-change-pill.cet-down{background:rgba(255,107,94,.14);color:var(--cet-down)}[data-theme="light"] .cet-change-pill.cet-up{background:#e4f3ea}[data-theme="light"] .cet-change-pill.cet-down{background:#fbeae7}.cet-mc-window{color:var(--ink-soft,#a9b7d4);font-size:.74rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}.cet-spark{display:block;width:100%;height:38px;margin:11px 0 4px;color:#8a94a6}.cet-spark svg{display:block;width:100%;height:100%}.cet-spark.cet-up{color:var(--cet-up)}.cet-spark.cet-down{color:var(--cet-down)}.cet-spark-empty{display:grid;place-items:center;height:38px;margin:11px 0 4px;color:var(--ink-soft,#a9b7d4);font-size:.76rem;font-weight:600;border-block:1px dashed var(--line,#22355e)}.cet-mc-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;padding-top:11px;border-top:1px solid var(--line,#22355e)}.cet-mc-stat{min-width:0}.cet-mc-stat dt{color:var(--ink-soft,#a9b7d4);font-size:.66rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}.cet-mc-stat dd{margin:2px 0 0;color:var(--ink,#f5efdd);font-size:.86rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cet-newsroom{display:grid;grid-template-columns:1fr;gap:0;align-items:start}@media(min-width:900px){.cet-newsroom{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}.cet-lead{padding:20px 18px;min-width:0}@media(min-width:900px){.cet-lead{padding:24px 26px;border-right:1px solid var(--line,#22355e)}}.cet-lead h3{margin:9px 0 0;font-family:"Sora","Manrope",system-ui,sans-serif;font-size:clamp(1.35rem,3.6vw,2rem);line-height:1.2;letter-spacing:-.01em;text-wrap:balance}.cet-lead p{margin:10px 0 0;color:var(--ink-soft,#a9b7d4);line-height:1.6;max-width:64ch}.cet-lead a{color:var(--ink,#f5efdd);text-decoration:none}.cet-lead a:hover h3{text-decoration:underline;text-underline-offset:4px}.cet-story-meta{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;color:var(--ink-soft,#a9b7d4);font-size:.76rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}.cet-story-meta time{color:var(--gold,#e3b341)}.cet-rundown{list-style:none;margin:0;padding:6px 18px 14px;min-width:0}@media(min-width:900px){.cet-rundown{padding:10px 22px 16px}}.cet-rundown li{padding:13px 0;border-bottom:1px solid var(--line,#22355e)}.cet-rundown li:last-child{border-bottom:0}.cet-rundown h4{margin:5px 0 0;font-family:"Sora","Manrope",system-ui,sans-serif;font-size:1rem;line-height:1.35;text-wrap:balance}.cet-rundown a{color:var(--ink,#f5efdd);text-decoration:none}.cet-rundown a:hover h4{text-decoration:underline;text-underline-offset:3px}.cet-rundown p{margin:5px 0 0;color:var(--ink-soft,#a9b7d4);font-size:.9rem;line-height:1.55}.cet-endcard{margin-top:44px;background:var(--cet-plate);color:var(--cet-on-plate);border-top:1px solid var(--cet-hair)}.cet-endcard-in{padding:34px 0 26px}.cet-endcard-brand{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}.cet-endcard-word{font-family:"Sora","Manrope",system-ui,sans-serif;font-size:clamp(1.4rem,4.6vw,2rem);font-weight:800;letter-spacing:-.01em}.cet-endcard-word .cet-gold{color:var(--gold-bright,#f6d67c)}.cet-endcard-strap{margin:8px 0 0;color:var(--cet-on-plate-soft);max-width:62ch;line-height:1.55}.cet-endcard-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 22px;margin:22px 0 0;padding:18px 0 0;border-top:1px solid rgba(227,179,65,.22)}@media(min-width:720px){.cet-endcard-links{grid-template-columns:repeat(4,minmax(0,1fr))}}.cet-endcard-links a{color:var(--cet-on-plate);text-decoration:none;font-weight:650;padding:7px 0;border-bottom:1px solid rgba(227,179,65,.12)}.cet-endcard-links a:hover{color:var(--gold-bright,#f6d67c)}.cet-endcard-links a:focus-visible{outline:2px solid var(--gold,#e3b341);outline-offset:2px}.cet-endcard-fine{margin:20px 0 0;color:var(--cet-on-plate-soft);font-size:.8rem;line-height:1.6}@media(max-width:479px){.cet-strip-label{padding:6px 8px 6px 10px}.cet-tick{padding:8px 12px;font-size:.8rem}.cet-panel-body{padding:14px}.cet-panel-head{padding:12px 14px}.cet-panel-meta{margin-left:0;width:100%}.cet-breaking{flex-direction:column}.cet-breaking-tag{padding:6px 14px}.cet-lower-third{padding:14px 14px 14px 18px}.cet-mc-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.cet-mc-stat dd{font-size:.8rem}}@media(prefers-reduced-motion:reduce){.cet-ticker{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.cet-ticker-track{animation:none}.cet-live-bug.cet-is-live .cet-dot{animation:none}.cet-flash-up,.cet-flash-down{transition:none}}
+/* Phase 4 integration extras */
+.chip, .btn-sm { min-height: 44px; }
+.cet-strip-pause { min-width: 44px; min-height: 44px; }
+.cet-hero-bug { margin-bottom: 14px; }
+.news-card.cet-lead-story { border-color: var(--gold); box-shadow: var(--shadow), var(--glow-gold, 0 0 0 1px var(--gold)); }
+.cet-tv-label { margin: 26px 0 10px; font-weight: 700; color: var(--ink-soft); }
+
 </style>
   </head>
   <body>
@@ -1216,6 +1226,7 @@ height, and it keeps any residual stretched case tidy.
           <span>Crypto Earning Tips</span>
         </a>
 
+        <span class="cet-live-bug cet-header-bug" data-live-bug role="status" aria-label="Market data connecting"><span class="cet-dot" aria-hidden="true"></span><span data-live-bug-label>Connecting</span></span>
         <span class="nav-cta">
           <a class="btn btn-gold btn-sm" href="https://t.me/CryptoEarningTips" target="_blank" rel="noopener">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 18.8 19.3c-.2 1-.8 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L7.6 13.2 2.9 11.7c-1-.3-1-1 .2-1.5l18.3-7c.8-.3 1.6.2 1.5.8Z"/></svg>
@@ -1231,15 +1242,17 @@ height, and it keeps any residual stretched case tidy.
     </div>
 
     
-    <div class="content">
+    <div class="cet-strip" data-live-strip aria-label="Live crypto prices"><div class="cet-strip-label"><span class="cet-live-bug " data-live-bug role="status" aria-label="Market data connecting"><span class="cet-dot" aria-hidden="true"></span><span data-live-bug-label>Connecting</span></span><span class="cet-strip-clock cet-clock" data-live-clock aria-hidden="true">--:--:--</span></div><div class="cet-ticker"><div class="cet-ticker-track"><div class="cet-ticker-group"><span class="cet-tick"><span class="cet-tick-sym">BTC</span> <span class="cet-tick-price" data-live-symbol="BTC" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="BTC" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">ETH</span> <span class="cet-tick-price" data-live-symbol="ETH" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="ETH" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">SOL</span> <span class="cet-tick-price" data-live-symbol="SOL" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="SOL" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">XRP</span> <span class="cet-tick-price" data-live-symbol="XRP" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="XRP" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">BNB</span> <span class="cet-tick-price" data-live-symbol="BNB" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="BNB" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">DOGE</span> <span class="cet-tick-price" data-live-symbol="DOGE" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="DOGE" data-live-field="change">—</span></span></div><div class="cet-ticker-group" aria-hidden="true"><span class="cet-tick"><span class="cet-tick-sym">BTC</span> <span class="cet-tick-price" data-live-symbol="BTC" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="BTC" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">ETH</span> <span class="cet-tick-price" data-live-symbol="ETH" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="ETH" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">SOL</span> <span class="cet-tick-price" data-live-symbol="SOL" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="SOL" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">XRP</span> <span class="cet-tick-price" data-live-symbol="XRP" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="XRP" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">BNB</span> <span class="cet-tick-price" data-live-symbol="BNB" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="BNB" data-live-field="change">—</span></span><span class="cet-tick"><span class="cet-tick-sym">DOGE</span> <span class="cet-tick-price" data-live-symbol="DOGE" data-live-field="price">—</span> <span class="cet-tick-change" data-live-symbol="DOGE" data-live-field="change">—</span></span></div></div></div><button class="cet-strip-pause" type="button" data-live-pause aria-pressed="false" aria-label="Pause live ticker">❚❚</button></div>
+<div class="content">
 <nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><a href="../">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">Exchanges</span></div></nav>
 <main>
 <section id="exchanges">
         <div class="wrap">
-          <div class="sec-head">
+          <p class="cet-segment"><span class="cet-segment-tag">Exchange Desk</span><span class="cet-segment-rule" aria-hidden="true"></span></p>
+<div class="sec-head">
 <span class="sec-kicker">Exchange Directory</span>
             <h1>Crypto Exchange Guides — Accounts, Tasks, Codes &amp; Safety</h1>
-            <p>New to crypto exchanges? Start here. For every exchange below you get a plain-English profile: what the exchange is known for, how to create an account step by step, where to find its sign-up tasks and rewards, its gift codes, and the safety rules that keep your money yours. We cover the world's biggest exchanges first and add smaller ones regularly — always check the exchange's own app for the newest tasks, because offers change often. Profiles last updated December 9, 2026.</p>
+            <p>New to crypto exchanges? Start here. For every exchange below you get a plain-English profile: what the exchange is known for, how to create an account step by step, where to find its sign-up tasks and rewards, its gift codes, and the safety rules that keep your money yours. We cover the world's biggest exchanges first and add smaller ones regularly — always check the exchange's own app for the newest tasks, because offers change often. Profiles last updated December 10, 2026.</p>
           </div>
           <div class="ex-grid">
             <article class="card exchange-card">
@@ -1255,7 +1268,7 @@ height, and it keeps any residual stretched case tidy.
                 <li>Turn on two-factor authentication (2FA) in the security settings — your account is ready.</li>
               </ol>
               <h4>Tasks &amp; rewards</h4>
-              <p>Binance runs the daily Word of the Day word game (BNB prize pool — we post the answers in our Gift Codes section), Red Packet gift codes, Learn &amp; Earn lessons when they are running, and a Rewards Hub with new-user tasks inside the app. Offers change often — check the Rewards Hub in the app for what is live today.</p>
+              <p>Binance runs the daily Word of the Day word game (BNB prize pool — we post the answer in our Gift Codes section when two sources confirm it, and show it as not confirmed otherwise), Red Packet gift codes, Learn &amp; Earn lessons when they are running, and a Rewards Hub with new-user tasks inside the app. Offers change often — check the Rewards Hub in the app for what is live today.</p>
               <p><strong>October 2026 — the largest crypto theft on record:</strong> on 29 October 2026 attackers drained about <strong>$6.3 billion</strong> from Binance hot wallets across multiple blockchains. The FBI attributed the theft to North Korea&rsquo;s TraderTraitor group. Binance suspended withdrawals, then restored them in phases from 1 November; on <strong>26 November 2026</strong> it announced the withdrawal suspension was <strong>fully lifted</strong>. Binance set aside more than <strong>$6.34 billion</strong> of company money and says it fully covered customer losses; about <strong>$2.8 billion</strong> of stolen assets were frozen with partners. Co-CEO Richard Teng apologised on 2 December 2026. The SAFU safety fund now holds about <strong>$500 million in USDC</strong> — half its $1 billion target — with no date given for topping it back up. Withdrawals are working normally, but scammers are still using the hack as bait in phishing messages — Binance will never ask you to send funds or share a recovery phrase. Sources: <a href="https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack" target="_blank" rel="noopener">CoinDesk (26 Nov 2026)</a>; <a href="https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack" target="_blank" rel="noopener">Cointelegraph</a>; <a href="https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open" target="_blank" rel="noopener">CoinDesk (2 Dec 2026)</a>.</p>
               <p class="ex-safety">Stay safe: only use the official site or app linked here — lookalike sites steal accounts. Never share your password or 2FA codes, and remember: a real exchange NEVER asks for a seed phrase.</p>
               <div class="card-actions">
@@ -2239,6 +2252,53 @@ height, and it keeps any residual stretched case tidy.
               </div>
             </article>
             <article class="card exchange-card">
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">B2</span><h3>Bit2Me</h3></div>
+              <p class="ex-afghan-warning"><strong>⚠ Afghanistan — NOT CONFIRMED:</strong> Bit2Me keeps an admitted-countries list, and if your country is not on it, it cannot offer you services. Availability from Afghanistan could not be verified either way — <strong>check the admitted-countries list on bit2me.com before registering</strong>. <strong>Read this first: Bit2Me is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
+              <p class="ex-known"><strong>Known for:</strong> Spain&rsquo;s home-grown exchange — operating since <strong>2014</strong> with <strong>1M+ registered users</strong> (company figures) and <strong>300+ cryptocurrencies</strong> (276 markets on Bit2Me Pro), serving 100+ countries. Simple Wallet buying is expensive; the Pro order book is where the real fees are.</p>
+              <p class="ex-founded">Founded: operating since 2014. Spanish parent company Bitcoinforme S.L., registered office in Elche, Alicante, Spain.</p>
+              <h4>How to create an account</h4>
+              <ol class="ex-steps">
+                <li>Register in the app or on the web with Google/Apple or email + password, choose Personal or Business, and accept the terms.</li>
+                <li>Confirm your email and link your mobile with the SMS code.</li>
+                <li>Give your nationality, country of residence, residential address and personal details, plus your ID document details.</li>
+                <li>Complete identity verification (camera/liveness check; use the QR code to continue on your phone if you start on desktop). Validation usually takes minutes; manual review can take up to 48 business hours.</li>
+                <li>A registered <strong>and verified</strong> account is required to buy, sell, store, send, trade or use Card/Earn.</li>
+              </ol>
+              <h4>Products &amp; fees</h4>
+              <p><strong>Fees</strong> (official Bit2Me support, checked 10 December 2026): on <strong>Bit2Me Pro</strong> (order book), by 30-day volume — taker/maker <strong>0.6%/0.5%</strong> at €0–2,000, <strong>0.3%/0.2%</strong> at €2,001–50,000, falling to <strong>0.1%/0%</strong> above €250M; Space Center loyalty levels give a further 0.5%–50% discount. Stablecoin/EUR pairs for personal accounts: <strong>0% maker / 0.01% taker</strong>. <strong>Warning:</strong> the simple Wallet buy/sell/swap flow costs far more — a <strong>0.95% transaction fee plus up to 1.20% spread</strong> — so use Pro, not the simple Wallet flow. Wallet↔Pro transfers are free and instant, SEPA euro deposits are free (company claim), and a <strong>€10/month inactivity fee</strong> applies after long inactivity.</p>
+              <h4>Tasks &amp; rewards</h4>
+              <p><strong>Referral programme:</strong> every account gets an invite link automatically. With a fixed-reward link, both sides get a one-off payment after the referral&rsquo;s first qualifying purchase (the amount depends on the current offer). With a variable-reward link, the referral gets a <strong>€5 welcome bonus</strong> after their first qualifying purchase and the referrer earns a percentage of commissions for <strong>3 years</strong> (referrals from April 2025 onward); rewards accumulate in the referral dashboard and are withdrawn in B2M. <strong>Bit2Me Pro Referrals promotion (21 October 2026 – 20 January 2027, 23:59 Spanish mainland time):</strong> the referee gets a fixed <strong>€5 in B2M</strong> on reaching €100 of accumulated eligible volume (Wallet buys/sells/swaps count in full; Pro volume counts at 1/3, so €300 of Pro trading = the €100 threshold), withdrawable 30 days after registration + verification, once per referred user, not combinable with the standard €5; stablecoin-to-stablecoin/EUR pairs are excluded, and there is <strong>explicitly no voucher, coupon or promotional code</strong> in this promotion. <strong>No gift codes found.</strong></p>
+              <h4>Safety &amp; regulation — read carefully</h4>
+              <p><strong>Regulation:</strong> crypto-asset service provider authorised and supervised by Spain&rsquo;s <strong>CNMV under MiCA in 2025</strong>, passported to 30 EEA countries; also registered with the <strong>Banco de España</strong> as a payment institution (code 6947) and the first crypto exchange registered with the Bank of Spain (company claim). ISO 27001/37001/22301 (and 27701) certifications are claimed. <strong>Safety:</strong> the company says it has had <strong>no security incidents since 2014</strong>, keeps funds mostly in cold storage, and says Bit2Me Custody assets are insured under a <strong>$150M policy</strong> (company claim; terms not published), with five consecutive independent audits claimed. <strong>Honest gap: no current public proof of reserves was found</strong> — the last located report is from 2024. <strong>⚠ EURR/USDR warning:</strong> since 24 May 2026, buying, selling, sending and receiving the StablR stablecoins <strong>EURR and USDR have been suspended on Bit2Me</strong> after a security incident at their issuer, StablR Ltd, with issuance/redemption suspended and no resumption date — <strong>do not buy EURR/USDR anywhere expecting 1:1 redemption right now</strong>.</p>
+              <p class="ex-safety"><strong>Verdict:</strong> a long-running, MiCA-authorised Spanish exchange with cheap Pro fees for EEA readers — but the simple Wallet flow is expensive, there is no current public proof of reserves, and availability from Afghanistan is not confirmed. Not a free-earning site. Sources: bit2me.com; Bit2Me support and legal pages (fees, registration/KYC, referral terms, Pro Referrals promotion terms); official EURR/USDR coin pages. Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
+              <div class="card-actions">
+                <a class="btn btn-gold btn-sm" href="https://bit2me.com" target="_blank" rel="noopener">Official Website</a>
+              </div>
+            </article>
+
+            <article class="card exchange-card">
+              <div class="ex-head"><span class="ex-mono" aria-hidden="true">VA</span><h3>VALR</h3></div>
+              <p class="ex-known"><strong>Known for:</strong> South Africa&rsquo;s big home exchange — it calls itself <strong>Africa&rsquo;s largest crypto exchange by trade volume</strong>, with <strong>2M+ users</strong> and <strong>200+ markets</strong> (crypto, tokenised stocks/xStocks, perps and bundles — not all are plain crypto spot pairs). <strong>Read this first: VALR is NOT a free-earning site</strong> — it is a trading exchange, and trading can lose you money.</p>
+              <p class="ex-founded">Founded: 2018, headquartered in Johannesburg, South Africa. Co-founder &amp; CEO: Farzam Ehsani. $55M of equity raised from Coinbase Ventures, Pantera Capital and F-Prime Capital (company figures).</p>
+              <h4>How to create an account</h4>
+              <ol class="ex-steps">
+                <li>Sign up on the web or in the app and verify your email + mobile — that gives a semi-verified account with limited functionality (you cannot properly deposit, trade or withdraw).</li>
+                <li>For full verification: give your residential address and account declaration, scan a government-issued ID (ID card/book, passport or driving licence), and complete a liveness check and tax information. VALR says AI verification can complete in under 5 minutes.</li>
+                <li>Fully-verified withdrawal limit: <strong>0.2 BTC/day</strong>; enable authenticator-app 2FA for <strong>Fully-verified PLUS — 100 BTC/day</strong>.</li>
+              </ol>
+              <h4>Products &amp; fees</h4>
+              <p><strong>Fees</strong> (official VALR support, checked 10 December 2026; tiers by 30-day spot + futures volume in USDT): Tier 1 (from zero volume) — fiat-quote pairs <strong>0.180% maker / 0.350% taker</strong>; crypto-quote pairs (e.g. BTC/USDT) <strong>0.080% / 0.100%</strong>; stable-to-stable <strong>0.050% / 0.100%</strong>; nine tiers down to Tier 9 (≥250M USDT) at −0.010%/0.050% fiat and 0.000%/0.035% crypto. <strong>Warning:</strong> Simple Buy/Sell/Swap and Auto-Buy cost <strong>1.6%</strong> — far more than Pro trading. Crypto deposits are free; ZAR EFT free; ZAR card deposits 3.9%; USD wire 0.10% (min $5); EUR wire/SEPA 0.10% (min €3). Crypto withdrawal fees vary and are quoted before you confirm (VALR says the quote can exceed the pure network cost). 30 free ZAR withdrawals a month, then R8.50. No monthly, management, custody or account-opening fees.</p>
+              <h4>Tasks &amp; rewards</h4>
+              <p><strong>Referral programme</strong> (official VALR pages): invite friends and earn <strong>up to 30% commission</strong> on their trading fees; sign up with a friend&rsquo;s referral link and receive a <strong>10% rebate on your own trading fees (up to $100)</strong>. Per the Terms of Service (effective 13 September 2026), referrals must use the link/code and become semi-verified (email + cell verified); rewards are paid daily in ZAR or crypto, and the rebate cap is currently <strong>R1,500</strong>. No end date is published — do not assume one. VALR&rsquo;s page also lists <strong>prize draws, not guaranteed earnings</strong>: new users who execute a first trade enter a monthly draw for an iPhone Air, and a monthly draw for $250 in BTC (no end dates published). The separate affiliate programme is only for people with a signed Affiliate Agreement — it is not a general user task. <strong>No gift codes found.</strong></p>
+              <h4>Safety &amp; regulation — read carefully</h4>
+              <p><strong>Regulation:</strong> licensed by South Africa&rsquo;s <strong>FSCA</strong> — VALR (Pty) Ltd, <strong>FSP 53308</strong>, Category I &amp; II crypto asset service provider (April 2024); VALR DAM (Pty) Ltd, FSP 54897, plus an over-the-counter derivatives provider licence (2025); accountable institution with the Financial Intelligence Centre. Cayman Islands: <strong>provisional</strong> VASP approval from CIMA (May 2026). VALR has <strong>no MiCA licence</strong> — do not treat it as EU-licensed. <strong>Safety:</strong> no reported hack was found since the 2018 launch in the checks made today — an absence of a record is not a guarantee. <strong>Proof of reserves:</strong> a one-time Hacken audit completed in August 2025 stated holdings covered at least 100% of customer balances — it is <strong>not</strong> a current or recurring report. VALR states it is not a bank and does not take deposits for savings. <strong>Afghanistan:</strong> VALR&rsquo;s official supported-countries page says it accepts international customers from nearly all countries and lists only 13 it cannot serve (Canada, Cuba, India, Iran, Kazakhstan, Myanmar, North Korea, Russia, Somalia, South Sudan, Syria, Ukraine and the United States). <strong>Afghanistan is not on that restricted list</strong>, so it appears available subject to full KYC and local law — that is not a guarantee, and fiat rails such as ZAR may not be usable from Afghanistan; a crypto deposit is the realistic route.</p>
+              <p class="ex-safety"><strong>Verdict:</strong> a large, FSCA-licensed South African exchange with cheap crypto-quote spot fees — and one of the few exchanges on this page whose restricted list does not name Afghanistan. Not a free-earning site. Sources: valr.com (About, Individuals); VALR support (fees, supported countries, verification levels, sign-up, Terms of Service). Stay safe: only use the official site linked here, never share your password or 2FA codes, and remember a real exchange NEVER asks for a seed phrase.</p>
+              <div class="card-actions">
+                <a class="btn btn-gold btn-sm" href="https://www.valr.com" target="_blank" rel="noopener">Official Website</a>
+              </div>
+            </article>
+
+            <article class="card exchange-card">
               <div class="ex-head"><span class="ex-mono" aria-hidden="true">B—</span><h3>BitMart — CLOSED (warning)</h3></div>
               <p class="ex-afghan-warning"><strong>⚠ BitMart is closing — do not deposit.</strong> BitMart announced an orderly wind-down on 26 July 2026: new registrations stopped that day, all spot and futures trading ceased on 26 August 2026, and platform operations officially end on 31 January 2027. A restructuring proposal dated 30 September 2026 admits an asset-balance shortfall tied to the December 2021 hack (about $150–196M stolen) and offers users a pro-rata distribution, a Restitution Token or a Continuum Token — not yet court-approved. <strong>Update (7 December 2026): hacked again 3 Nov 2026 (~$391,000); shutdown now set for 31 Jan 2027; court approval sought Dec 2026–Jan 2027.</strong> BitMart was hacked AGAIN on 3 November 2026 — suspicious withdrawals of about $391,000 from BitMart-linked wallets across three blockchains; founder Sheldon Xia said the damage was limited but did not disclose the exact loss, and Bitquery linked the attacking wallet to the Mercado Bitcoin hack the same day. Xia also said the security team is severely understaffed as staff leave during restructuring. BitMart said in July 2026 it would cease operations in January 2027 (shutdown date now 31 January 2027); since then it has faced withdrawal delays and account freezes, proposed a restructuring plan (distribution of liquid assets + recovery-linked tokens), and plans to seek court approval in December 2026 or January 2027. <strong>Do not transfer any further assets to a BitMart account.</strong> Source: <a href="https://bitmart.zendesk.com/hc/en-us/articles/53544595916059-Important-Notice-Regarding-the-Orderly-Cessation-of-BitMart-Operations" target="_blank" rel="noopener">BitMart Help Centre</a>.</p>
             </article>
@@ -2256,8 +2316,9 @@ height, and it keeps any residual stretched case tidy.
       </section>
 </main>
     </div>
-<footer>
+<footer class="cet-endcard">
       <div class="wrap">
+        <div class="cet-endcard-brand"><img src="../images/logo-gold-coin.webp" alt="" width="40" height="40"><span class="cet-endcard-word">Crypto <span class="cet-gold">Earning</span> Tips</span><span class="cet-live-bug " data-live-bug role="status" aria-label="Market data connecting"><span class="cet-dot" aria-hidden="true"></span><span data-live-bug-label>Connecting</span></span></div><p class="cet-endcard-strap">Free-earning guides, checked by hand — costs stated on every card, scam warnings included, no income guarantees.</p>
         <div class="foot-in">
           <strong style="font-family:'Sora',sans-serif; color:var(--ink)">Crypto Earning Tips</strong>
           <nav aria-label="Footer">
@@ -2338,5 +2399,342 @@ if (e.target.closest("a")) close();
 });
 })();
 </script>
-  </body>
+  <script>
+/* Crypto Earning Tips — Phase 4 live market data (vanilla JS, no keys).
+   Primary: Binance public market data (data-api.binance.vision),
+   one 24hr ticker request for all six symbols.
+   Fallback: CoinGecko simple/price (price + 24h change only).
+   Honesty contract: nothing is labelled LIVE until real data has
+   arrived and is <2 minutes old; placeholders are "—", never
+   invented numbers; on failure the last real values stay, clearly
+   stamped with their update time, or "never" if none arrived. */
+(function () {
+  "use strict";
+  if (window.__cetLiveInit) return;
+  window.__cetLiveInit = true;
+
+  var COINS = [
+    { sym: "BTC", pair: "BTCUSDT", cg: "bitcoin" },
+    { sym: "ETH", pair: "ETHUSDT", cg: "ethereum" },
+    { sym: "SOL", pair: "SOLUSDT", cg: "solana" },
+    { sym: "XRP", pair: "XRPUSDT", cg: "ripple" },
+    { sym: "BNB", pair: "BNBUSDT", cg: "binancecoin" },
+    { sym: "DOGE", pair: "DOGEUSDT", cg: "dogecoin" }
+  ];
+  var POLL_MS = 45000, FRESH_MS = 120000, SPARK_MS = 300000, TIMEOUT_MS = 8000;
+
+  var last = {};          // sym -> {price, change, high, low, quoteVol}
+  var lastOkAt = 0;       // epoch ms of last successful fetch
+  var lastSparkAt = 0;
+  var source = "";        // "Binance" | "CoinGecko" | "Binance + CoinGecko"
+  var paused = false, inFlight = false, timer = null;
+  var reduceMotion = false;
+  try {
+    reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  } catch (e) { /* keep false */ }
+
+  function $(sel, root) {
+    return Array.prototype.slice.call((root || document).querySelectorAll(sel));
+  }
+  function num(v) {
+    var n = typeof v === "number" ? v : parseFloat(v);
+    return isFinite(n) ? n : NaN;
+  }
+  function fmtPrice(p) {
+    if (!isFinite(p)) return "—";
+    var d = p >= 100 ? 2 : p >= 1 ? 4 : p >= 0.01 ? 4 : 6;
+    try {
+      return new Intl.NumberFormat("en-US", {
+        style: "currency", currency: "USD",
+        minimumFractionDigits: d, maximumFractionDigits: d
+      }).format(p);
+    } catch (e) { return "$" + p.toFixed(d); }
+  }
+  function fmtChange(c) {
+    if (!isFinite(c)) return "—";
+    var arrow = c > 0 ? "▲ " : c < 0 ? "▼ " : "";
+    return arrow + (c > 0 ? "+" : c < 0 ? "−" : "") + Math.abs(c).toFixed(2) + "%";
+  }
+  function fmtCompact(v) {
+    if (!isFinite(v)) return "—";
+    try {
+      return new Intl.NumberFormat("en-US", {
+        style: "currency", currency: "USD",
+        notation: "compact", maximumFractionDigits: 2
+      }).format(v);
+    } catch (e) { return fmtPrice(v); }
+  }
+  function clock(ts) {
+    var d = new Date(ts), p = function (n) { return (n < 10 ? "0" : "") + n; };
+    return p(d.getHours()) + ":" + p(d.getMinutes()) + ":" + p(d.getSeconds());
+  }
+  function dirClass(c) { return c > 0 ? "cet-up" : c < 0 ? "cet-down" : "cet-flat"; }
+
+  function fetchJSON(url) {
+    var opts = { headers: { "Accept": "application/json" } };
+    var ctl = null, kill = null;
+    try {
+      if (window.AbortController) {
+        ctl = new AbortController();
+        opts.signal = ctl.signal;
+        kill = setTimeout(function () { try { ctl.abort(); } catch (e) {} }, TIMEOUT_MS);
+      }
+    } catch (e) { /* fetch without timeout */ }
+    return fetch(url, opts).then(function (r) {
+      if (kill) clearTimeout(kill);
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }, function (err) {
+      if (kill) clearTimeout(kill);
+      throw err;
+    });
+  }
+
+  function fromBinance() {
+    var symbols = encodeURIComponent(JSON.stringify(COINS.map(function (c) { return c.pair; })));
+    return fetchJSON("https://data-api.binance.vision/api/v3/ticker/24hr?symbols=" + symbols)
+      .then(function (rows) {
+        if (!Array.isArray(rows)) throw new Error("bad shape");
+        var out = {};
+        rows.forEach(function (r) {
+          var coin = null;
+          COINS.forEach(function (c) { if (c.pair === r.symbol) coin = c; });
+          if (!coin) return;
+          var price = num(r.lastPrice), change = num(r.priceChangePercent);
+          if (!(price > 0) || !isFinite(change)) return;
+          out[coin.sym] = {
+            price: price, change: change,
+            high: num(r.highPrice), low: num(r.lowPrice),
+            quoteVol: num(r.quoteVolume)
+          };
+        });
+        return out;
+      });
+  }
+
+  function fromCoinGecko() {
+    var ids = COINS.map(function (c) { return c.cg; }).join(",");
+    return fetchJSON("https://api.coingecko.com/api/v3/simple/price?ids=" + ids +
+        "&vs_currencies=usd&include_24hr_change=true")
+      .then(function (data) {
+        if (!data || typeof data !== "object") throw new Error("bad shape");
+        var out = {};
+        COINS.forEach(function (c) {
+          var row = data[c.cg];
+          if (!row) return;
+          var price = num(row.usd), change = num(row.usd_24h_change);
+          if (!(price > 0) || !isFinite(change)) return;
+          out[c.sym] = { price: price, change: change, high: NaN, low: NaN, quoteVol: NaN };
+        });
+        return out;
+      });
+  }
+
+  function count(o) { return Object.keys(o).length; }
+
+  function render() {
+    COINS.forEach(function (c) {
+      var d = last[c.sym];
+      if (!d) return;
+      $("[data-live-symbol='" + c.sym + "']").forEach(function (el) {
+        var field = el.getAttribute("data-live-field");
+        try {
+          if (field === "price") {
+            var prev = el.__cetPrice;
+            el.textContent = fmtPrice(d.price);
+            if (!reduceMotion && isFinite(prev) && prev !== d.price) {
+              var cls = d.price > prev ? "cet-flash-up" : "cet-flash-down";
+              el.classList.remove("cet-flash-up", "cet-flash-down");
+              void el.offsetWidth; /* restart the flash */
+              el.classList.add(cls);
+              setTimeout(function () { el.classList.remove(cls); }, 900);
+            }
+            el.__cetPrice = d.price;
+          } else if (field === "change") {
+            el.textContent = fmtChange(d.change);
+            el.classList.remove("cet-up", "cet-down", "cet-flat");
+            el.classList.add(dirClass(d.change));
+          } else if (field === "high") {
+            el.textContent = isFinite(d.high) ? fmtPrice(d.high) : "—";
+          } else if (field === "low") {
+            el.textContent = isFinite(d.low) ? fmtPrice(d.low) : "—";
+          } else if (field === "volume") {
+            el.textContent = fmtCompact(d.quoteVol);
+          }
+        } catch (e) { /* one bad node never breaks the rest */ }
+      });
+    });
+    var stamp = lastOkAt ? "Last updated " + clock(lastOkAt) : "Last updated never";
+    $("[data-live-updated]").forEach(function (el) { el.textContent = stamp; });
+    $("[data-live-source]").forEach(function (el) {
+      el.textContent = source ? "Source: " + source : "";
+    });
+    updateBug();
+  }
+
+  function updateBug() {
+    var live = lastOkAt > 0 && (Date.now() - lastOkAt) < FRESH_MS && !paused;
+    $("[data-live-bug]").forEach(function (el) {
+      el.classList.toggle("cet-is-live", live);
+      el.classList.toggle("cet-is-offline", !live);
+      var label = el.querySelector("[data-live-bug-label]");
+      if (label) label.textContent = live ? "Live" : (paused ? "Paused" : "Offline");
+      el.setAttribute("aria-label", live
+        ? "Live market data, updated " + clock(lastOkAt)
+        : "Market data offline" + (lastOkAt ? ", last updated " + clock(lastOkAt) : ""));
+    });
+    $("[data-live-clock]").forEach(function (el) {
+      el.textContent = lastOkAt ? clock(lastOkAt) : "--:--:--";
+    });
+  }
+
+  function setMessage(text, isError) {
+    $("[data-live-message]").forEach(function (el) {
+      el.textContent = text;
+      el.classList.toggle("cet-data-error", !!isError);
+    });
+  }
+
+  function drawSpark(el, closes, change) {
+    var min = Math.min.apply(null, closes), max = Math.max.apply(null, closes);
+    var span = (max - min) || 1;
+    var pts = closes.map(function (v, i) {
+      var x = (i / (closes.length - 1)) * 100;
+      var y = 30 - ((v - min) / span) * 26;
+      return x.toFixed(1) + "," + y.toFixed(1);
+    }).join(" ");
+    el.classList.remove("cet-spark-empty", "cet-up", "cet-down", "cet-flat");
+    el.classList.add("cet-spark", dirClass(change));
+    el.innerHTML = "<svg viewBox='0 0 100 32' preserveAspectRatio='none' aria-hidden='true'>" +
+      "<polyline points='" + pts + "' fill='none' stroke='currentColor' " +
+      "stroke-width='1.8' stroke-linejoin='round' stroke-linecap='round'/></svg>";
+  }
+
+  function refreshSparks() {
+    var holders = $("[data-live-spark]");
+    if (!holders.length) return;
+    if (Date.now() - lastSparkAt < SPARK_MS && lastSparkAt > 0) return;
+    lastSparkAt = Date.now();
+    var wanted = {};
+    holders.forEach(function (el) { wanted[el.getAttribute("data-live-spark")] = true; });
+    COINS.forEach(function (c) {
+      if (!wanted[c.sym]) return;
+      fetchJSON("https://data-api.binance.vision/api/v3/klines?symbol=" + c.pair +
+          "&interval=1h&limit=24")
+        .then(function (rows) {
+          if (!Array.isArray(rows) || rows.length < 2) throw new Error("bad klines");
+          var closes = rows.map(function (r) { return num(r[4]); })
+                           .filter(function (v) { return v > 0; });
+          if (closes.length < 2) throw new Error("bad closes");
+          var change = last[c.sym] ? last[c.sym].change
+                                   : (closes[closes.length - 1] - closes[0]) / closes[0] * 100;
+          $("[data-live-spark='" + c.sym + "']").forEach(function (el) {
+            try {
+              drawSpark(el, closes, change);
+              el.setAttribute("role", "img");
+              el.setAttribute("aria-label", c.sym + " price trend over the last 24 hours, " +
+                (change >= 0 ? "up " : "down ") + Math.abs(change).toFixed(2) + " percent");
+            } catch (e) { /* leave placeholder */ }
+          });
+        })
+        .catch(function () {
+          $("[data-live-spark='" + c.sym + "']").forEach(function (el) {
+            if (!el.querySelector("svg")) el.textContent = "24h chart unavailable";
+          });
+        });
+    });
+  }
+
+  function apply(data, srcLabel) {
+    Object.keys(data).forEach(function (sym) { last[sym] = data[sym]; });
+    source = srcLabel;
+    lastOkAt = Date.now();
+    render();
+    setMessage("", false);
+    refreshSparks();
+  }
+
+  function fail() {
+    render(); /* keeps last real values + their stamp; bug goes offline when stale */
+    setMessage(lastOkAt
+      ? "Data unavailable — last updated " + clock(lastOkAt) +
+        ". Prices shown are the last received, not live."
+      : "Data unavailable — last updated never. No prices to show yet.", true);
+    updateBug();
+  }
+
+  function refresh() {
+    if (inFlight || paused || document.hidden) return Promise.resolve();
+    inFlight = true;
+    return fromBinance()
+      .then(function (data) {
+        if (count(data) === COINS.length) { apply(data, "Binance (USDT pairs)"); return null; }
+        if (count(data) === 0) throw new Error("empty");
+        /* partial Binance: try to fill the gaps from CoinGecko */
+        return fromCoinGecko().then(function (cg) {
+          var merged = {}, filled = false;
+          COINS.forEach(function (c) {
+            if (data[c.sym]) merged[c.sym] = data[c.sym];
+            else if (cg[c.sym]) { merged[c.sym] = cg[c.sym]; filled = true; }
+          });
+          apply(merged, filled ? "Binance + CoinGecko" : "Binance (USDT pairs)");
+        }, function () { apply(data, "Binance (USDT pairs)"); });
+      })
+      .catch(function () {
+        return fromCoinGecko().then(function (cg) {
+          if (count(cg) === 0) throw new Error("empty");
+          apply(cg, "CoinGecko (USD)");
+        });
+      })
+      .catch(function () { fail(); })
+      .then(function () { inFlight = false; });
+  }
+
+  function schedule() {
+    if (timer) clearTimeout(timer);
+    timer = setTimeout(function tick() {
+      refresh().then(schedule, schedule);
+    }, POLL_MS);
+  }
+
+  function setPaused(next) {
+    paused = next;
+    $("[data-live-strip]").forEach(function (el) {
+      el.classList.toggle("cet-ticker-paused", paused);
+    });
+    $("[data-live-pause]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", paused ? "true" : "false");
+      btn.setAttribute("aria-label", paused ? "Resume live ticker" : "Pause live ticker");
+      btn.textContent = paused ? "▶" : "❚❚";
+    });
+    updateBug();
+    if (!paused) refresh();
+  }
+
+  function init() {
+    try {
+      $("[data-live-pause]").forEach(function (btn) {
+        btn.addEventListener("click", function () { setPaused(!paused); });
+      });
+      document.addEventListener("visibilitychange", function () {
+        if (!document.hidden && !paused && Date.now() - lastOkAt > POLL_MS) refresh();
+        updateBug();
+      });
+      setInterval(updateBug, 5000); /* bug must age out even if polls keep failing */
+      updateBug();
+      refresh().then(schedule, schedule);
+    } catch (e) { /* page stays fully usable without live data */ }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else { init(); }
+
+  /* small handle for the parent's integration tests */
+  window.CETLive = { refresh: refresh, setPaused: setPaused,
+                     _fmtPrice: fmtPrice, _fmtChange: fmtChange };
+})();
+
+</script>
+</body>
 </html>
