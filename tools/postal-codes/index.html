@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark light" />
-    <meta name="theme-color" content="#0b0e11" />
+    <meta name="theme-color" content="#000000" />
     <script>
       (function () {
         var root = document.documentElement;
@@ -27,9 +27,9 @@
     <meta name="description" content="Free postal code finder: enter a postal or ZIP code, or a city name, for any of 249 countries and territories and get the matching place or code instantly." />
     <meta name="keywords" content="earn free crypto, free crypto earning sites, crypto faucet, FaucetCrypto, free bitcoin, crypto earning tips, faucet guide, crypto video guides, crypto news, scam warnings" />
     <meta name="robots" content="index, follow" />
-<meta name="robots" content="noindex, nofollow">
     <meta name="author" content="Crypto Earning Tips" />
     <meta name="google-site-verification" content="7FgGHfwmH3xS2T4MYfliaB6kT3Z1Sr01uOWsLzxeA0g" />
+<meta name="robots" content="noindex, nofollow">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CC662EXWD0"></script>
     <script>
@@ -96,30 +96,38 @@
   ]
 }
     </script>
-    <style>
-/* Crypto Earning Tips — Phase 5 Binance Premium design system.
+    <style>/* Crypto Earning Tips — Phase 5 Binance Premium design system.
    Inspiration only: no Binance logo/branding/graphics/interface copied.
    Deep charcoal + dark navy/grey surfaces, premium golden-yellow accent,
    green/red reserved for real market movement. Dark + Light themes. */
 :root{
---bg:#0b0e11;--bg-2:#10141a;--surface:#161b22;--surface-2:#1c222b;--surface-3:#222933;
---navy:#101623;--border:#262d38;--border-soft:#1e242e;
+--bg:#000000;--bg-2:#070707;--surface:#0d0d0d;--surface-2:#141414;--surface-3:#1c1a14;
+--navy:#0a0906;--border:#2e2718;--border-soft:#1f1a10;
 --ink:#eaecef;--ink-soft:#b7bdc6;--muted:#9aa4b2;
 --gold:#f0b90b;--gold-hover:#f8d33a;--gold-ink:#181a20;--gold-text:#f0b90b;
 --gold-soft:rgba(240,185,11,.12);
 --up:#0ecb81;--down:#f6465d;--up-soft:rgba(14,203,129,.12);--down-soft:rgba(246,70,93,.12);
---header-bg:rgba(11,14,17,.92);--shadow:0 8px 24px rgba(0,0,0,.35);
---shadow-sm:0 2px 10px rgba(0,0,0,.28);--radius:16px;--radius-sm:12px;
---focus:#f0b90b;color-scheme:dark}
+--header-bg:rgba(0,0,0,.72);--shadow:0 10px 32px rgba(0,0,0,.6);
+--shadow-sm:0 2px 12px rgba(0,0,0,.5);--radius:16px;--radius-sm:12px;
+--focus:#f0b90b;--gold-2:#ffd75e;--gold-grad:linear-gradient(115deg,#ffe98a,#f0b90b 55%,#d9a400);
+--hero-glow-1:rgba(240,185,11,.22);--hero-glow-2:rgba(240,185,11,.13);
+--beam:rgba(240,185,11,.30);--grid-line:rgba(240,185,11,.16);
+--nav-glass:rgba(240,185,11,.05);--btn-dark:#171512;--btn-dark-ink:#f5f1e6;
+--btn-dark-border:rgba(240,185,11,.45);--gold-glow:0 0 22px rgba(240,185,11,.35);color-scheme:dark}
 html[data-theme="light"]{
---bg:#ffffff;--bg-2:#f7f8fa;--surface:#ffffff;--surface-2:#f7f8fa;--surface-3:#eef0f3;
---navy:#eef1f6;--border:#e6e8ec;--border-soft:#eceef1;
+--bg:#fdfbf5;--bg-2:#f6f1e2;--surface:#ffffff;--surface-2:#f8f4e8;--surface-3:#efe8d2;
+--navy:#f4edda;--border:#e3dabf;--border-soft:#eae3cf;
 --ink:#1e2329;--ink-soft:#474d57;--muted:#5e6673;
 --gold:#f0b90b;--gold-hover:#d9a400;--gold-ink:#181a20;--gold-text:#8a6400;
 --gold-soft:rgba(240,185,11,.16);
 --up:#0a7d4f;--down:#cf304a;--up-soft:rgba(10,125,79,.1);--down-soft:rgba(207,48,74,.09);
---header-bg:rgba(255,255,255,.94);--shadow:0 8px 24px rgba(30,35,41,.1);
---shadow-sm:0 2px 10px rgba(30,35,41,.07);--focus:#8a6400;color-scheme:light}
+--header-bg:rgba(253,251,245,.9);--shadow:0 8px 24px rgba(30,35,41,.1);
+--shadow-sm:0 2px 10px rgba(30,35,41,.07);--focus:#8a6400;--gold-2:#c99a00;
+--gold-grad:linear-gradient(115deg,#8a6400,#6d4e00 60%,#54400a);
+--hero-glow-1:rgba(240,185,11,.30);--hero-glow-2:rgba(240,185,11,.18);
+--beam:rgba(190,140,0,.26);--grid-line:rgba(138,100,0,.18);
+--nav-glass:rgba(138,100,0,.05);--btn-dark:#1e2329;--btn-dark-ink:#ffffff;
+--btn-dark-border:#1e2329;--gold-glow:0 0 22px rgba(240,185,11,.30);color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);
@@ -232,9 +240,6 @@ border:1px solid var(--gold-soft);padding:7px 13px;border-radius:999px;margin-bo
 .hero h1{font-size:clamp(32px,5vw,52px);max-width:640px}
 .hero-sub{font-size:17px;max-width:600px}
 .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.hero-coin{display:none;justify-self:center}
-@media(min-width:900px){.hero-coin{display:block}}
-.hero-coin img{width:min(300px,80%);border-radius:50%;box-shadow:var(--shadow)}
 .trust-strip{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
 .trust-strip span{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;
 color:var(--ink-soft);background:var(--surface);border:1px solid var(--border-soft);
@@ -578,6 +583,87 @@ html{scroll-behavior:auto}
 .article-body p{color:var(--ink-soft)}.safety{scroll-margin-top:84px}
 section[id]{scroll-margin-top:84px}
 
+/* ---------- Phase 6 cinematic layer: black + luxury gold ---------- */
+/* header: gold hairline, glass nav pill, gold active pill, glowing brand */
+.nav{border-bottom:1px solid var(--border);box-shadow:0 1px 0 rgba(240,185,11,.16),0 10px 34px rgba(0,0,0,.45)}
+html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30px rgba(30,35,41,.08)}
+.brand img{box-shadow:0 0 16px rgba(240,185,11,.45)}
+.main-nav{background:var(--nav-glass);border:1px solid var(--border);border-radius:999px;padding:4px 6px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.main-nav a{padding:9px 13px}
+.main-nav a:hover{background:var(--surface-2)}
+.main-nav a[aria-current="page"]{background:var(--gold);color:var(--gold-ink);font-weight:700;box-shadow:0 0 16px rgba(240,185,11,.45)}
+.main-nav a[aria-current="page"]:hover{background:var(--gold-hover);color:var(--gold-ink)}
+/* ---------- hero: beams, grid floor, floating gold coins, particles ---------- */
+.hero{background:radial-gradient(900px 480px at 86% -12%,var(--hero-glow-1),transparent 62%),radial-gradient(720px 420px at 6% 112%,var(--hero-glow-2),transparent 62%),var(--bg)}
+.hero::before{opacity:.25}
+.hero-beam{position:absolute;top:-18%;bottom:-18%;width:170px;pointer-events:none;background:linear-gradient(180deg,transparent,var(--beam),transparent);filter:blur(10px);transform:skewX(-16deg)}
+.hero-beam--left{left:-30px}
+.hero-beam--right{right:-30px}
+.hero-floor{position:absolute;left:0;right:0;bottom:0;height:130px;pointer-events:none;background-image:linear-gradient(var(--grid-line) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px);background-size:46px 24px;transform:perspective(430px) rotateX(63deg);transform-origin:bottom;-webkit-mask-image:linear-gradient(180deg,transparent,#000 45%);mask-image:linear-gradient(180deg,transparent,#000 45%);opacity:.7}
+.hero-in{padding:66px 20px 58px}
+.hero h1{font-size:clamp(34px,5.2vw,56px)}
+.hero .goldword{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-eyebrow{box-shadow:0 0 18px rgba(240,185,11,.18)}
+.hero-note{font-size:15px;color:var(--muted)}
+.hero-coins{position:relative;min-height:340px}
+.hero-coin-disc{position:absolute;display:flex;align-items:center;justify-content:center;border-radius:50%;color:#181a20;font-weight:800;background:radial-gradient(circle at 32% 28%,var(--gold-2),var(--gold) 55%,#8a6400);box-shadow:0 0 0 3px rgba(240,185,11,.30),0 0 44px rgba(240,185,11,.5),inset 0 -8px 16px rgba(0,0,0,.28);animation:hero-float 7s ease-in-out infinite}
+.hero-coin-btc{width:190px;height:190px;font-size:96px;right:4%;top:0}
+.hero-coin-eth{width:122px;height:122px;font-size:58px;left:2%;bottom:0;animation-delay:-2.4s}
+.hero-coin-usdt{width:86px;height:86px;font-size:42px;left:34%;top:48%;animation-delay:-4.2s}
+.hero-particle{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px rgba(240,185,11,.8);animation:hero-twinkle 3.4s ease-in-out infinite}
+@keyframes hero-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(2deg)}}
+@keyframes hero-twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
+.trust-strip span:hover{border-color:var(--gold)}
+/* ---------- buttons: golden gradient primary, elegant dark secondary ---------- */
+.btn-gold{background:linear-gradient(180deg,var(--gold-2),var(--gold) 58%,#cf9f06);box-shadow:0 8px 26px rgba(240,185,11,.35),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-gold:hover{background:linear-gradient(180deg,#ffe98a,var(--gold-hover) 58%,#e0a800)}
+.btn-dark{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;line-height:1.2;border:1px solid var(--btn-dark-border);background:var(--btn-dark);color:var(--btn-dark-ink);cursor:pointer;transition:background .18s ease,border-color .18s ease,color .18s ease,transform .18s ease,box-shadow .18s ease}
+.btn-dark:hover{border-color:var(--gold);box-shadow:0 0 18px rgba(240,185,11,.25);text-decoration:none;transform:translateY(-1px)}
+/* ---------- market: cinematic panel, glowing discs, gold hover ---------- */
+.cet-panel{background:linear-gradient(180deg,var(--surface),var(--bg-2));border-color:var(--border);box-shadow:var(--shadow-sm),0 0 0 1px rgba(240,185,11,.10),0 0 28px rgba(240,185,11,.07)}
+.cet-panel-head{border-bottom-color:rgba(240,185,11,.22)}
+.cet-market-card{transition:background .18s ease}
+.cet-market-card:hover{background:var(--gold-soft)}
+.coin-disc{box-shadow:0 0 14px rgba(240,185,11,.35)}
+.cet-strip{border-bottom-color:rgba(240,185,11,.18)}
+/* ---------- cards: warmer borders, gold hover glow, subtle gradient ---------- */
+.card,.feat-card,.news-card,.join-card,.video-card,.tool-card,.article,.exchange-card{border-color:var(--border)}
+.card,.feat-card,.news-card,.join-card{background:linear-gradient(180deg,var(--surface),var(--surface-2))}
+.card:hover,.feat-card:hover,.news-card:hover,.join-card:hover{box-shadow:var(--shadow),0 0 20px rgba(240,185,11,.14)}
+.featured{box-shadow:0 0 22px rgba(240,185,11,.18)}
+/* ---------- per-section character (home) ---------- */
+.sec-cine .sec-head{position:relative;padding-top:16px}
+.sec-cine .sec-head::before{content:"";position:absolute;top:0;left:0;width:58px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--gold),transparent);box-shadow:0 0 12px rgba(240,185,11,.55)}
+.sec-earning .feat-card{border-top:2px solid var(--gold)}
+.sec-airdrops .feat-card{border-left:3px solid var(--gold);background:linear-gradient(180deg,var(--surface),var(--bg-2))}
+.sec-exchanges .feat-card{background:var(--navy)}
+.sec-exchanges .feat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow),0 0 24px rgba(240,185,11,.2)}
+.sec-news .cet-lead{border-color:var(--gold);box-shadow:var(--gold-glow)}
+.sec-videos .video-card:hover{box-shadow:var(--shadow),0 0 24px rgba(240,185,11,.2)}
+.sec-videos .video-card img{border-bottom:2px solid var(--gold)}
+.sec-tools .tool-icon{box-shadow:0 0 16px rgba(240,185,11,.35)}
+.sec-how .step{border-top:2px solid var(--gold)}
+.sec-safety .warn{box-shadow:var(--gold-glow)}
+.sec-join .join-card{border-color:rgba(240,185,11,.35)}
+.sec-join .join-card:hover{box-shadow:var(--shadow),0 0 24px rgba(240,185,11,.22)}
+/* ---------- inner page heads, drawer, search, footer ---------- */
+.page-head{position:relative;background:radial-gradient(640px 220px at 88% 0,var(--hero-glow-1),transparent 70%)}
+.drawer{border-right:1px solid rgba(240,185,11,.28);box-shadow:var(--shadow),0 0 44px rgba(240,185,11,.12)}
+.menu-links a[aria-current="page"]{background:var(--gold);color:var(--gold-ink);box-shadow:0 0 16px rgba(240,185,11,.4)}
+.drawer-brand img{box-shadow:0 0 14px rgba(240,185,11,.45)}
+.search-box{border-color:rgba(240,185,11,.4);box-shadow:var(--shadow),0 0 30px rgba(240,185,11,.18)}
+.site-footer{border-top:1px solid rgba(240,185,11,.28)}
+.footer-brand img{box-shadow:0 0 14px rgba(240,185,11,.4)}
+.footer-col h3{color:var(--gold-text)}
+/* ---------- mobile + reduced motion ---------- */
+@media(max-width:899px){.hero-coins{display:none}}
+@media(min-width:900px) and (max-width:1239px){.hero-coin-btc{width:150px;height:150px;font-size:76px}.hero-coin-eth{width:100px;height:100px;font-size:48px}.hero-coin-usdt{width:70px;height:70px;font-size:34px;left:34%;top:52%}}
+@media(max-width:640px){.hero-beam{width:110px;opacity:.7}.hero-floor{height:88px}}
+@media(max-width:480px){.hero-in{padding:48px 16px 40px}}
+@media(prefers-reduced-motion:reduce){
+.hero-coin-disc,.hero-particle,.hero-beam{animation:none!important}
+.hero-coin-disc{transform:none}
+}
 </style>
   </head>
   <body>
@@ -932,7 +1018,7 @@ section[id]{scroll-margin-top:84px}
     </nav></div>
     <div class="footer-col"><h3>Legal</h3><nav aria-label="Legal">
       <a href="../../about/#privacy">Privacy Policy</a><a href="../../terms/">Terms &amp; Disclaimer</a>
-      <a href="../../terms/#disclaimer">Disclaimer</a><a href="../../#safety">Stay Safe</a>
+      <a href="../../#safety">Stay Safe</a>
     </nav></div>
   </div>
   <div class="wrap footer-bottom">
@@ -1152,7 +1238,7 @@ if (e.target.closest("a")) close();
    Result links are prefixed with the brand link's href so the same code
    works at the domain root and under the staging subpath. */
 (function () {
-  var INDEX = [{"t":"Home","c":"Page","u":""},{"t":"Earn Crypto — Earning Sites","c":"Page","u":"earning-sites/"},{"t":"Airdrops","c":"Page","u":"airdrops/"},{"t":"Exchanges","c":"Page","u":"exchanges/"},{"t":"Market Prices — Live Crypto Prices","c":"Page","u":"live-prices/"},{"t":"Crypto News","c":"Page","u":"news/"},{"t":"Videos & Tutorials","c":"Page","u":"latest-post/"},{"t":"Tools","c":"Page","u":"tools/"},{"t":"Postal Codes Finder","c":"Page","u":"tools/postal-codes/"},{"t":"Gift Codes & Binance Word of the Day","c":"Page","u":"gift-codes/"},{"t":"FAQ","c":"Page","u":"faq/"},{"t":"About Us & Privacy Policy","c":"Page","u":"about/"},{"t":"Contact","c":"Page","u":"contact/"},{"t":"Terms & Disclaimer","c":"Page","u":"terms/"},{"t":"FaucetCrypto","c":"Earning Site","u":"earning-sites/"},{"t":"SproutGigs","c":"Earning Site","u":"earning-sites/"},{"t":"Cointiply","c":"Earning Site","u":"earning-sites/"},{"t":"Fire Faucet","c":"Earning Site","u":"earning-sites/"},{"t":"RollerCoin","c":"Earning Site","u":"earning-sites/"},{"t":"Pawns.app","c":"Earning Site","u":"earning-sites/"},{"t":"CoinPayU (now RewardJoy)","c":"Earning Site","u":"earning-sites/"},{"t":"TimeBucks","c":"Earning Site","u":"earning-sites/"},{"t":"Swagbucks","c":"Earning Site","u":"earning-sites/"},{"t":"Earnably","c":"Earning Site","u":"earning-sites/"},{"t":"Ondo Perps — Points Season 2","c":"Airdrop","u":"airdrops/"},{"t":"River (RIVER)","c":"Airdrop","u":"airdrops/"},{"t":"Kalos (KALOS)","c":"Airdrop","u":"airdrops/"},{"t":"StandX (DUSD)","c":"Airdrop","u":"airdrops/"},{"t":"Predict.fun (PREDICT)","c":"Airdrop","u":"airdrops/"},{"t":"Extended (XTEN)","c":"Airdrop","u":"airdrops/"},{"t":"Nullmask (MASK)","c":"Airdrop","u":"airdrops/"},{"t":"InfiniFi (INFI)","c":"Airdrop","u":"airdrops/"},{"t":"ZeruAI (ZERU)","c":"Airdrop","u":"airdrops/"},{"t":"Orbinum (ORB) — Season 1 “Genesis Community”","c":"Airdrop","u":"airdrops/"},{"t":"Vibe Vibe (VIBEVIBE)","c":"Airdrop","u":"airdrops/"},{"t":"AllScale (AS Points)","c":"Airdrop","u":"airdrops/"},{"t":"Rarelist (RARE) — Season 1","c":"Airdrop","u":"airdrops/"},{"t":"Tzero (T0) — Pre-flight Points Season 1","c":"Airdrop","u":"airdrops/"},{"t":"Axis Robotics (AXIS)","c":"Airdrop","u":"airdrops/"},{"t":"Montra (MONTRA) — Season 2","c":"Airdrop","u":"airdrops/"},{"t":"Metric — Points Program (Speculative)","c":"Airdrop","u":"airdrops/"},{"t":"Motes (MOTES)","c":"Airdrop","u":"airdrops/"},{"t":"Variational (VAR) — Genesis Airdrop","c":"Airdrop","u":"airdrops/"},{"t":"Quip Network (QUIP)","c":"Airdrop","u":"airdrops/"},{"t":"Jupiter (JUP) — Active Staking Rewards Q3 2026","c":"Airdrop","u":"airdrops/"},{"t":"Flop Labs (FLOP)","c":"Airdrop","u":"airdrops/"},{"t":"Midnight (NIGHT) — Glacier Drop","c":"Airdrop","u":"airdrops/"},{"t":"Binance","c":"Exchange","u":"exchanges/"},{"t":"Coinbase","c":"Exchange","u":"exchanges/"},{"t":"OKX","c":"Exchange","u":"exchanges/"},{"t":"Bybit","c":"Exchange","u":"exchanges/"},{"t":"KuCoin","c":"Exchange","u":"exchanges/"},{"t":"MEXC","c":"Exchange","u":"exchanges/"},{"t":"Gate.io","c":"Exchange","u":"exchanges/"},{"t":"Bitget","c":"Exchange","u":"exchanges/"},{"t":"BingX","c":"Exchange","u":"exchanges/"},{"t":"Kraken","c":"Exchange","u":"exchanges/"},{"t":"HTX (formerly Huobi)","c":"Exchange","u":"exchanges/"},{"t":"Crypto.com Exchange","c":"Exchange","u":"exchanges/"},{"t":"Bitstamp (Bitstamp by Robinhood)","c":"Exchange","u":"exchanges/"},{"t":"Gemini","c":"Exchange","u":"exchanges/"},{"t":"Phemex","c":"Exchange","u":"exchanges/"},{"t":"Bitfinex","c":"Exchange","u":"exchanges/"},{"t":"LBank","c":"Exchange","u":"exchanges/"},{"t":"WhiteBIT","c":"Exchange","u":"exchanges/"},{"t":"Deribit","c":"Exchange","u":"exchanges/"},{"t":"Upbit","c":"Exchange","u":"exchanges/"},{"t":"Poloniex","c":"Exchange","u":"exchanges/"},{"t":"XT.com","c":"Exchange","u":"exchanges/"},{"t":"Bitrue","c":"Exchange","u":"exchanges/"},{"t":"Bitvavo","c":"Exchange","u":"exchanges/"},{"t":"Coincheck","c":"Exchange","u":"exchanges/"},{"t":"Bitpanda","c":"Exchange","u":"exchanges/"},{"t":"Bithumb","c":"Exchange","u":"exchanges/"},{"t":"bitFlyer","c":"Exchange","u":"exchanges/"},{"t":"Bitso","c":"Exchange","u":"exchanges/"},{"t":"CoinDCX","c":"Exchange","u":"exchanges/"},{"t":"Luno","c":"Exchange","u":"exchanges/"},{"t":"CEX.IO","c":"Exchange","u":"exchanges/"},{"t":"WazirX","c":"Exchange","u":"exchanges/"},{"t":"eToro","c":"Exchange","u":"exchanges/"},{"t":"Pionex","c":"Exchange","u":"exchanges/"},{"t":"BTCC","c":"Exchange","u":"exchanges/"},{"t":"Independent Reserve","c":"Exchange","u":"exchanges/"},{"t":"CoinSpot","c":"Exchange","u":"exchanges/"},{"t":"DigiFinex","c":"Exchange","u":"exchanges/"},{"t":"Uphold","c":"Exchange","u":"exchanges/"},{"t":"Swyftx","c":"Exchange","u":"exchanges/"},{"t":"Bitkub","c":"Exchange","u":"exchanges/"},{"t":"Rain","c":"Exchange","u":"exchanges/"},{"t":"Bit2Me","c":"Exchange","u":"exchanges/"},{"t":"VALR","c":"Exchange","u":"exchanges/"},{"t":"BitMart — CLOSED (warning)","c":"Exchange","u":"exchanges/"},{"t":"CoinEx — CLOSED (warning)","c":"Exchange","u":"exchanges/"},{"t":"AscendEX — CLOSED (warning)","c":"Exchange","u":"exchanges/"},{"t":"EarnBitMoon — Claim Free Crypto Every 5 Minutes (Free, But Read the Warnings First)","c":"Video Tutorial","u":"latest-post/#earnbitmoon-post-title"},{"t":"ZBD — Earn Real Bitcoin by Playing Mobile Games (Free, But Read the Warnings First)","c":"Video Tutorial","u":"latest-post/#zbd-post-title"},{"t":"DutchyCorp AutoFaucet — Earn 72 Cryptos on Autopilot (Free, But Read the Warnings First)","c":"Video Tutorial","u":"latest-post/#dutchycorp-post-title"},{"t":"FaucetPay — The Microwallet Every Faucet Reader Needs (Set It Up Safely)","c":"Video Tutorial","u":"latest-post/#faucetpay-post-title"},{"t":"Faucetoshi — The Faucet With the Lowest Minimum Withdrawal ($0.01)","c":"Video Tutorial","u":"latest-post/#faucetoshi-post-title"},{"t":"VieFaucet — Earn Free Crypto Every 4 Minutes (Bitcoin, Litecoin, Dogecoin and More)","c":"Video Tutorial","u":"latest-post/#viefaucet-post-title"},{"t":"PrizeRebel — Earn Free Bitcoin and Gift Cards by Answering Surveys","c":"Video Tutorial","u":"latest-post/#prizerebel-post-title"},{"t":"RedMonkey — Earn Free Crypto from Just $0.50 (Surveys, Offers & Daily Spins)","c":"Video Tutorial","u":"latest-post/#redmonkey-post-title"},{"t":"Publish0x — Earn Free USDC by Reading (and Writing) About Crypto","c":"Video Tutorial","u":"latest-post/#publish0x-post-title"},{"t":"Club Bitcoin: Solitaire – Play Solitaire, Win Real Bitcoin Sats","c":"Video Tutorial","u":"latest-post/#clubbitcoin-post-title"},{"t":"AdBTC.top – Earn Bitcoin Satoshis Just by Viewing Ads","c":"Video Tutorial","u":"latest-post/#adbtc-post-title"},{"t":"Brave Rewards – Earn BAT Crypto Just by Browsing","c":"Video Tutorial","u":"latest-post/#brave-post-title"},{"t":"Bituro – Earn Bitcoin & Ethereum from Surveys and Tasks","c":"Video Tutorial","u":"latest-post/#bituro-post-title"},{"t":"Idle-Empire — Earn Crypto for Free with Surveys, Offers and Games","c":"Video Tutorial","u":"latest-post/#idleempire-post-title"},{"t":"CoinPayU (now RewardJoy) — Earn Free Bitcoin by Watching Ads and Surveys","c":"Video Tutorial","u":"latest-post/#coinpayu-post-title"},{"t":"SproutGigs: Earn Crypto for Small Micro Jobs (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#sproutgigs-post-title"},{"t":"RollerCoin: Play Mini-Games and Earn Real Crypto (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#rollercoin-post-title"},{"t":"Freecash: Earn Coins from Games and Surveys, Cash Out Crypto from $0.50 (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#freecash-post-title"},{"t":"GrabPoints — Earn Points for Surveys & Offers, Cash Out from Just $3","c":"Video Tutorial","u":"latest-post/#grabpoints-post-title"},{"t":"Fire Faucet: Earn Crypto on Auto Pilot (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#firefaucet-post-title"},{"t":"Cointiply: Turn Surveys and Games Into Free Bitcoin (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#cointiply-post-title"},{"t":"JumpTask: Earn Money with Videos, AI Training and Microtasks (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#jumptask-post-title"},{"t":"ySense: Earn Money with Paid Surveys and Small Tasks (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#ysense-post-title"},{"t":"FaucetCrypto: How to Earn Free Crypto Step by Step (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#post-title"},{"t":"Swagbucks: Earn From Surveys, Games and Shopping Cashback (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#swagbucks-post-title"},{"t":"TimeBucks: Earn From Surveys, Videos and Small Daily Tasks (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#timebucks-post-title"},{"t":"Pawns.app: Earn From Surveys, Games and Unused Bandwidth (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#pawns-post-title"},{"t":"Fed raises rates to 4.00–4.25% and signals more hikes in 2027; Bitcoin falls back below $50,000","c":"News","u":"news/"},{"t":"US Bitcoin ETFs take in $809 million over three days as Fidelity leads the buying","c":"News","u":"news/"},{"t":"Coinbase sets 19 January target for quantum-resistant Bitcoin storage; Upbit warns of fake ‘quantum upgrade’ s","c":"News","u":"news/"},{"t":"Binance bans staff travelling with work laptops after $6.3 billion October theft","c":"News","u":"news/"},{"t":"Bitcoin (BTC) price","c":"Market","u":"live-prices/"},{"t":"Ethereum (ETH) price","c":"Market","u":"live-prices/"},{"t":"Solana (SOL) price","c":"Market","u":"live-prices/"},{"t":"BNB price","c":"Market","u":"live-prices/"},{"t":"XRP price","c":"Market","u":"live-prices/"},{"t":"Dogecoin (DOGE) price","c":"Market","u":"live-prices/"}];
+  var INDEX = [{"t": "Home", "c": "Page", "u": ""}, {"t": "Earn Crypto — Earning Sites", "c": "Page", "u": "earning-sites/"}, {"t": "Airdrops", "c": "Page", "u": "airdrops/"}, {"t": "Exchanges", "c": "Page", "u": "exchanges/"}, {"t": "Market Prices — Live Crypto Prices", "c": "Page", "u": "live-prices/"}, {"t": "Crypto News", "c": "Page", "u": "news/"}, {"t": "Videos & Tutorials", "c": "Page", "u": "latest-post/"}, {"t": "Tools", "c": "Page", "u": "tools/"}, {"t": "Postal Codes Finder", "c": "Page", "u": "tools/postal-codes/"}, {"t": "Gift Codes & Binance Word of the Day", "c": "Page", "u": "gift-codes/"}, {"t": "FAQ", "c": "Page", "u": "faq/"}, {"t": "About Us & Privacy Policy", "c": "Page", "u": "about/"}, {"t": "Contact", "c": "Page", "u": "contact/"}, {"t": "Terms & Disclaimer", "c": "Page", "u": "terms/"}, {"t": "FaucetCrypto", "c": "Earning Site", "u": "earning-sites/"}, {"t": "SproutGigs", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Cointiply", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Fire Faucet", "c": "Earning Site", "u": "earning-sites/"}, {"t": "RollerCoin", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Pawns.app", "c": "Earning Site", "u": "earning-sites/"}, {"t": "CoinPayU (now RewardJoy)", "c": "Earning Site", "u": "earning-sites/"}, {"t": "TimeBucks", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Swagbucks", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Earnably", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Cancore (CNRX) — Genesis Season 1", "c": "Airdrop", "u": "airdrops/"}, {"t": "Nodepay / Nodeplay (NC) — rewards claim", "c": "Airdrop", "u": "airdrops/"}, {"t": "Jumper (JUMP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Ethena (ENA) — Season 6 claim", "c": "Airdrop", "u": "airdrops/"}, {"t": "Cambria (RSGP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Ondo Perps — Points Season 2", "c": "Airdrop", "u": "airdrops/"}, {"t": "River (RIVER)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Kalos (KALOS)", "c": "Airdrop", "u": "airdrops/"}, {"t": "StandX (DUSD)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Predict.fun (PREDICT)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Extended (XTEN)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Nullmask (MASK)", "c": "Airdrop", "u": "airdrops/"}, {"t": "InfiniFi (INFI)", "c": "Airdrop", "u": "airdrops/"}, {"t": "ZeruAI (ZERU)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Orbinum (ORB) — Season 1 “Genesis Community”", "c": "Airdrop", "u": "airdrops/"}, {"t": "Vibe Vibe (VIBEVIBE)", "c": "Airdrop", "u": "airdrops/"}, {"t": "AllScale (AS Points)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Rarelist (RARE) — Season 1", "c": "Airdrop", "u": "airdrops/"}, {"t": "Tzero (T0) — Pre-flight Points Season 1", "c": "Airdrop", "u": "airdrops/"}, {"t": "Axis Robotics (AXIS)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Montra (MONTRA) — Season 2", "c": "Airdrop", "u": "airdrops/"}, {"t": "Metric — Points Program (Speculative)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Motes (MOTES)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Variational (VAR) — Genesis Airdrop", "c": "Airdrop", "u": "airdrops/"}, {"t": "Quip Network (QUIP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Jupiter (JUP) — Active Staking Rewards Q3 2026", "c": "Airdrop", "u": "airdrops/"}, {"t": "Flop Labs (FLOP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Midnight (NIGHT) — Glacier Drop", "c": "Airdrop", "u": "airdrops/"}, {"t": "Binance", "c": "Exchange", "u": "exchanges/"}, {"t": "Coinbase", "c": "Exchange", "u": "exchanges/"}, {"t": "OKX", "c": "Exchange", "u": "exchanges/"}, {"t": "Bybit", "c": "Exchange", "u": "exchanges/"}, {"t": "KuCoin", "c": "Exchange", "u": "exchanges/"}, {"t": "MEXC", "c": "Exchange", "u": "exchanges/"}, {"t": "Gate.io", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitget", "c": "Exchange", "u": "exchanges/"}, {"t": "BingX", "c": "Exchange", "u": "exchanges/"}, {"t": "Kraken", "c": "Exchange", "u": "exchanges/"}, {"t": "HTX (formerly Huobi)", "c": "Exchange", "u": "exchanges/"}, {"t": "Crypto.com Exchange", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitstamp (Bitstamp by Robinhood)", "c": "Exchange", "u": "exchanges/"}, {"t": "Gemini", "c": "Exchange", "u": "exchanges/"}, {"t": "Phemex", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitfinex", "c": "Exchange", "u": "exchanges/"}, {"t": "LBank", "c": "Exchange", "u": "exchanges/"}, {"t": "WhiteBIT", "c": "Exchange", "u": "exchanges/"}, {"t": "Deribit", "c": "Exchange", "u": "exchanges/"}, {"t": "Upbit", "c": "Exchange", "u": "exchanges/"}, {"t": "Poloniex", "c": "Exchange", "u": "exchanges/"}, {"t": "XT.com", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitrue", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitvavo", "c": "Exchange", "u": "exchanges/"}, {"t": "Coincheck", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitpanda", "c": "Exchange", "u": "exchanges/"}, {"t": "Bithumb", "c": "Exchange", "u": "exchanges/"}, {"t": "bitFlyer", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitso", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinDCX", "c": "Exchange", "u": "exchanges/"}, {"t": "Luno", "c": "Exchange", "u": "exchanges/"}, {"t": "CEX.IO", "c": "Exchange", "u": "exchanges/"}, {"t": "WazirX", "c": "Exchange", "u": "exchanges/"}, {"t": "eToro", "c": "Exchange", "u": "exchanges/"}, {"t": "Pionex", "c": "Exchange", "u": "exchanges/"}, {"t": "BTCC", "c": "Exchange", "u": "exchanges/"}, {"t": "Independent Reserve", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinSpot", "c": "Exchange", "u": "exchanges/"}, {"t": "DigiFinex", "c": "Exchange", "u": "exchanges/"}, {"t": "Uphold", "c": "Exchange", "u": "exchanges/"}, {"t": "Swyftx", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitkub", "c": "Exchange", "u": "exchanges/"}, {"t": "Rain", "c": "Exchange", "u": "exchanges/"}, {"t": "Bit2Me", "c": "Exchange", "u": "exchanges/"}, {"t": "VALR", "c": "Exchange", "u": "exchanges/"}, {"t": "Indodax", "c": "Exchange", "u": "exchanges/"}, {"t": "Paribu", "c": "Exchange", "u": "exchanges/"}, {"t": "BtcTurk | Kripto", "c": "Exchange", "u": "exchanges/"}, {"t": "Coinone", "c": "Exchange", "u": "exchanges/"}, {"t": "Coins.ph", "c": "Exchange", "u": "exchanges/"}, {"t": "bitbank", "c": "Exchange", "u": "exchanges/"}, {"t": "PDAX", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinJar", "c": "Exchange", "u": "exchanges/"}, {"t": "BitMart — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinEx — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "AscendEX — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "Zondacrypto — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "FaucetPayz — Free Bitcoin, Litecoin & Dogecoin From a Faucet, Ads and Offerwalls (Withdraw From 500 Tokens to FaucetPay)", "c": "Video Tutorial", "u": "latest-post/#faucetpayz-post-title"}, {"t": "ClickFight — Play a Free Browser RPG and Earn Real Bitcoin (Withdraw From 10 Satoshis)", "c": "Video Tutorial", "u": "latest-post/#clickfight-post-title"}, {"t": "Scarlet Clicks — Earn Crypto by Clicking Ads (Running Since 2009, Cash Out From $2)", "c": "Video Tutorial", "u": "latest-post/#scarletclicks-post-title"}, {"t": "FaucetGamers — Earn Crypto From Surveys, PTC Ads and Games (Withdraw From $2)", "c": "Video Tutorial", "u": "latest-post/#faucetgamers-post-title"}, {"t": "EarnBitMoon — Claim Free Crypto Every 5 Minutes (Free, But Read the Warnings First)", "c": "Video Tutorial", "u": "latest-post/#earnbitmoon-post-title"}, {"t": "ZBD — Earn Real Bitcoin by Playing Mobile Games (Free, But Read the Warnings First)", "c": "Video Tutorial", "u": "latest-post/#zbd-post-title"}, {"t": "DutchyCorp AutoFaucet — Earn 72 Cryptos on Autopilot (Free, But Read the Warnings First)", "c": "Video Tutorial", "u": "latest-post/#dutchycorp-post-title"}, {"t": "FaucetPay — The Microwallet Every Faucet Reader Needs (Set It Up Safely)", "c": "Video Tutorial", "u": "latest-post/#faucetpay-post-title"}, {"t": "Faucetoshi — The Faucet With the Lowest Minimum Withdrawal ($0.01)", "c": "Video Tutorial", "u": "latest-post/#faucetoshi-post-title"}, {"t": "VieFaucet — Earn Free Crypto Every 4 Minutes (Bitcoin, Litecoin, Dogecoin and More)", "c": "Video Tutorial", "u": "latest-post/#viefaucet-post-title"}, {"t": "PrizeRebel — Earn Free Bitcoin and Gift Cards by Answering Surveys", "c": "Video Tutorial", "u": "latest-post/#prizerebel-post-title"}, {"t": "RedMonkey — Earn Free Crypto from Just $0.50 (Surveys, Offers & Daily Spins)", "c": "Video Tutorial", "u": "latest-post/#redmonkey-post-title"}, {"t": "Publish0x — Earn Free USDC by Reading (and Writing) About Crypto", "c": "Video Tutorial", "u": "latest-post/#publish0x-post-title"}, {"t": "Club Bitcoin: Solitaire – Play Solitaire, Win Real Bitcoin Sats", "c": "Video Tutorial", "u": "latest-post/#clubbitcoin-post-title"}, {"t": "AdBTC.top – Earn Bitcoin Satoshis Just by Viewing Ads", "c": "Video Tutorial", "u": "latest-post/#adbtc-post-title"}, {"t": "Brave Rewards – Earn BAT Crypto Just by Browsing", "c": "Video Tutorial", "u": "latest-post/#brave-post-title"}, {"t": "Bituro – Earn Bitcoin & Ethereum from Surveys and Tasks", "c": "Video Tutorial", "u": "latest-post/#bituro-post-title"}, {"t": "Idle-Empire — Earn Crypto for Free with Surveys, Offers and Games", "c": "Video Tutorial", "u": "latest-post/#idleempire-post-title"}, {"t": "CoinPayU (now RewardJoy) — Earn Free Bitcoin by Watching Ads and Surveys", "c": "Video Tutorial", "u": "latest-post/#coinpayu-post-title"}, {"t": "SproutGigs: Earn Crypto for Small Micro Jobs (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#sproutgigs-post-title"}, {"t": "RollerCoin: Play Mini-Games and Earn Real Crypto (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#rollercoin-post-title"}, {"t": "Freecash: Earn Coins from Games and Surveys, Cash Out Crypto from $0.50 (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#freecash-post-title"}, {"t": "GrabPoints — Earn Points for Surveys & Offers, Cash Out from Just $3", "c": "Video Tutorial", "u": "latest-post/#grabpoints-post-title"}, {"t": "Fire Faucet: Earn Crypto on Auto Pilot (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#firefaucet-post-title"}, {"t": "Cointiply: Turn Surveys and Games Into Free Bitcoin (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#cointiply-post-title"}, {"t": "JumpTask: Earn Money with Videos, AI Training and Microtasks (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#jumptask-post-title"}, {"t": "ySense: Earn Money with Paid Surveys and Small Tasks (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#ysense-post-title"}, {"t": "FaucetCrypto: How to Earn Free Crypto Step by Step (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#post-title"}, {"t": "Swagbucks: Earn From Surveys, Games and Shopping Cashback (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#swagbucks-post-title"}, {"t": "TimeBucks: Earn From Surveys, Videos and Small Daily Tasks (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#timebucks-post-title"}, {"t": "Pawns.app: Earn From Surveys, Games and Unused Bandwidth (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#pawns-post-title"}, {"t": "Bitcoin slips back below $47,000 after its first green week in ten", "c": "News", "u": "news/"}, {"t": "Strategy buys 500 more Bitcoin, now holds 853,500 BTC", "c": "News", "u": "news/"}, {"t": "UK Parliament opens inquiry into stablecoins, the digital pound and tokenisation", "c": "News", "u": "news/"}, {"t": "Etherscan says attackers exploited two Microsoft flaws on some of its servers", "c": "News", "u": "news/"}, {"t": "Bitcoin (BTC) price", "c": "Market", "u": "live-prices/"}, {"t": "Ethereum (ETH) price", "c": "Market", "u": "live-prices/"}, {"t": "Solana (SOL) price", "c": "Market", "u": "live-prices/"}, {"t": "BNB price", "c": "Market", "u": "live-prices/"}, {"t": "XRP price", "c": "Market", "u": "live-prices/"}, {"t": "Dogecoin (DOGE) price", "c": "Market", "u": "live-prices/"}];
   var openBtns = document.querySelectorAll("[data-search-open]");
   var overlay = document.getElementById("searchOverlay");
   if (!overlay || !openBtns.length) return;
