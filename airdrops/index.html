@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark light" />
-    <meta name="theme-color" content="#0b0e11" />
+    <meta name="theme-color" content="#000000" />
     <script>
       (function () {
         var root = document.documentElement;
@@ -27,9 +27,9 @@
     <meta name="description" content="Crypto airdrops, points programs and testnets checked daily — confirmed, active and speculative opportunities with tasks, costs, deadlines and eligibility notes." />
     <meta name="keywords" content="earn free crypto, free crypto earning sites, crypto faucet, FaucetCrypto, free bitcoin, crypto earning tips, faucet guide, crypto video guides, crypto news, scam warnings" />
     <meta name="robots" content="index, follow" />
-<meta name="robots" content="noindex, nofollow">
     <meta name="author" content="Crypto Earning Tips" />
     <meta name="google-site-verification" content="7FgGHfwmH3xS2T4MYfliaB6kT3Z1Sr01uOWsLzxeA0g" />
+<meta name="robots" content="noindex, nofollow">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CC662EXWD0"></script>
     <script>
@@ -90,30 +90,38 @@
   ]
 }
     </script>
-    <style>
-/* Crypto Earning Tips — Phase 5 Binance Premium design system.
+    <style>/* Crypto Earning Tips — Phase 5 Binance Premium design system.
    Inspiration only: no Binance logo/branding/graphics/interface copied.
    Deep charcoal + dark navy/grey surfaces, premium golden-yellow accent,
    green/red reserved for real market movement. Dark + Light themes. */
 :root{
---bg:#0b0e11;--bg-2:#10141a;--surface:#161b22;--surface-2:#1c222b;--surface-3:#222933;
---navy:#101623;--border:#262d38;--border-soft:#1e242e;
+--bg:#000000;--bg-2:#070707;--surface:#0d0d0d;--surface-2:#141414;--surface-3:#1c1a14;
+--navy:#0a0906;--border:#2e2718;--border-soft:#1f1a10;
 --ink:#eaecef;--ink-soft:#b7bdc6;--muted:#9aa4b2;
 --gold:#f0b90b;--gold-hover:#f8d33a;--gold-ink:#181a20;--gold-text:#f0b90b;
 --gold-soft:rgba(240,185,11,.12);
 --up:#0ecb81;--down:#f6465d;--up-soft:rgba(14,203,129,.12);--down-soft:rgba(246,70,93,.12);
---header-bg:rgba(11,14,17,.92);--shadow:0 8px 24px rgba(0,0,0,.35);
---shadow-sm:0 2px 10px rgba(0,0,0,.28);--radius:16px;--radius-sm:12px;
---focus:#f0b90b;color-scheme:dark}
+--header-bg:rgba(0,0,0,.72);--shadow:0 10px 32px rgba(0,0,0,.6);
+--shadow-sm:0 2px 12px rgba(0,0,0,.5);--radius:16px;--radius-sm:12px;
+--focus:#f0b90b;--gold-2:#ffd75e;--gold-grad:linear-gradient(115deg,#ffe98a,#f0b90b 55%,#d9a400);
+--hero-glow-1:rgba(240,185,11,.22);--hero-glow-2:rgba(240,185,11,.13);
+--beam:rgba(240,185,11,.30);--grid-line:rgba(240,185,11,.16);
+--nav-glass:rgba(240,185,11,.05);--btn-dark:#171512;--btn-dark-ink:#f5f1e6;
+--btn-dark-border:rgba(240,185,11,.45);--gold-glow:0 0 22px rgba(240,185,11,.35);color-scheme:dark}
 html[data-theme="light"]{
---bg:#ffffff;--bg-2:#f7f8fa;--surface:#ffffff;--surface-2:#f7f8fa;--surface-3:#eef0f3;
---navy:#eef1f6;--border:#e6e8ec;--border-soft:#eceef1;
+--bg:#fdfbf5;--bg-2:#f6f1e2;--surface:#ffffff;--surface-2:#f8f4e8;--surface-3:#efe8d2;
+--navy:#f4edda;--border:#e3dabf;--border-soft:#eae3cf;
 --ink:#1e2329;--ink-soft:#474d57;--muted:#5e6673;
 --gold:#f0b90b;--gold-hover:#d9a400;--gold-ink:#181a20;--gold-text:#8a6400;
 --gold-soft:rgba(240,185,11,.16);
 --up:#0a7d4f;--down:#cf304a;--up-soft:rgba(10,125,79,.1);--down-soft:rgba(207,48,74,.09);
---header-bg:rgba(255,255,255,.94);--shadow:0 8px 24px rgba(30,35,41,.1);
---shadow-sm:0 2px 10px rgba(30,35,41,.07);--focus:#8a6400;color-scheme:light}
+--header-bg:rgba(253,251,245,.9);--shadow:0 8px 24px rgba(30,35,41,.1);
+--shadow-sm:0 2px 10px rgba(30,35,41,.07);--focus:#8a6400;--gold-2:#c99a00;
+--gold-grad:linear-gradient(115deg,#8a6400,#6d4e00 60%,#54400a);
+--hero-glow-1:rgba(240,185,11,.30);--hero-glow-2:rgba(240,185,11,.18);
+--beam:rgba(190,140,0,.26);--grid-line:rgba(138,100,0,.18);
+--nav-glass:rgba(138,100,0,.05);--btn-dark:#1e2329;--btn-dark-ink:#ffffff;
+--btn-dark-border:#1e2329;--gold-glow:0 0 22px rgba(240,185,11,.30);color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);
@@ -226,9 +234,6 @@ border:1px solid var(--gold-soft);padding:7px 13px;border-radius:999px;margin-bo
 .hero h1{font-size:clamp(32px,5vw,52px);max-width:640px}
 .hero-sub{font-size:17px;max-width:600px}
 .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.hero-coin{display:none;justify-self:center}
-@media(min-width:900px){.hero-coin{display:block}}
-.hero-coin img{width:min(300px,80%);border-radius:50%;box-shadow:var(--shadow)}
 .trust-strip{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
 .trust-strip span{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;
 color:var(--ink-soft);background:var(--surface);border:1px solid var(--border-soft);
@@ -572,6 +577,87 @@ html{scroll-behavior:auto}
 .article-body p{color:var(--ink-soft)}.safety{scroll-margin-top:84px}
 section[id]{scroll-margin-top:84px}
 
+/* ---------- Phase 6 cinematic layer: black + luxury gold ---------- */
+/* header: gold hairline, glass nav pill, gold active pill, glowing brand */
+.nav{border-bottom:1px solid var(--border);box-shadow:0 1px 0 rgba(240,185,11,.16),0 10px 34px rgba(0,0,0,.45)}
+html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30px rgba(30,35,41,.08)}
+.brand img{box-shadow:0 0 16px rgba(240,185,11,.45)}
+.main-nav{background:var(--nav-glass);border:1px solid var(--border);border-radius:999px;padding:4px 6px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.main-nav a{padding:9px 13px}
+.main-nav a:hover{background:var(--surface-2)}
+.main-nav a[aria-current="page"]{background:var(--gold);color:var(--gold-ink);font-weight:700;box-shadow:0 0 16px rgba(240,185,11,.45)}
+.main-nav a[aria-current="page"]:hover{background:var(--gold-hover);color:var(--gold-ink)}
+/* ---------- hero: beams, grid floor, floating gold coins, particles ---------- */
+.hero{background:radial-gradient(900px 480px at 86% -12%,var(--hero-glow-1),transparent 62%),radial-gradient(720px 420px at 6% 112%,var(--hero-glow-2),transparent 62%),var(--bg)}
+.hero::before{opacity:.25}
+.hero-beam{position:absolute;top:-18%;bottom:-18%;width:170px;pointer-events:none;background:linear-gradient(180deg,transparent,var(--beam),transparent);filter:blur(10px);transform:skewX(-16deg)}
+.hero-beam--left{left:-30px}
+.hero-beam--right{right:-30px}
+.hero-floor{position:absolute;left:0;right:0;bottom:0;height:130px;pointer-events:none;background-image:linear-gradient(var(--grid-line) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px);background-size:46px 24px;transform:perspective(430px) rotateX(63deg);transform-origin:bottom;-webkit-mask-image:linear-gradient(180deg,transparent,#000 45%);mask-image:linear-gradient(180deg,transparent,#000 45%);opacity:.7}
+.hero-in{padding:66px 20px 58px}
+.hero h1{font-size:clamp(34px,5.2vw,56px)}
+.hero .goldword{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-eyebrow{box-shadow:0 0 18px rgba(240,185,11,.18)}
+.hero-note{font-size:15px;color:var(--muted)}
+.hero-coins{position:relative;min-height:340px}
+.hero-coin-disc{position:absolute;display:flex;align-items:center;justify-content:center;border-radius:50%;color:#181a20;font-weight:800;background:radial-gradient(circle at 32% 28%,var(--gold-2),var(--gold) 55%,#8a6400);box-shadow:0 0 0 3px rgba(240,185,11,.30),0 0 44px rgba(240,185,11,.5),inset 0 -8px 16px rgba(0,0,0,.28);animation:hero-float 7s ease-in-out infinite}
+.hero-coin-btc{width:190px;height:190px;font-size:96px;right:4%;top:0}
+.hero-coin-eth{width:122px;height:122px;font-size:58px;left:2%;bottom:0;animation-delay:-2.4s}
+.hero-coin-usdt{width:86px;height:86px;font-size:42px;left:34%;top:48%;animation-delay:-4.2s}
+.hero-particle{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px rgba(240,185,11,.8);animation:hero-twinkle 3.4s ease-in-out infinite}
+@keyframes hero-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(2deg)}}
+@keyframes hero-twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
+.trust-strip span:hover{border-color:var(--gold)}
+/* ---------- buttons: golden gradient primary, elegant dark secondary ---------- */
+.btn-gold{background:linear-gradient(180deg,var(--gold-2),var(--gold) 58%,#cf9f06);box-shadow:0 8px 26px rgba(240,185,11,.35),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-gold:hover{background:linear-gradient(180deg,#ffe98a,var(--gold-hover) 58%,#e0a800)}
+.btn-dark{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;line-height:1.2;border:1px solid var(--btn-dark-border);background:var(--btn-dark);color:var(--btn-dark-ink);cursor:pointer;transition:background .18s ease,border-color .18s ease,color .18s ease,transform .18s ease,box-shadow .18s ease}
+.btn-dark:hover{border-color:var(--gold);box-shadow:0 0 18px rgba(240,185,11,.25);text-decoration:none;transform:translateY(-1px)}
+/* ---------- market: cinematic panel, glowing discs, gold hover ---------- */
+.cet-panel{background:linear-gradient(180deg,var(--surface),var(--bg-2));border-color:var(--border);box-shadow:var(--shadow-sm),0 0 0 1px rgba(240,185,11,.10),0 0 28px rgba(240,185,11,.07)}
+.cet-panel-head{border-bottom-color:rgba(240,185,11,.22)}
+.cet-market-card{transition:background .18s ease}
+.cet-market-card:hover{background:var(--gold-soft)}
+.coin-disc{box-shadow:0 0 14px rgba(240,185,11,.35)}
+.cet-strip{border-bottom-color:rgba(240,185,11,.18)}
+/* ---------- cards: warmer borders, gold hover glow, subtle gradient ---------- */
+.card,.feat-card,.news-card,.join-card,.video-card,.tool-card,.article,.exchange-card{border-color:var(--border)}
+.card,.feat-card,.news-card,.join-card{background:linear-gradient(180deg,var(--surface),var(--surface-2))}
+.card:hover,.feat-card:hover,.news-card:hover,.join-card:hover{box-shadow:var(--shadow),0 0 20px rgba(240,185,11,.14)}
+.featured{box-shadow:0 0 22px rgba(240,185,11,.18)}
+/* ---------- per-section character (home) ---------- */
+.sec-cine .sec-head{position:relative;padding-top:16px}
+.sec-cine .sec-head::before{content:"";position:absolute;top:0;left:0;width:58px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--gold),transparent);box-shadow:0 0 12px rgba(240,185,11,.55)}
+.sec-earning .feat-card{border-top:2px solid var(--gold)}
+.sec-airdrops .feat-card{border-left:3px solid var(--gold);background:linear-gradient(180deg,var(--surface),var(--bg-2))}
+.sec-exchanges .feat-card{background:var(--navy)}
+.sec-exchanges .feat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow),0 0 24px rgba(240,185,11,.2)}
+.sec-news .cet-lead{border-color:var(--gold);box-shadow:var(--gold-glow)}
+.sec-videos .video-card:hover{box-shadow:var(--shadow),0 0 24px rgba(240,185,11,.2)}
+.sec-videos .video-card img{border-bottom:2px solid var(--gold)}
+.sec-tools .tool-icon{box-shadow:0 0 16px rgba(240,185,11,.35)}
+.sec-how .step{border-top:2px solid var(--gold)}
+.sec-safety .warn{box-shadow:var(--gold-glow)}
+.sec-join .join-card{border-color:rgba(240,185,11,.35)}
+.sec-join .join-card:hover{box-shadow:var(--shadow),0 0 24px rgba(240,185,11,.22)}
+/* ---------- inner page heads, drawer, search, footer ---------- */
+.page-head{position:relative;background:radial-gradient(640px 220px at 88% 0,var(--hero-glow-1),transparent 70%)}
+.drawer{border-right:1px solid rgba(240,185,11,.28);box-shadow:var(--shadow),0 0 44px rgba(240,185,11,.12)}
+.menu-links a[aria-current="page"]{background:var(--gold);color:var(--gold-ink);box-shadow:0 0 16px rgba(240,185,11,.4)}
+.drawer-brand img{box-shadow:0 0 14px rgba(240,185,11,.45)}
+.search-box{border-color:rgba(240,185,11,.4);box-shadow:var(--shadow),0 0 30px rgba(240,185,11,.18)}
+.site-footer{border-top:1px solid rgba(240,185,11,.28)}
+.footer-brand img{box-shadow:0 0 14px rgba(240,185,11,.4)}
+.footer-col h3{color:var(--gold-text)}
+/* ---------- mobile + reduced motion ---------- */
+@media(max-width:899px){.hero-coins{display:none}}
+@media(min-width:900px) and (max-width:1239px){.hero-coin-btc{width:150px;height:150px;font-size:76px}.hero-coin-eth{width:100px;height:100px;font-size:48px}.hero-coin-usdt{width:70px;height:70px;font-size:34px;left:34%;top:52%}}
+@media(max-width:640px){.hero-beam{width:110px;opacity:.7}.hero-floor{height:88px}}
+@media(max-width:480px){.hero-in{padding:48px 16px 40px}}
+@media(prefers-reduced-motion:reduce){
+.hero-coin-disc,.hero-particle,.hero-beam{animation:none!important}
+.hero-coin-disc{transform:none}
+}
 </style>
   </head>
   <body>
@@ -602,10 +688,159 @@ section[id]{scroll-margin-top:84px}
           <div class="sec-head">
 <span class="sec-kicker">Airdrops &amp; Testnets</span>
             <h1>Airdrops — Verified &amp; Updated</h1>
-            <p>Only confirmed airdrops from trusted trackers (airdrops.io and official project pages). <strong>Last verified: December 10, 2026.</strong> Many airdrops are free to join, but some need a small gas fee, a deposit, or real trading with your own funds — every card below states its cost. Ended opportunities are moved to the Ended section at the bottom of this page.</p>
+            <p>Only confirmed airdrops from trusted trackers (airdrops.io and official project pages). <strong>Last verified: December 14, 2026.</strong> Many airdrops are free to join, but some need a small gas fee, a deposit, or real trading with your own funds — every card below states its cost. Ended opportunities are moved to the Ended section at the bottom of this page.</p>
           </div>
 
           <div class="cards">
+            <article class="card">
+              <div class="card-top">
+                <div class="airdrop-id">
+                  <span class="airdrop-logo-wrap">
+                    <span class="airdrop-fallback" aria-hidden="true">CNRX</span>
+                    <img class="airdrop-logo-img" src="../images/logo-cancore.webp" alt="Cancore logo" width="44" height="44" loading="lazy" onerror="this.remove()" />
+                  </span>
+                  <h3>Cancore (CNRX) &mdash; Genesis Season 1</h3>
+                </div>
+                <span class="airdrop-badge">Genesis Season 1 live since December 10 &mdash; free routes available</span>
+              </div>
+              <p><strong>Genesis Season 1 points program is live (since December 10, 2026).</strong> Genesis Points convert into a share of a <strong>50,000,000 CNRX pool (5% of supply)</strong> at TGE. Cancore raised a <strong>$7.2 million seed round at a $60 million fully diluted valuation</strong>. Settled activity since <strong>April 7, 2026 counts retroactively</strong>, and <strong>weekly point drops start Friday, December 18</strong>. The <strong>snapshot date and TGE date are both TBA</strong> &mdash; neither has been announced yet.</p>
+              <ol class="airdrop-steps">
+                <li>Open the airdrops.io page below for the official Genesis portal link, and connect your wallet.</li>
+                <li><strong>Free route:</strong> connect your X account and follow <strong>@cancore</strong> on X (<strong>+25 points</strong>).</li>
+                <li><strong>Free routes:</strong> complete the Genesis Voice <strong>content tasks</strong> (posts, threads, guides or videos), join the Discord and earn a <strong>Discord role</strong>, and share your referral link &mdash; you earn <strong>5% of the points your friends collect</strong>.</li>
+                <li>Optional, and it needs funds: trading and providing liquidity also earn points, but that money is at risk &mdash; it is not needed for the free routes above.</li>
+              </ol>
+              <p class="airdrop-note"><strong>Stay safe:</strong> only use the portal link from the airdrops.io page below or Cancore&rsquo;s official accounts &mdash; never connect your wallet to a &ldquo;claim&rdquo; link sent to you, and never enter a seed phrase. Points are not tokens yet: what they will be worth depends on the TGE, which is still TBA.</p>
+              <div class="airdrop-meta">
+                <div class="meta-row"><span>Deadline</span><span>Genesis Season 1 live since December 10, 2026 &middot; Activity since April 7, 2026 counts retroactively &middot; Weekly drops start Friday, December 18, 2026 &middot; Snapshot date TBA &middot; TGE date TBA</span></div>
+                <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-free">Free routes available</span><span class="cost cost-funds">Trading/liquidity optional — needs funds</span></span></div>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/cancore/" target="_blank" rel="noopener">Details on Airdrops.io</a>
+              </div>
+            
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
+</article>
+
+            <article class="card">
+              <div class="card-top">
+                <div class="airdrop-id">
+                  <span class="airdrop-logo-wrap">
+                    <span class="airdrop-fallback" aria-hidden="true">NC</span>
+                    <img class="airdrop-logo-img" src="../images/logo-nodepay.webp" alt="Nodepay logo" width="44" height="44" loading="lazy" onerror="this.remove()" />
+                  </span>
+                  <h3>Nodepay / Nodeplay (NC) &mdash; rewards claim</h3>
+                </div>
+                <span class="airdrop-badge">Claim-only &mdash; claim opened December 12, 06:00 UTC</span>
+              </div>
+              <p><strong>Rewards claim is open &mdash; this is claim-only, for already-verified accounts.</strong> The claim opened <strong>December 12, 2026 at 06:00 UTC</strong> at <strong>claim.nodeplay.com</strong>. Only accounts <strong>verified by December 3, 2026</strong> qualify (Nodepay says more than <strong>25,000 users</strong> verified); other users can join a <strong>waitlist</strong>. The reward amount (NC) is <strong>not published</strong> &mdash; check your own account. No closing date is published, so claim soon.</p>
+              <ol class="airdrop-steps">
+                <li>Type <strong>claim.nodeplay.com</strong> yourself &mdash; never use a claim link from DMs or replies.</li>
+                <li>Log in with your <strong>Nodepay email</strong> &mdash; a 6-digit code is sent to that inbox.</li>
+                <li>Use <strong>&ldquo;Check your rewards&rdquo;</strong>, then click <strong>&ldquo;Claim&rdquo;</strong>.</li>
+                <li>Not verified by December 3, 2026? Join the waitlist instead.</li>
+              </ol>
+              <p class="airdrop-note"><strong>Stay safe:</strong> claiming is <strong>free &mdash; never pay anyone to claim</strong>, and never use claim links from DMs or replies. Only <strong>claim.nodeplay.com</strong>, typed by you, is the real claim page.</p>
+              <div class="airdrop-meta">
+                <div class="meta-row"><span>Deadline</span><span>Claim opened December 12, 2026, 06:00 UTC &middot; Verified-by December 3, 2026 accounts only &middot; No closing date published &mdash; claim soon</span></div>
+                <div class="meta-row"><span>Cost</span><span class="cost cost-free">Free</span></div>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/nodepay/" target="_blank" rel="noopener">Details on Airdrops.io</a>
+              </div>
+            
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
+</article>
+
+            <article class="card">
+              <div class="card-top">
+                <div class="airdrop-id">
+                  <span class="airdrop-logo-wrap">
+                    <span class="airdrop-fallback" aria-hidden="true">JUMP</span>
+                    <img class="airdrop-logo-img" src="../images/logo-jumper.webp" alt="Jumper logo" width="44" height="44" loading="lazy" onerror="this.remove()" />
+                  </span>
+                  <h3>Jumper (JUMP)</h3>
+                </div>
+                <span class="airdrop-badge">Claim-only — official checker LIVE, choose by December 18, 13:00 UTC</span>
+              </div>
+              <p><strong>Check and choose — this is a claim-only airdrop, not joinable now.</strong> The official checker is <strong>LIVE</strong> at <strong>checker.jumper.xyz</strong>; the snapshot passed on <strong>December 1, 2026, 12:00 CET</strong>, and <strong>50,000,000 JUMP (5% of supply)</strong> goes to the <strong>7,748 top users</strong> at <strong>Loyalty Pass level 17 or higher</strong>. Eligible wallets must choose by <strong>December 18, 2026, 13:00 UTC</strong>: <strong>Blue Pill</strong> (<strong>about 5x more tokens</strong>, vesting over <strong>4 months</strong> — part liquid at TGE, the rest vests, and Blue Pill holders share the vesting tokens given up by Red Pill choosers plus unclaimed tokens) or <strong>Red Pill</strong> (the whole allocation <strong>fully liquid at TGE</strong>) — <strong>no choice defaults to Red Pill</strong>. Tokens are claimed separately on TGE day (date not announced, guided Q4 2026). <strong>Free</strong> — <strong>checking needs no signature and no transaction</strong>. Note: the <strong>Aave weETH mission ends December 14, 2026</strong> — it is now ended.</p>
+              <ol class="airdrop-steps">
+                <li>Type <strong>checker.jumper.xyz</strong> yourself (or follow a link from the official <strong>@jumperapp</strong> account) — never use a checker link sent to you.</li>
+                <li>Check each wallet you used on Jumper against the Loyalty Pass level 17 snapshot.</li>
+                <li>If eligible, choose Blue Pill or Red Pill before <strong>December 18, 2026, 13:00 UTC</strong> — no choice defaults to Red Pill.</li>
+                <li>Claim your tokens separately on TGE day (date not announced, guided Q4 2026).</li>
+              </ol>
+              <p class="airdrop-note"><strong>Stay safe:</strong> <strong>checking needs no signature and no transaction — never sign an approval just to check</strong>, never approve token spending and never enter a seed phrase. <strong>Fake checker sites are circulating</strong>; only <strong>checker.jumper.xyz</strong> or links from <strong>@jumperapp</strong> are real.</p>
+              <div class="airdrop-meta">
+                <div class="meta-row"><span>Deadline</span><span>Snapshot passed December 1, 2026, 12:00 CET (Loyalty Pass level 17+) · Choose Blue Pill or Red Pill by December 18, 2026, 13:00 UTC — no choice defaults to Red Pill · Tokens claimed separately on TGE day (date not announced, guided Q4 2026)</span></div>
+                <div class="meta-row"><span>Cost</span><span class="cost cost-free">Free</span></div>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/jumper-exchange/" target="_blank" rel="noopener">Details on Airdrops.io</a>
+              </div>
+            
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
+</article>
+
+            <article class="card">
+              <div class="card-top">
+                <div class="airdrop-id">
+                  <span class="airdrop-logo-wrap">
+                    <span class="airdrop-fallback" aria-hidden="true">ENA</span>
+                    <img class="airdrop-logo-img" src="../images/logo-ethena.webp" alt="Ethena logo" width="44" height="44" loading="lazy" onerror="this.remove()" />
+                  </span>
+                  <h3>Ethena (ENA) — Season 6 claim</h3>
+                </div>
+                <span class="airdrop-badge">CLAIM OPEN — Season 6 wallets only</span>
+              </div>
+              <p><strong>Check your claim — Season 6 only, not joinable now.</strong> If you earned Sats in Ethena Season 6 (the final rewards season, which ended <strong>September 30, 2026</strong>), the ENA claim is now open at <strong>claim.ethena.fi</strong> with the same wallet. New activity earns nothing and there are no future seasons. <strong>No closing date is published</strong> — past Ethena claim windows lasted about 30 days, so do not wait. <strong>Free except Ethereum gas.</strong></p>
+              <ol class="airdrop-steps">
+                <li>Type <strong>claim.ethena.fi</strong> yourself (or follow the link from the official @ethena_labs account) — never use a claim link sent to you.</li>
+                <li>Connect the wallet that earned Sats in Season 6 — check each wallet you used, including any linked Solana wallet.</li>
+                <li>Read the vesting terms shown, then claim, paying the Ethereum gas fee.</li>
+              </ol>
+              <p class="airdrop-note"><strong>Stay safe:</strong> never sign approvals for &ldquo;eligibility checks&rdquo; — a real claim never asks for your seed phrase. HyENA/Ethereal grants are separate and handled on Sablier, not on this claim page. No country restrictions were stated on the airdrops.io page checked December 11, 2026.</p>
+              <div class="airdrop-meta">
+                <div class="meta-row"><span>Deadline</span><span>Season 6 claim open now at claim.ethena.fi · No closing date published — past windows lasted about 30 days, so claim soon</span></div>
+                <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-free">Free — claim only</span><span class="cost cost-funds">Gas fee needed</span></span></div>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/ethena/" target="_blank" rel="noopener">Details on Airdrops.io</a>
+              </div>
+            
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
+</article>
+
+            <article class="card">
+              <div class="card-top">
+                <div class="airdrop-id">
+                  <span class="airdrop-logo-wrap">
+                    <span class="airdrop-fallback" aria-hidden="true">RSGP</span>
+                    <img class="airdrop-logo-img" src="../images/logo-cambria.webp" alt="Cambria logo" width="44" height="44" loading="lazy" onerror="this.remove()" />
+                  </span>
+                  <h3>Cambria (RSGP)</h3>
+                </div>
+                <span class="airdrop-badge">Prelaunch Season ends December 15, 16:00 UTC — NOT free</span>
+              </div>
+              <p><strong>Prelaunch Season ends December 15, 2026, 16:00 UTC</strong> — paying <strong>$1,250 a day in Bloodstones</strong> from Artifact NPCs and Ruined Dungeon bosses, but <strong>Energy costs real USDC and loot runs risk real assets, so this is not free and you can lose money</strong>. Cambria is a risk-to-earn MMO; its RSGP token is live on Base. Genesis Points are frozen and the Loot Drop claim closed in August — new players only get the Prelaunch Season.</p>
+              <ol class="airdrop-steps">
+                <li>Open the airdrops.io page below for the official links and invite code (using the code is free).</li>
+                <li>Sign up in the Cambria lobby and deposit USDC on Base for Energy — understand that this money is at risk before you deposit anything.</li>
+                <li>Hunt bosses/NPCs for Bloodstones and cash out Gold at the Realm Gate.</li>
+                <li><strong>Abstract Chain shuts down December 15</strong> — if you use an Abstract Global Wallet, link another wallet or social login and move your funds off Abstract before then.</li>
+              </ol>
+              <p class="airdrop-note"><strong>Strong cost warning:</strong> this is <strong>risk-to-earn, not a free airdrop</strong> — Energy is bought with USDC and loot runs stake real assets. It is a weak fit if you only earn for free on a phone. <strong>Fake RSGP tokens are circulating</strong> — the official Base contract is <code>0x44B63aF715D5ef02CC3646a6CE96875e11d69E85</code>; anything else is not RSGP. Founding Charters sold out in October — do not buy one on the secondary market expecting airdrop value. No country restrictions were stated on the airdrops.io page checked December 11, 2026.</p>
+              <div class="airdrop-meta">
+                <div class="meta-row"><span>Deadline</span><span>Prelaunch Season until December 15, 2026, 16:00 UTC · Abstract Chain shutdown December 15, 2026</span></div>
+                <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-funds">Deposit required</span><span class="cost cost-funds">Real money at risk — not free</span></span></div>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/cambria/" target="_blank" rel="noopener">Details on Airdrops.io</a>
+              </div>
+            
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
+</article>
+
             <article class="card">
               <div class="card-top">
                 <div class="airdrop-id">
@@ -629,9 +864,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-funds">Deposit required</span><span class="cost cost-funds">Real trading required</span></span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/ondo-perps/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/ondo-perps/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
             <article class="card">
@@ -657,9 +892,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-funds">Free entry</span><span class="cost cost-funds">Gas fee for conversion</span><span class="cost cost-funds">Deposit for advanced steps</span></span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/river/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/river/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
             <article class="card">
@@ -685,9 +920,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-funds">Deposit required</span><span class="cost cost-funds">Real trading required (real HYPE)</span></span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/kalos/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/kalos/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
                         
@@ -714,9 +949,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost cost-funds">Gas fee needed</span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/standx/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/standx/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
             
@@ -729,24 +964,24 @@ section[id]{scroll-margin-top:84px}
                   </span>
                   <h3>Predict.fun (PREDICT)</h3>
                 </div>
-                <span class="airdrop-badge">TGE CONFIRMED — December 11, 09:00 UTC</span>
+                <span class="airdrop-badge">CLAIM LIVE — opened December 11, 09:00 UTC</span>
               </div>
-              <p><strong>Confirmed: the PREDICT TGE and Season 1 claims open Friday, December 11, 2026, 09:00 UTC.</strong> Total supply is <strong>1 billion PREDICT</strong>, with <strong>160 million (16%) unlocking at TGE</strong>; the Season 1 airdrop is <strong>70 million PREDICT (7%)</strong>. Predict.fun users must choose by <strong>December 11, 07:00 UTC</strong>: <strong>Instant Unlock — 35% at TGE</strong>, or <strong>Vesting — 100% paid monthly over 12 months</strong>; if you make no choice, vesting applies by default. Choosing is not claiming: return at or after 09:00 UTC on December 11 and claim — you then have <strong>30 days to claim, after which allocations are forfeited</strong>. The Binance claim-method form <strong>closed December 10, 09:00 UTC</strong>. Season 2 points are running; the Season 2 reward method has not been stated.</p>
+              <p><strong>Season 1 claims are now open (opened Friday, December 11, 2026, 09:00 UTC).</strong> Claim on the official predict.fun airdrop page <strong>within 30 days or your allocation is forfeited</strong>. The Season 1 airdrop is <strong>70 million PREDICT (7% of the 1 billion supply)</strong>. The choice between <strong>35% instant unlock</strong> and <strong>100% paid monthly over 12 months</strong> closed <strong>December 11, 07:00 UTC</strong>; reports say vesting users may still switch to instant within one month — <strong>check what your own portal shows</strong>, as this is not guaranteed. The Binance claim-method form closed December 10, 09:00 UTC. Season 2 points are running; how they will be rewarded is not stated. <strong>Update (now confirmed on airdrops.io):</strong> the <strong>first vesting distribution (Option B, for Binance users)</strong> is due <strong>by end of day January 11, 2027</strong>; the 30-day claim window still ends around <strong>January 10, 2027, 09:00 UTC</strong>. <strong>Vesting tranches must be claimed manually each month — they are NOT automatic</strong>, so set a reminder for every tranche.</p>
               <ol class="airdrop-steps">
                 <li>Open the airdrops.io page below.</li>
                 <li>Check your Season 1 allocation.</li>
-                <li>Choose 35% instant unlock or 100% over 12 months by December 11, 2026, 07:00 UTC (no choice = vesting).</li>
-                <li>Claim from December 11, 2026, 09:00 UTC — within 30 days, or your allocation is forfeited.</li>
+                <li>The 35% instant vs 100% over 12 months choice closed December 11, 2026, 07:00 UTC — check your portal to see whether switching to instant is offered to you.</li>
+                <li>Claim now on the official predict.fun airdrop page — within 30 days of December 11, 09:00 UTC, or your allocation is forfeited.</li>
               </ol>
               <div class="airdrop-meta">
-                <div class="meta-row"><span>Deadline</span><span>TGE + Season 1 claims December 11, 2026, 09:00 UTC · Choice deadline December 11, 07:00 UTC · Claim within 30 days · Binance form closed December 10, 09:00 UTC</span></div>
+                <div class="meta-row"><span>Deadline</span><span>Claims live since December 11, 2026, 09:00 UTC · Claim window ends around January 10, 2027, 09:00 UTC · First vesting distribution (Option B, Binance users) by end of day January 11, 2027 — confirmed on airdrops.io · Vesting tranches must be claimed manually each month, NOT automatic · Choice closed December 11, 07:00 UTC</span></div>
                 <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-funds">Deposit required</span><span class="cost cost-funds">Real trading required (Season 2)</span></span></div>
                 <p style="font-size:.9rem; color:var(--ink-soft)">The Season 1 claim choice itself is free; Season 2 earning needs a USDT deposit and real trading.</p>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/predict-fun/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/predict-fun/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
             <article class="card">
@@ -772,9 +1007,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost cost-free">Free</span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/extended/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/extended/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
             <article class="card">
@@ -801,9 +1036,9 @@ section[id]{scroll-margin-top:84px}
                 <p class="airdrop-note"><strong>Note:</strong> this one is not free — it needs real funds deposited into the privacy pool (about 0.5% in and 0.5% out, roughly 1% per cycle).</p>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/nullmask/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/nullmask/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
             <article class="card">
@@ -830,9 +1065,9 @@ section[id]{scroll-margin-top:84px}
                 <p style="font-size:.9rem; color:var(--ink-soft)">Season 3 needs capital deployment — not free.</p>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/infinifi/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/infinifi/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
             <article class="card">
@@ -860,7 +1095,7 @@ section[id]{scroll-margin-top:84px}
               <div class="card-actions">
                 <a class="btn btn-gold btn-sm" href="https://zaps.wtf" target="_blank" rel="noopener">Open the Zaps app</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
             <article class="card">
@@ -888,9 +1123,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost cost-free">Free</span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/orbinum/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://orbinum.network/" target="_blank" rel="noopener">Visit official site</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
             <article class="card">
@@ -902,23 +1137,23 @@ section[id]{scroll-margin-top:84px}
                   </span>
                   <h3>Vibe Vibe (VIBEVIBE)</h3>
                 </div>
-                <span class="airdrop-badge">Season 2 live</span>
+                <span class="airdrop-badge">Battlegrounds Season 2 LIVE since December 8</span>
               </div>
-              <p><strong>Battlegrounds Season 1 ENDED on Monday, November 30, 2026, at 23:59 UTC</strong> (<strong>1% of supply: 65% players, 35% guilds</strong>; it was free to play, sign in with X). <strong>Season 2 has since started</strong> — announced by the official @vibevibefun account, with regular and guild leaderboards and a wallet-submission system for Season 1 and Season 2 rewards. <strong>The testnet has ended</strong>; the testnet snapshot is pending after sybil removal (<strong>5% of supply</strong> for testnet users/builders). <strong>SPARK holders share 25% at TGE — the SPARK snapshot has NOT been taken yet.</strong> The TGE date is still not announced. The public sale was 5% at $0.006.</p>
+              <p><strong>Battlegrounds Season 2 is LIVE since December 8, 2026</strong> &mdash; <strong>free to play in the browser</strong> (App Store / Google Play matches do <strong>NOT</strong> count toward token rewards), with <strong>1.5% of the VIBEVIBE supply</strong> for players. From <strong>December 12</strong> your daily score counts your <strong>best 3 matches</strong>. Season 1 ended November 30, 2026. <strong>The testnet has ended</strong>; the testnet snapshot is still pending. <strong>The SPARK snapshot is still not taken.</strong> The TGE date is still not announced. The public sale was extended to <strong>December 19</strong> at a <strong>$1M FDV</strong> &mdash; that is a paid sale, noted here only; it is not a free route.</p>
               <ol class="airdrop-steps">
-                <li>Play Battlegrounds Season 2 — it is live now; Season 1 play no longer counts.</li>
-                <li>Do not join the testnet — it has ended and its snapshot is pending.</li>
-                <li>Watch for the wallet-submission opening for Season 1 and Season 2 rewards; the TGE date is still not announced.</li>
+                <li>Play <strong>Battlegrounds Season 2 free in the browser</strong> &mdash; app-store matches do not count toward token rewards.</li>
+                <li>Your daily score counts your <strong>best 3 matches</strong> (since December 12), so a few good games beat grinding all day.</li>
+                <li>Wait for the SPARK snapshot and the TGE announcement &mdash; neither has happened yet.</li>
               </ol>
-              <p class="airdrop-note"><strong>Note:</strong> the Battle Pass is <strong>not offered in the US, Canada, UK and EU</strong> (the project&rsquo;s own restriction) — and free play is the route we recommend.</p>
+              <p class="airdrop-note"><strong>Note:</strong> the Battle Pass is now <strong>$8.99 and cosmetic only</strong> &mdash; it does not boost scoring, and free play is the route we recommend. Earlier Battle Pass buyers can request a <strong>full refund until January 10, 2027</strong>.</p>
               <div class="airdrop-meta">
-                <div class="meta-row"><span>Deadline</span><span>Season 1 ended November 30, 2026, 23:59 UTC · Season 2 live — no end date announced · Testnet snapshot pending · SPARK snapshot not yet taken · TGE date not announced</span></div>
+                <div class="meta-row"><span>Deadline</span><span>Battlegrounds Season 2 live since December 8, 2026 (browser only; best 3 matches count daily) · Public sale extended to December 19, 2026 (paid) · Testnet snapshot pending · SPARK snapshot not yet taken · TGE date not announced</span></div>
                 <div class="meta-row"><span>Cost</span><span class="cost cost-free">Free</span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/vibe-vibe/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/vibe-vibe/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
             <article class="card">
@@ -942,9 +1177,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-funds">Free to join</span><span class="cost cost-funds">Deposit required for payment earning</span></span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/allscale/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/allscale/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
             <article class="card">
               <div class="card-top">
@@ -972,9 +1207,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost cost-free">Free</span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/rarelist/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/rarelist/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
             <article class="card">
               <div class="card-top">
@@ -994,9 +1229,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-funds">Deposit required</span><span class="cost cost-funds">Real trading required</span></span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/tzero/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/tzero/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
             <article class="card">
@@ -1010,7 +1245,7 @@ section[id]{scroll-margin-top:84px}
                 </div>
                 <span class="airdrop-badge">Confirmed — earn live now</span>
               </div>
-              <p>Robotics project paying contributors in <strong>$AXIS</strong> for verified robot trajectories on the Axis Hub — you teleoperate a simulated robot through tasks. Each signed trajectory pays <strong>1 AXIS (2-star task) up to 2.5 AXIS (5-star)</strong>, up to <strong>5 runs per task</strong>; practice and 1-star tasks pay nothing. Rewards settle <strong>every Saturday at 10:00 UTC</strong> (first claim was November 21) and are claimed from Portfolio → Rewards on Base; unclaimed $AXIS never expires. Trajectories now pay $AXIS directly. <strong>Update, December 8:</strong> the weekly settlement for <strong>Saturday, December 5, 10:00 UTC</strong> has happened, so contributors can claim now on Base; the <strong>next settlement is Saturday, December 12, 10:00 UTC</strong>. No country restriction was found. <strong>Update, December 4:</strong> Coinbase will <strong>suspend AXIS trading on January 4, 2027</strong> after a listing-standards review; the <strong>Axis Hub rewards and weekly $AXIS claims are not affected</strong>, and AXIS still trades on other venues such as Bitget, MEXC and Upbit.</p>
+              <p>Robotics project paying contributors in <strong>$AXIS</strong> for verified robot trajectories on the Axis Hub — you teleoperate a simulated robot through tasks. Each signed trajectory pays <strong>1 AXIS (2-star task) up to 2.5 AXIS (5-star)</strong>, up to <strong>5 runs per task</strong>; practice and 1-star tasks pay nothing. Rewards settle <strong>every Saturday at 10:00 UTC</strong> (first claim was November 21) and are claimed from Portfolio → Rewards on Base; unclaimed $AXIS never expires. Trajectories now pay $AXIS directly. <strong>Update, December 12:</strong> the <strong>Saturday, December 12, 10:00 UTC</strong> settlement has passed today, so contributors can claim now on Base; the <strong>next settlement is Saturday, December 19, 2026, 10:00 UTC</strong>. The weekly cycle is unchanged. No country restriction was found. <strong>Update, December 4:</strong> Coinbase will <strong>suspend AXIS trading on January 4, 2027</strong> after a listing-standards review; the <strong>Axis Hub rewards and weekly $AXIS claims are not affected</strong>, and AXIS still trades on other venues such as Bitget, MEXC and Upbit.</p>
               <ol class="airdrop-steps">
                 <li>Sign up free on the Axis Hub (email, Google, X or wallet).</li>
                 <li>Pick a task rated 2 stars or harder — practice and 1-star tasks pay nothing.</li>
@@ -1020,14 +1255,14 @@ section[id]{scroll-margin-top:84px}
               </ol>
               <p class="airdrop-note"><strong>Note:</strong> earlier TGE allocations (Sonar sale, Community Contributor, Binance Wallet, Discord roles) must be claimed on the official portal by <strong>January 21, 2027, 12:00 UTC</strong>.</p>
               <div class="airdrop-meta">
-                <div class="meta-row"><span>Deadline</span><span>No end date published — ongoing weekly claims every Saturday, 10:00 UTC</span></div>
+                <div class="meta-row"><span>Deadline</span><span>No end date published — ongoing weekly claims every Saturday, 10:00 UTC · Next settlement Saturday, December 19, 2026, 10:00 UTC</span></div>
                 <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-funds">Free to join</span><span class="cost cost-funds">Gas fee needed for claims</span></span></div>
                 <p style="font-size:.9rem; color:var(--ink-soft)">Free to join — you only need a small amount of ETH on Base for gas when claiming. Nothing to pay to unlock rewards.</p>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/axis-robotics/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/axis-robotics/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
             <article class="card">
               <div class="card-top">
@@ -1055,9 +1290,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-funds">Deposit required</span><span class="cost cost-funds">Real trading required</span><span class="cost cost-funds">Gas fee needed</span></span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/montra/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/montra/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
             <article class="card">
@@ -1084,9 +1319,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-funds">Deposit required</span><span class="cost cost-funds">Real trading required</span><span class="cost cost-funds">Gas fee needed</span></span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/metric/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/metric/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
             <article class="card">
@@ -1098,24 +1333,24 @@ section[id]{scroll-margin-top:84px}
                   </span>
                   <h3>Motes (MOTES)</h3>
                 </div>
-                <span class="airdrop-badge">Mindshare Campaign — free route</span>
+                <span class="airdrop-badge">Genesis Raffle CLOSED · Mindshare free route — end date disputed, see below</span>
               </div>
               <p>NFT-based AI agent ecosystem on <strong>Robinhood Chain</strong> (an Ethereum-compatible L2 from Robinhood). Reward: <strong>10% of the total $MOTES supply</strong> for eligible Motes NFT holders (proportional by eligible weight) <strong>plus 0.5% (5,000,000 MOTES)</strong> for the Mindshare Campaign. <strong>TGE date TBA</strong>; snapshot and claim details are still to be published. Genesis holders (the 1,000-NFT subset) also get priority in future allocations.</p>
               <ol class="airdrop-steps">
                 <li>Open the airdrops.io page below for the official links.</li>
                 <li>Join the <strong>Mindshare Campaign on Hazels Studio</strong> — connect X and post <strong>one solid Motes post per day</strong>.</li>
-                <li>Only the <strong>top 500 creators</strong> on the leaderboard share the 5,000,000 MOTES pool — quality matters.</li>
-                <li>Later openings to watch: the Aura Points Testnet and the NFT mint on Robinhood Chain (dates TBA).</li>
+                <li>Check the <strong>Hazels Studio campaign page</strong> for the final Mindshare rules — the end date and prize pool are reported two different ways (see the note below), so do not rely on either figure until the campaign page confirms it.</li>
+                <li>Later openings to watch: the Aura Points Testnet (reported to start December 20 &mdash; reported, not yet confirmed by Motes) and the NFT mint on Robinhood Chain (date TBA).</li>
               </ol>
-              <p class="airdrop-note"><strong>Honest split:</strong> the Mindshare route is <strong>free</strong>. The 10% NFT-holder allocation <strong>requires owning a Motes NFT — that part is NOT free</strong>. Country note: none found — global unless the project says otherwise.</p>
+              <p class="airdrop-note"><strong>Genesis Raffle is now CLOSED</strong> (it closed <strong>December 13, 2026, 14:00 UTC</strong> per airdrops.io; the official raffle page had said December 14, 12:00 UTC). Winners receive <strong>105,000 MOTES per NFT for allowlisted wallets</strong> and <strong>100,000 MOTES for others</strong>; <strong>losing tickets are refunded in ETH</strong>. <strong>Mindshare Campaign — two conflicting reports, shown honestly:</strong> airdrops.io&rsquo;s latest update says it now ends <strong>December 21</strong> with a <strong>25,000 USDT pool for the top 1,000</strong> (minimum score <strong>2,000</strong>), but its guide still lists <strong>December 26</strong> and a <strong>5,000,000 MOTES pool for the top 500</strong>. We are not picking one — <strong>check the Hazels Studio campaign page for the final rules</strong> before you spend time on it. <strong>Honest split:</strong> the Mindshare route is <strong>free</strong>. The 10% NFT-holder allocation <strong>requires owning a Motes NFT — that part is NOT free</strong>. Country note: none found — global unless the project says otherwise.</p>
               <div class="airdrop-meta">
-                <div class="meta-row"><span>Deadline</span><span>Mindshare Campaign ends December 26, 2026, 20:00 UTC · TGE date TBA</span></div>
+                <div class="meta-row"><span>Deadline</span><span>Genesis Raffle CLOSED December 13, 2026, 14:00 UTC (official page had said December 14, 12:00 UTC) · Winners: 105,000 MOTES per NFT if allowlisted, 100,000 otherwise · Losing tickets refunded in ETH · Mindshare Campaign: ends December 21 with 25,000 USDT for the top 1,000 (min. score 2,000) per airdrops.io&rsquo;s latest update, OR December 26 with 5,000,000 MOTES for the top 500 per its guide — check the Hazels Studio campaign page · Aura Points Testnet reported for December 20 (reported, not yet confirmed) · TGE date TBA</span></div>
                 <div class="meta-row"><span>Cost</span><span class="cost cost-free">Free</span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/motes/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/motes/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 <article class="card">
               <div class="card-top">
@@ -1143,9 +1378,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-funds">Deposit required</span><span class="cost cost-funds">Real trading required</span></span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/variational/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/variational/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 <article class="card">
               <div class="card-top">
@@ -1172,9 +1407,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost cost-free">Free</span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/quip-network/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/quip-network/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 <article class="card">
               <div class="card-top">
@@ -1194,15 +1429,16 @@ section[id]{scroll-margin-top:84px}
                 <li>If an unstake is still in progress, the claim stays blocked — wait for the 7-day cooldown to finish, or cancel the unstake to claim right away.</li>
                 <li>For future quarters (capital needed): buy JUP, stake it through the Jupiter governance portal, and keep it staked the whole quarter — ASR pays on time-weighted stake, so a stake held all quarter earns roughly three times one placed in the last month. Voting is optional.</li>
               </ol>
+              <p><strong>Also running: Santa&rsquo;s Rally (December 10–23)</strong> — the top 100 Perps Beta Market traders share <strong>$15,000, up to $50,000</strong> if volume targets are hit. This needs <strong>USDC collateral and leveraged perps trading, so you can lose money; it is not free</strong>.</p>
               <p class="airdrop-note"><strong>Honest caveats:</strong> only wallets that staked JUP in Q3 2026 can claim this round — there is <strong>no new-user free route</strong> for the Q3 pool. Future ASR depends on holding staked JUP (real money at risk — the JUP price can fall). Jupiter&rsquo;s Gacha card packs are a separate <strong>PAID</strong> product ($25–$2,500 per pack) — they are <strong>not</strong> an airdrop. Jupuary 2026 (the annual January airdrop) was <strong>postponed</strong> by DAO vote on February 22, 2026 — no Jupuary payout is promised. <strong>Country restrictions: none found.</strong> Official site: <a href="https://jup.ag" target="_blank" rel="noopener">jup.ag</a>.</p>
               <div class="airdrop-meta">
-                <div class="meta-row"><span>Deadline</span><span>Q3 2026 ASR claim by January 12, 2027, 14:00 UTC</span></div>
+                <div class="meta-row"><span>Deadline</span><span>Q3 2026 ASR claim by January 12, 2027, 14:00 UTC · Santa&rsquo;s Rally December 10–23, 2026 (USDC collateral + leveraged perps — not free)</span></div>
                 <div class="meta-row"><span>Cost</span><span class="cost cost-funds">Gas fee needed</span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/jupiter/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/jupiter/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
 <article class="card">
@@ -1229,10 +1465,10 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost-row"><span class="cost cost-free">Free entry — no real-money purchase</span><span class="cost cost-funds">GPU / active testnet use needed</span></span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/flop-labs/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/flop-labs/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
             
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
 
           </div>
@@ -1274,9 +1510,9 @@ section[id]{scroll-margin-top:84px}
                 <div class="meta-row"><span>Cost</span><span class="cost cost-funds">Gas fee needed</span></div>
               </div>
               <div class="card-actions">
-                <a class="btn btn-gold btn-sm" href="https://airdrops.io/midnight/" target="_blank" rel="noopener">Details &amp; official links</a>
+                <a class="btn btn-gold btn-sm" href="https://airdrops.io/midnight/" target="_blank" rel="noopener">Details on Airdrops.io</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 10, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Last verified: December 14, 2026</div>
 </article>
             </div>
             <div class="airdrop-safety">
@@ -1313,7 +1549,7 @@ section[id]{scroll-margin-top:84px}
     </nav></div>
     <div class="footer-col"><h3>Legal</h3><nav aria-label="Legal">
       <a href="../about/#privacy">Privacy Policy</a><a href="../terms/">Terms &amp; Disclaimer</a>
-      <a href="../terms/#disclaimer">Disclaimer</a><a href="../#safety">Stay Safe</a>
+      <a href="../#safety">Stay Safe</a>
     </nav></div>
   </div>
   <div class="wrap footer-bottom">
@@ -1389,7 +1625,7 @@ if (e.target.closest("a")) close();
    Result links are prefixed with the brand link's href so the same code
    works at the domain root and under the staging subpath. */
 (function () {
-  var INDEX = [{"t":"Home","c":"Page","u":""},{"t":"Earn Crypto — Earning Sites","c":"Page","u":"earning-sites/"},{"t":"Airdrops","c":"Page","u":"airdrops/"},{"t":"Exchanges","c":"Page","u":"exchanges/"},{"t":"Market Prices — Live Crypto Prices","c":"Page","u":"live-prices/"},{"t":"Crypto News","c":"Page","u":"news/"},{"t":"Videos & Tutorials","c":"Page","u":"latest-post/"},{"t":"Tools","c":"Page","u":"tools/"},{"t":"Postal Codes Finder","c":"Page","u":"tools/postal-codes/"},{"t":"Gift Codes & Binance Word of the Day","c":"Page","u":"gift-codes/"},{"t":"FAQ","c":"Page","u":"faq/"},{"t":"About Us & Privacy Policy","c":"Page","u":"about/"},{"t":"Contact","c":"Page","u":"contact/"},{"t":"Terms & Disclaimer","c":"Page","u":"terms/"},{"t":"FaucetCrypto","c":"Earning Site","u":"earning-sites/"},{"t":"SproutGigs","c":"Earning Site","u":"earning-sites/"},{"t":"Cointiply","c":"Earning Site","u":"earning-sites/"},{"t":"Fire Faucet","c":"Earning Site","u":"earning-sites/"},{"t":"RollerCoin","c":"Earning Site","u":"earning-sites/"},{"t":"Pawns.app","c":"Earning Site","u":"earning-sites/"},{"t":"CoinPayU (now RewardJoy)","c":"Earning Site","u":"earning-sites/"},{"t":"TimeBucks","c":"Earning Site","u":"earning-sites/"},{"t":"Swagbucks","c":"Earning Site","u":"earning-sites/"},{"t":"Earnably","c":"Earning Site","u":"earning-sites/"},{"t":"Ondo Perps — Points Season 2","c":"Airdrop","u":"airdrops/"},{"t":"River (RIVER)","c":"Airdrop","u":"airdrops/"},{"t":"Kalos (KALOS)","c":"Airdrop","u":"airdrops/"},{"t":"StandX (DUSD)","c":"Airdrop","u":"airdrops/"},{"t":"Predict.fun (PREDICT)","c":"Airdrop","u":"airdrops/"},{"t":"Extended (XTEN)","c":"Airdrop","u":"airdrops/"},{"t":"Nullmask (MASK)","c":"Airdrop","u":"airdrops/"},{"t":"InfiniFi (INFI)","c":"Airdrop","u":"airdrops/"},{"t":"ZeruAI (ZERU)","c":"Airdrop","u":"airdrops/"},{"t":"Orbinum (ORB) — Season 1 “Genesis Community”","c":"Airdrop","u":"airdrops/"},{"t":"Vibe Vibe (VIBEVIBE)","c":"Airdrop","u":"airdrops/"},{"t":"AllScale (AS Points)","c":"Airdrop","u":"airdrops/"},{"t":"Rarelist (RARE) — Season 1","c":"Airdrop","u":"airdrops/"},{"t":"Tzero (T0) — Pre-flight Points Season 1","c":"Airdrop","u":"airdrops/"},{"t":"Axis Robotics (AXIS)","c":"Airdrop","u":"airdrops/"},{"t":"Montra (MONTRA) — Season 2","c":"Airdrop","u":"airdrops/"},{"t":"Metric — Points Program (Speculative)","c":"Airdrop","u":"airdrops/"},{"t":"Motes (MOTES)","c":"Airdrop","u":"airdrops/"},{"t":"Variational (VAR) — Genesis Airdrop","c":"Airdrop","u":"airdrops/"},{"t":"Quip Network (QUIP)","c":"Airdrop","u":"airdrops/"},{"t":"Jupiter (JUP) — Active Staking Rewards Q3 2026","c":"Airdrop","u":"airdrops/"},{"t":"Flop Labs (FLOP)","c":"Airdrop","u":"airdrops/"},{"t":"Midnight (NIGHT) — Glacier Drop","c":"Airdrop","u":"airdrops/"},{"t":"Binance","c":"Exchange","u":"exchanges/"},{"t":"Coinbase","c":"Exchange","u":"exchanges/"},{"t":"OKX","c":"Exchange","u":"exchanges/"},{"t":"Bybit","c":"Exchange","u":"exchanges/"},{"t":"KuCoin","c":"Exchange","u":"exchanges/"},{"t":"MEXC","c":"Exchange","u":"exchanges/"},{"t":"Gate.io","c":"Exchange","u":"exchanges/"},{"t":"Bitget","c":"Exchange","u":"exchanges/"},{"t":"BingX","c":"Exchange","u":"exchanges/"},{"t":"Kraken","c":"Exchange","u":"exchanges/"},{"t":"HTX (formerly Huobi)","c":"Exchange","u":"exchanges/"},{"t":"Crypto.com Exchange","c":"Exchange","u":"exchanges/"},{"t":"Bitstamp (Bitstamp by Robinhood)","c":"Exchange","u":"exchanges/"},{"t":"Gemini","c":"Exchange","u":"exchanges/"},{"t":"Phemex","c":"Exchange","u":"exchanges/"},{"t":"Bitfinex","c":"Exchange","u":"exchanges/"},{"t":"LBank","c":"Exchange","u":"exchanges/"},{"t":"WhiteBIT","c":"Exchange","u":"exchanges/"},{"t":"Deribit","c":"Exchange","u":"exchanges/"},{"t":"Upbit","c":"Exchange","u":"exchanges/"},{"t":"Poloniex","c":"Exchange","u":"exchanges/"},{"t":"XT.com","c":"Exchange","u":"exchanges/"},{"t":"Bitrue","c":"Exchange","u":"exchanges/"},{"t":"Bitvavo","c":"Exchange","u":"exchanges/"},{"t":"Coincheck","c":"Exchange","u":"exchanges/"},{"t":"Bitpanda","c":"Exchange","u":"exchanges/"},{"t":"Bithumb","c":"Exchange","u":"exchanges/"},{"t":"bitFlyer","c":"Exchange","u":"exchanges/"},{"t":"Bitso","c":"Exchange","u":"exchanges/"},{"t":"CoinDCX","c":"Exchange","u":"exchanges/"},{"t":"Luno","c":"Exchange","u":"exchanges/"},{"t":"CEX.IO","c":"Exchange","u":"exchanges/"},{"t":"WazirX","c":"Exchange","u":"exchanges/"},{"t":"eToro","c":"Exchange","u":"exchanges/"},{"t":"Pionex","c":"Exchange","u":"exchanges/"},{"t":"BTCC","c":"Exchange","u":"exchanges/"},{"t":"Independent Reserve","c":"Exchange","u":"exchanges/"},{"t":"CoinSpot","c":"Exchange","u":"exchanges/"},{"t":"DigiFinex","c":"Exchange","u":"exchanges/"},{"t":"Uphold","c":"Exchange","u":"exchanges/"},{"t":"Swyftx","c":"Exchange","u":"exchanges/"},{"t":"Bitkub","c":"Exchange","u":"exchanges/"},{"t":"Rain","c":"Exchange","u":"exchanges/"},{"t":"Bit2Me","c":"Exchange","u":"exchanges/"},{"t":"VALR","c":"Exchange","u":"exchanges/"},{"t":"BitMart — CLOSED (warning)","c":"Exchange","u":"exchanges/"},{"t":"CoinEx — CLOSED (warning)","c":"Exchange","u":"exchanges/"},{"t":"AscendEX — CLOSED (warning)","c":"Exchange","u":"exchanges/"},{"t":"EarnBitMoon — Claim Free Crypto Every 5 Minutes (Free, But Read the Warnings First)","c":"Video Tutorial","u":"latest-post/#earnbitmoon-post-title"},{"t":"ZBD — Earn Real Bitcoin by Playing Mobile Games (Free, But Read the Warnings First)","c":"Video Tutorial","u":"latest-post/#zbd-post-title"},{"t":"DutchyCorp AutoFaucet — Earn 72 Cryptos on Autopilot (Free, But Read the Warnings First)","c":"Video Tutorial","u":"latest-post/#dutchycorp-post-title"},{"t":"FaucetPay — The Microwallet Every Faucet Reader Needs (Set It Up Safely)","c":"Video Tutorial","u":"latest-post/#faucetpay-post-title"},{"t":"Faucetoshi — The Faucet With the Lowest Minimum Withdrawal ($0.01)","c":"Video Tutorial","u":"latest-post/#faucetoshi-post-title"},{"t":"VieFaucet — Earn Free Crypto Every 4 Minutes (Bitcoin, Litecoin, Dogecoin and More)","c":"Video Tutorial","u":"latest-post/#viefaucet-post-title"},{"t":"PrizeRebel — Earn Free Bitcoin and Gift Cards by Answering Surveys","c":"Video Tutorial","u":"latest-post/#prizerebel-post-title"},{"t":"RedMonkey — Earn Free Crypto from Just $0.50 (Surveys, Offers & Daily Spins)","c":"Video Tutorial","u":"latest-post/#redmonkey-post-title"},{"t":"Publish0x — Earn Free USDC by Reading (and Writing) About Crypto","c":"Video Tutorial","u":"latest-post/#publish0x-post-title"},{"t":"Club Bitcoin: Solitaire – Play Solitaire, Win Real Bitcoin Sats","c":"Video Tutorial","u":"latest-post/#clubbitcoin-post-title"},{"t":"AdBTC.top – Earn Bitcoin Satoshis Just by Viewing Ads","c":"Video Tutorial","u":"latest-post/#adbtc-post-title"},{"t":"Brave Rewards – Earn BAT Crypto Just by Browsing","c":"Video Tutorial","u":"latest-post/#brave-post-title"},{"t":"Bituro – Earn Bitcoin & Ethereum from Surveys and Tasks","c":"Video Tutorial","u":"latest-post/#bituro-post-title"},{"t":"Idle-Empire — Earn Crypto for Free with Surveys, Offers and Games","c":"Video Tutorial","u":"latest-post/#idleempire-post-title"},{"t":"CoinPayU (now RewardJoy) — Earn Free Bitcoin by Watching Ads and Surveys","c":"Video Tutorial","u":"latest-post/#coinpayu-post-title"},{"t":"SproutGigs: Earn Crypto for Small Micro Jobs (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#sproutgigs-post-title"},{"t":"RollerCoin: Play Mini-Games and Earn Real Crypto (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#rollercoin-post-title"},{"t":"Freecash: Earn Coins from Games and Surveys, Cash Out Crypto from $0.50 (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#freecash-post-title"},{"t":"GrabPoints — Earn Points for Surveys & Offers, Cash Out from Just $3","c":"Video Tutorial","u":"latest-post/#grabpoints-post-title"},{"t":"Fire Faucet: Earn Crypto on Auto Pilot (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#firefaucet-post-title"},{"t":"Cointiply: Turn Surveys and Games Into Free Bitcoin (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#cointiply-post-title"},{"t":"JumpTask: Earn Money with Videos, AI Training and Microtasks (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#jumptask-post-title"},{"t":"ySense: Earn Money with Paid Surveys and Small Tasks (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#ysense-post-title"},{"t":"FaucetCrypto: How to Earn Free Crypto Step by Step (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#post-title"},{"t":"Swagbucks: Earn From Surveys, Games and Shopping Cashback (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#swagbucks-post-title"},{"t":"TimeBucks: Earn From Surveys, Videos and Small Daily Tasks (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#timebucks-post-title"},{"t":"Pawns.app: Earn From Surveys, Games and Unused Bandwidth (Beginner Guide)","c":"Video Tutorial","u":"latest-post/#pawns-post-title"},{"t":"Fed raises rates to 4.00–4.25% and signals more hikes in 2027; Bitcoin falls back below $50,000","c":"News","u":"news/"},{"t":"US Bitcoin ETFs take in $809 million over three days as Fidelity leads the buying","c":"News","u":"news/"},{"t":"Coinbase sets 19 January target for quantum-resistant Bitcoin storage; Upbit warns of fake ‘quantum upgrade’ s","c":"News","u":"news/"},{"t":"Binance bans staff travelling with work laptops after $6.3 billion October theft","c":"News","u":"news/"},{"t":"Bitcoin (BTC) price","c":"Market","u":"live-prices/"},{"t":"Ethereum (ETH) price","c":"Market","u":"live-prices/"},{"t":"Solana (SOL) price","c":"Market","u":"live-prices/"},{"t":"BNB price","c":"Market","u":"live-prices/"},{"t":"XRP price","c":"Market","u":"live-prices/"},{"t":"Dogecoin (DOGE) price","c":"Market","u":"live-prices/"}];
+  var INDEX = [{"t": "Home", "c": "Page", "u": ""}, {"t": "Earn Crypto — Earning Sites", "c": "Page", "u": "earning-sites/"}, {"t": "Airdrops", "c": "Page", "u": "airdrops/"}, {"t": "Exchanges", "c": "Page", "u": "exchanges/"}, {"t": "Market Prices — Live Crypto Prices", "c": "Page", "u": "live-prices/"}, {"t": "Crypto News", "c": "Page", "u": "news/"}, {"t": "Videos & Tutorials", "c": "Page", "u": "latest-post/"}, {"t": "Tools", "c": "Page", "u": "tools/"}, {"t": "Postal Codes Finder", "c": "Page", "u": "tools/postal-codes/"}, {"t": "Gift Codes & Binance Word of the Day", "c": "Page", "u": "gift-codes/"}, {"t": "FAQ", "c": "Page", "u": "faq/"}, {"t": "About Us & Privacy Policy", "c": "Page", "u": "about/"}, {"t": "Contact", "c": "Page", "u": "contact/"}, {"t": "Terms & Disclaimer", "c": "Page", "u": "terms/"}, {"t": "FaucetCrypto", "c": "Earning Site", "u": "earning-sites/"}, {"t": "SproutGigs", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Cointiply", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Fire Faucet", "c": "Earning Site", "u": "earning-sites/"}, {"t": "RollerCoin", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Pawns.app", "c": "Earning Site", "u": "earning-sites/"}, {"t": "CoinPayU (now RewardJoy)", "c": "Earning Site", "u": "earning-sites/"}, {"t": "TimeBucks", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Swagbucks", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Earnably", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Cancore (CNRX) — Genesis Season 1", "c": "Airdrop", "u": "airdrops/"}, {"t": "Nodepay / Nodeplay (NC) — rewards claim", "c": "Airdrop", "u": "airdrops/"}, {"t": "Jumper (JUMP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Ethena (ENA) — Season 6 claim", "c": "Airdrop", "u": "airdrops/"}, {"t": "Cambria (RSGP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Ondo Perps — Points Season 2", "c": "Airdrop", "u": "airdrops/"}, {"t": "River (RIVER)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Kalos (KALOS)", "c": "Airdrop", "u": "airdrops/"}, {"t": "StandX (DUSD)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Predict.fun (PREDICT)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Extended (XTEN)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Nullmask (MASK)", "c": "Airdrop", "u": "airdrops/"}, {"t": "InfiniFi (INFI)", "c": "Airdrop", "u": "airdrops/"}, {"t": "ZeruAI (ZERU)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Orbinum (ORB) — Season 1 “Genesis Community”", "c": "Airdrop", "u": "airdrops/"}, {"t": "Vibe Vibe (VIBEVIBE)", "c": "Airdrop", "u": "airdrops/"}, {"t": "AllScale (AS Points)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Rarelist (RARE) — Season 1", "c": "Airdrop", "u": "airdrops/"}, {"t": "Tzero (T0) — Pre-flight Points Season 1", "c": "Airdrop", "u": "airdrops/"}, {"t": "Axis Robotics (AXIS)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Montra (MONTRA) — Season 2", "c": "Airdrop", "u": "airdrops/"}, {"t": "Metric — Points Program (Speculative)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Motes (MOTES)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Variational (VAR) — Genesis Airdrop", "c": "Airdrop", "u": "airdrops/"}, {"t": "Quip Network (QUIP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Jupiter (JUP) — Active Staking Rewards Q3 2026", "c": "Airdrop", "u": "airdrops/"}, {"t": "Flop Labs (FLOP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Midnight (NIGHT) — Glacier Drop", "c": "Airdrop", "u": "airdrops/"}, {"t": "Binance", "c": "Exchange", "u": "exchanges/"}, {"t": "Coinbase", "c": "Exchange", "u": "exchanges/"}, {"t": "OKX", "c": "Exchange", "u": "exchanges/"}, {"t": "Bybit", "c": "Exchange", "u": "exchanges/"}, {"t": "KuCoin", "c": "Exchange", "u": "exchanges/"}, {"t": "MEXC", "c": "Exchange", "u": "exchanges/"}, {"t": "Gate.io", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitget", "c": "Exchange", "u": "exchanges/"}, {"t": "BingX", "c": "Exchange", "u": "exchanges/"}, {"t": "Kraken", "c": "Exchange", "u": "exchanges/"}, {"t": "HTX (formerly Huobi)", "c": "Exchange", "u": "exchanges/"}, {"t": "Crypto.com Exchange", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitstamp (Bitstamp by Robinhood)", "c": "Exchange", "u": "exchanges/"}, {"t": "Gemini", "c": "Exchange", "u": "exchanges/"}, {"t": "Phemex", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitfinex", "c": "Exchange", "u": "exchanges/"}, {"t": "LBank", "c": "Exchange", "u": "exchanges/"}, {"t": "WhiteBIT", "c": "Exchange", "u": "exchanges/"}, {"t": "Deribit", "c": "Exchange", "u": "exchanges/"}, {"t": "Upbit", "c": "Exchange", "u": "exchanges/"}, {"t": "Poloniex", "c": "Exchange", "u": "exchanges/"}, {"t": "XT.com", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitrue", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitvavo", "c": "Exchange", "u": "exchanges/"}, {"t": "Coincheck", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitpanda", "c": "Exchange", "u": "exchanges/"}, {"t": "Bithumb", "c": "Exchange", "u": "exchanges/"}, {"t": "bitFlyer", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitso", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinDCX", "c": "Exchange", "u": "exchanges/"}, {"t": "Luno", "c": "Exchange", "u": "exchanges/"}, {"t": "CEX.IO", "c": "Exchange", "u": "exchanges/"}, {"t": "WazirX", "c": "Exchange", "u": "exchanges/"}, {"t": "eToro", "c": "Exchange", "u": "exchanges/"}, {"t": "Pionex", "c": "Exchange", "u": "exchanges/"}, {"t": "BTCC", "c": "Exchange", "u": "exchanges/"}, {"t": "Independent Reserve", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinSpot", "c": "Exchange", "u": "exchanges/"}, {"t": "DigiFinex", "c": "Exchange", "u": "exchanges/"}, {"t": "Uphold", "c": "Exchange", "u": "exchanges/"}, {"t": "Swyftx", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitkub", "c": "Exchange", "u": "exchanges/"}, {"t": "Rain", "c": "Exchange", "u": "exchanges/"}, {"t": "Bit2Me", "c": "Exchange", "u": "exchanges/"}, {"t": "VALR", "c": "Exchange", "u": "exchanges/"}, {"t": "Indodax", "c": "Exchange", "u": "exchanges/"}, {"t": "Paribu", "c": "Exchange", "u": "exchanges/"}, {"t": "BtcTurk | Kripto", "c": "Exchange", "u": "exchanges/"}, {"t": "Coinone", "c": "Exchange", "u": "exchanges/"}, {"t": "Coins.ph", "c": "Exchange", "u": "exchanges/"}, {"t": "bitbank", "c": "Exchange", "u": "exchanges/"}, {"t": "PDAX", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinJar", "c": "Exchange", "u": "exchanges/"}, {"t": "BitMart — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinEx — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "AscendEX — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "Zondacrypto — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "FaucetPayz — Free Bitcoin, Litecoin & Dogecoin From a Faucet, Ads and Offerwalls (Withdraw From 500 Tokens to FaucetPay)", "c": "Video Tutorial", "u": "latest-post/#faucetpayz-post-title"}, {"t": "ClickFight — Play a Free Browser RPG and Earn Real Bitcoin (Withdraw From 10 Satoshis)", "c": "Video Tutorial", "u": "latest-post/#clickfight-post-title"}, {"t": "Scarlet Clicks — Earn Crypto by Clicking Ads (Running Since 2009, Cash Out From $2)", "c": "Video Tutorial", "u": "latest-post/#scarletclicks-post-title"}, {"t": "FaucetGamers — Earn Crypto From Surveys, PTC Ads and Games (Withdraw From $2)", "c": "Video Tutorial", "u": "latest-post/#faucetgamers-post-title"}, {"t": "EarnBitMoon — Claim Free Crypto Every 5 Minutes (Free, But Read the Warnings First)", "c": "Video Tutorial", "u": "latest-post/#earnbitmoon-post-title"}, {"t": "ZBD — Earn Real Bitcoin by Playing Mobile Games (Free, But Read the Warnings First)", "c": "Video Tutorial", "u": "latest-post/#zbd-post-title"}, {"t": "DutchyCorp AutoFaucet — Earn 72 Cryptos on Autopilot (Free, But Read the Warnings First)", "c": "Video Tutorial", "u": "latest-post/#dutchycorp-post-title"}, {"t": "FaucetPay — The Microwallet Every Faucet Reader Needs (Set It Up Safely)", "c": "Video Tutorial", "u": "latest-post/#faucetpay-post-title"}, {"t": "Faucetoshi — The Faucet With the Lowest Minimum Withdrawal ($0.01)", "c": "Video Tutorial", "u": "latest-post/#faucetoshi-post-title"}, {"t": "VieFaucet — Earn Free Crypto Every 4 Minutes (Bitcoin, Litecoin, Dogecoin and More)", "c": "Video Tutorial", "u": "latest-post/#viefaucet-post-title"}, {"t": "PrizeRebel — Earn Free Bitcoin and Gift Cards by Answering Surveys", "c": "Video Tutorial", "u": "latest-post/#prizerebel-post-title"}, {"t": "RedMonkey — Earn Free Crypto from Just $0.50 (Surveys, Offers & Daily Spins)", "c": "Video Tutorial", "u": "latest-post/#redmonkey-post-title"}, {"t": "Publish0x — Earn Free USDC by Reading (and Writing) About Crypto", "c": "Video Tutorial", "u": "latest-post/#publish0x-post-title"}, {"t": "Club Bitcoin: Solitaire – Play Solitaire, Win Real Bitcoin Sats", "c": "Video Tutorial", "u": "latest-post/#clubbitcoin-post-title"}, {"t": "AdBTC.top – Earn Bitcoin Satoshis Just by Viewing Ads", "c": "Video Tutorial", "u": "latest-post/#adbtc-post-title"}, {"t": "Brave Rewards – Earn BAT Crypto Just by Browsing", "c": "Video Tutorial", "u": "latest-post/#brave-post-title"}, {"t": "Bituro – Earn Bitcoin & Ethereum from Surveys and Tasks", "c": "Video Tutorial", "u": "latest-post/#bituro-post-title"}, {"t": "Idle-Empire — Earn Crypto for Free with Surveys, Offers and Games", "c": "Video Tutorial", "u": "latest-post/#idleempire-post-title"}, {"t": "CoinPayU (now RewardJoy) — Earn Free Bitcoin by Watching Ads and Surveys", "c": "Video Tutorial", "u": "latest-post/#coinpayu-post-title"}, {"t": "SproutGigs: Earn Crypto for Small Micro Jobs (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#sproutgigs-post-title"}, {"t": "RollerCoin: Play Mini-Games and Earn Real Crypto (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#rollercoin-post-title"}, {"t": "Freecash: Earn Coins from Games and Surveys, Cash Out Crypto from $0.50 (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#freecash-post-title"}, {"t": "GrabPoints — Earn Points for Surveys & Offers, Cash Out from Just $3", "c": "Video Tutorial", "u": "latest-post/#grabpoints-post-title"}, {"t": "Fire Faucet: Earn Crypto on Auto Pilot (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#firefaucet-post-title"}, {"t": "Cointiply: Turn Surveys and Games Into Free Bitcoin (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#cointiply-post-title"}, {"t": "JumpTask: Earn Money with Videos, AI Training and Microtasks (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#jumptask-post-title"}, {"t": "ySense: Earn Money with Paid Surveys and Small Tasks (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#ysense-post-title"}, {"t": "FaucetCrypto: How to Earn Free Crypto Step by Step (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#post-title"}, {"t": "Swagbucks: Earn From Surveys, Games and Shopping Cashback (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#swagbucks-post-title"}, {"t": "TimeBucks: Earn From Surveys, Videos and Small Daily Tasks (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#timebucks-post-title"}, {"t": "Pawns.app: Earn From Surveys, Games and Unused Bandwidth (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#pawns-post-title"}, {"t": "Bitcoin slips back below $47,000 after its first green week in ten", "c": "News", "u": "news/"}, {"t": "Strategy buys 500 more Bitcoin, now holds 853,500 BTC", "c": "News", "u": "news/"}, {"t": "UK Parliament opens inquiry into stablecoins, the digital pound and tokenisation", "c": "News", "u": "news/"}, {"t": "Etherscan says attackers exploited two Microsoft flaws on some of its servers", "c": "News", "u": "news/"}, {"t": "Bitcoin (BTC) price", "c": "Market", "u": "live-prices/"}, {"t": "Ethereum (ETH) price", "c": "Market", "u": "live-prices/"}, {"t": "Solana (SOL) price", "c": "Market", "u": "live-prices/"}, {"t": "BNB price", "c": "Market", "u": "live-prices/"}, {"t": "XRP price", "c": "Market", "u": "live-prices/"}, {"t": "Dogecoin (DOGE) price", "c": "Market", "u": "live-prices/"}];
   var openBtns = document.querySelectorAll("[data-search-open]");
   var overlay = document.getElementById("searchOverlay");
   if (!overlay || !openBtns.length) return;
