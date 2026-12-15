@@ -23,8 +23,8 @@
         });
       })();
     </script>
-    <title>Earning Sites — Earn Free Crypto, Free to Start | Crypto Earning Tips</title>
-    <meta name="description" content="Verified free crypto earning sites — faucets and reward platforms that pay small amounts of Bitcoin and other crypto — free to start, with honest earnings notes and scam warnings." />
+    <title>Earning Sites — Earn Free Crypto — Free to Start | Crypto Earning Tips</title>
+    <meta name="description" content="Verified free crypto earning sites — faucets and reward platforms paying small amounts of Bitcoin and other crypto, free to start, with honest earnings notes." />
     <meta name="keywords" content="earn free crypto, free crypto earning sites, crypto faucet, FaucetCrypto, free bitcoin, crypto earning tips, faucet guide, crypto video guides, crypto news, scam warnings" />
     <meta name="author" content="Crypto Earning Tips" />
     <meta name="google-site-verification" content="7FgGHfwmH3xS2T4MYfliaB6kT3Z1Sr01uOWsLzxeA0g" />
@@ -43,7 +43,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Crypto Earning Tips" />
     <meta property="og:title" content="Earning Sites — Earn Free Crypto — Free to Start | Crypto Earning Tips" />
-    <meta property="og:description" content="Verified free crypto earning sites — faucets and reward platforms that pay small amounts of Bitcoin and other crypto — free to start, with honest earnings notes and scam warnings." />
+    <meta property="og:description" content="Verified free crypto earning sites — faucets and reward platforms paying small amounts of Bitcoin and other crypto, free to start, with honest earnings notes." />
     <meta property="og:url" content="https://cryptoearningtips.github.io/earning-sites/" />
     <meta property="og:image" content="https://cryptoearningtips.github.io/images/cover-band-e-amir.webp" />
     <meta property="og:image:alt" content="Band-e Amir, Afghanistan — Crypto Earning Tips cover" />
@@ -51,7 +51,7 @@
     <meta property="og:image:height" content="533" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Earning Sites — Earn Free Crypto — Free to Start | Crypto Earning Tips" />
-    <meta name="twitter:description" content="Verified free crypto earning sites — faucets and reward platforms that pay small amounts of Bitcoin and other crypto — free to start, with honest earnings notes and scam warnings." />
+    <meta name="twitter:description" content="Verified free crypto earning sites — faucets and reward platforms paying small amounts of Bitcoin and other crypto, free to start, with honest earnings notes." />
     <meta name="twitter:image" content="https://cryptoearningtips.github.io/images/cover-band-e-amir.webp" />
     <meta name="twitter:image:alt" content="Band-e Amir, Afghanistan — Crypto Earning Tips cover" />
     <script type="application/ld+json">
@@ -62,7 +62,7 @@
       "@type": "WebPage",
       "name": "Earning Sites — Earn Free Crypto — Free to Start | Crypto Earning Tips",
       "url": "https://cryptoearningtips.github.io/earning-sites/",
-      "description": "Verified free crypto earning sites — faucets and reward platforms that pay small amounts of Bitcoin and other crypto — free to start, with honest earnings notes and scam warnings.",
+      "description": "Verified free crypto earning sites — faucets and reward platforms paying small amounts of Bitcoin and other crypto, free to start, with honest earnings notes.",
       "isPartOf": {
         "@type": "WebSite",
         "name": "Crypto Earning Tips",
@@ -258,7 +258,7 @@ display:grid;gap:18px;align-items:start}
 .redeem-box,.honest-note,.alert,.warn,.airdrop-safety,.ex-closing,.postal-tool{
 background:var(--surface);border:1px solid var(--border-soft);border-radius:var(--radius);
 padding:22px;box-shadow:var(--shadow-sm);min-width:0}
-.card,.feat-card,.news-card,.join-card,.video-card,.tool-card{min-width:0;overflow-wrap:break-word}
+.card,.feat-card,.news-card,.join-card,.video-card,.tool-card,.article{min-width:0;overflow-wrap:break-word}
 .card,.feat-card,.news-card,.join-card{transition:border-color .18s ease,transform .18s ease}
 .card:hover,.feat-card:hover,.news-card:hover,.join-card:hover{border-color:var(--gold);transform:translateY(-2px)}
 .card-top{display:flex;align-items:flex-start;gap:14px;margin-bottom:12px;flex-wrap:wrap}
@@ -355,7 +355,7 @@ padding:5px 11px;border-radius:999px;background:var(--gold-soft);color:var(--gol
 .airdrop-steps li,.article-steps li,.ex-steps li,.redeem-steps li{margin-bottom:7px}
 .airdrop-meta,.feat-deadline{font-size:14px;color:var(--muted)}
 .airdrop-note{font-size:14px;background:var(--surface-2);border:1px solid var(--border-soft);
-border-radius:var(--radius-sm);padding:12px 14px}
+border-radius:var(--radius-sm);padding:12px 14px;overflow-wrap:anywhere}
 .airdrop-safety{border-color:var(--gold-soft);background:var(--gold-soft)}
 /* ---------- exchanges ---------- */
 .exchange-card{background:var(--surface);border:1px solid var(--border-soft);border-radius:var(--radius);
@@ -372,6 +372,22 @@ border-radius:var(--radius-sm);padding:12px 14px}
 .ex-afghan-warning{font-size:14px;color:var(--down);background:var(--down-soft);
 border:1px solid var(--down-soft);border-radius:var(--radius-sm);padding:12px 14px}
 .ex-closing{margin-top:26px}
+
+/* ---------- exchanges: read full guide (long cards only) ---------- */
+.exchange-card.is-collapsed .ex-full{display:none}
+.ex-read-more .ex-chev{transition:transform .18s ease}
+.exchange-card:not(.is-collapsed) .ex-read-more .ex-chev{transform:rotate(180deg)}
+.ex-read-more:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+@media(max-width:480px){.exchange-card .ex-read-more{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){.ex-read-more .ex-chev{transition:none}}
+
+/* ---------- exchanges: read full guide (long cards only) ---------- */
+.exchange-card.is-collapsed .ex-full{display:none}
+.ex-read-more .ex-chev{transition:transform .18s ease}
+.exchange-card:not(.is-collapsed) .ex-read-more .ex-chev{transform:rotate(180deg)}
+.ex-read-more:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+@media(max-width:480px){.exchange-card .ex-read-more{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){.ex-read-more .ex-chev{transition:none}}
 /* ---------- news ---------- */
 .cet-newsroom{display:grid;gap:18px;align-items:start}
 @media(min-width:900px){.cet-newsroom{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}}
@@ -499,7 +515,7 @@ border-radius:10px;background:var(--surface-2);border:1px solid var(--border-sof
 .footer-social a:hover{color:var(--gold-text);border-color:var(--gold)}
 .footer-col h3{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
 .footer-col nav{display:grid;gap:4px}
-.footer-col a{color:var(--ink-soft);font-size:15px;padding:6px 0;min-height:36px;display:inline-flex;align-items:center}
+.footer-col a{color:var(--ink-soft);font-size:15px;padding:10px 0;min-height:44px;display:inline-flex;align-items:center}
 .footer-col a:hover{color:var(--gold-text);text-decoration:none}
 .footer-bottom{border-top:1px solid var(--border-soft);padding:20px;display:flex;gap:16px;
 flex-wrap:wrap;align-items:center;justify-content:space-between}
@@ -542,7 +558,7 @@ border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
 .search-head svg{color:var(--muted);flex:none}
 .search-input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);font-size:17px;min-height:44px;outline:none}
 .search-input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;display:none}
-.search-clear{flex:none;width:36px;height:36px;border-radius:50%;border:0;background:transparent;
+.search-clear{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:transparent;
 color:var(--muted);cursor:pointer;display:none;align-items:center;justify-content:center;padding:0}
 .search-clear:hover{background:var(--surface-2);color:var(--ink)}
 .search-clear.is-visible{display:inline-flex}
@@ -687,7 +703,7 @@ html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30p
           <div class="sec-head">
 <span class="sec-kicker">Earning Sites</span>
             <h1>Free-earning sites we feature</h1>
-            <p>Real sites our community uses. Earnings are small everywhere — think cents per day that slowly add up. Anyone promising more than that is not telling the truth. List last reviewed December 14, 2026.</p>
+            <p>Real sites our community uses. Earnings are small everywhere — think cents per day that slowly add up. Anyone promising more than that is not telling the truth. List last reviewed December 15, 2026.</p>
           </div>
 
           <div class="chips" role="group" aria-label="Filter sites by type">
@@ -706,8 +722,8 @@ html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30p
                 <span class="tag">Faucet</span>
               </div>
               <span class="since">Running since 2017 · still paying</span>
-              <p>Earn Coins by viewing PTC ads, completing surveys, visiting shortlinks and joining offerwalls and contests. Simple dashboard, works well on a phone.</p>
-              <p class="pay"><strong>Payout:</strong> 25,000 Coins = $1. Withdraw from just 1,000 Coins (~$0.04) for most coins, straight to your own wallet.</p>
+              <p>Earn Coins by viewing PTC ads, completing surveys, visiting shortlinks and joining offerwalls and contests. Simple dashboard, works well on a phone. Open in Afghanistan; closed in China, Cuba, Iran and Venezuela.</p>
+              <p class="pay"><strong>Payout:</strong> 25,000 Coins = $1. Withdraw from 1,000 Coins (~$0.04) for Litecoin, Dogecoin, Dash and five other coins; most other coins need 2,000 Coins (~$0.08), and Bitcoin needs 20,000 Coins (~$0.80). A small fee applies to every withdrawal (50 Coins on the cheapest coins). Withdrawals are sent in batches, within 48 hours, straight to your own wallet.</p>
               <div class="card-actions">
                 <a class="btn btn-gold btn-sm" href="https://faucetcrypto.com/r/12001096" target="_blank" rel="noopener">Join FaucetCrypto</a>
                 <button class="btn btn-ghost btn-sm" type="button" id="copyRef">
@@ -716,7 +732,7 @@ html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30p
                 </button>
               </div>
               <span class="copy-note" id="copyNote" role="status" aria-live="polite"></span>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 14, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 15, 2026</div>
 </article>
 
             <article class="card" data-cat="tasks">
@@ -726,11 +742,11 @@ html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30p
               </div>
               <span class="since">Formerly Picoworkers · rebranded around 2022</span>
               <p>A micro-task marketplace: complete small digital jobs — sign-ups, app installs and testing, social follows, short reviews, data entry, site visits and videos — plus larger Gig freelance projects. Free to join, with a 5% referral programme.</p>
-              <p class="pay"><strong>Payout:</strong> Tasks typically pay $0.03–$0.45 each. Cash out from $5 once you reach level 4 — new accounts (levels 1–3) need $10. Litecoin and USDC are the crypto options, plus PayPal, Skrill, Payoneer, AirTM and Uphold. Withdrawal fees are high (reviews report 7–10% up to 18%, and some recent reports 20% or more depending on method), so check the fee in your wallet first. An ID check and tax form are required before your first withdrawal.</p>
+              <p class="pay"><strong>Payout:</strong> Task pay varies — most small jobs pay a few cents each. Cash out from $5 once you reach level 4 — new accounts (levels 1–3) need $10. Litecoin and USDC are the crypto options, plus PayPal, Skrill, Payoneer, AirTM and Uphold. The withdrawal fee is not published and depends on the method — independent reviews report 18% to 20% or more (about 24% for Litecoin in one November 2026 report), so check the fee in your wallet first. (The 7–10% figures are SproutGigs' fee on approved tasks, not on withdrawals.) An ID check and tax form are required before your first withdrawal.</p>
               <div class="card-actions">
                 <a class="btn btn-ghost btn-sm" href="https://sproutgigs.com" target="_blank" rel="noopener">Visit SproutGigs</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 14, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 15, 2026</div>
 </article>
 
             <article class="card" data-cat="rewards">
@@ -743,7 +759,7 @@ html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30p
               <div class="card-actions">
                 <a class="btn btn-ghost btn-sm" href="https://cointiply.com" target="_blank" rel="noopener">Visit Cointiply</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 14, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 15, 2026</div>
 </article>
 
             <article class="card" data-cat="faucet">
@@ -752,11 +768,11 @@ html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30p
                 <span class="tag">Faucet</span>
               </div>
               <p>An auto-faucet that keeps claiming for you, plus shortlinks, PTC ads, daily bonuses and achievement rewards across several different coins.</p>
-              <p class="pay"><strong>Payout:</strong> Multiple coins, sent to your own wallet or as a gift card. Cash out from $2.50; withdrawal fees are covered, no KYC. Gift cards vary by country.</p>
+              <p class="pay"><strong>Payout:</strong> Multiple coins, sent to your own wallet or as a gift card. Cash out from $2.50, but up to $25 on expensive networks — the exact minimum for your coin is shown on the withdrawal page. Withdrawal fees are covered and there is no KYC (a verified email is required); withdrawals are capped at $10 a day, and first withdrawals take 48–72 hours. Gift cards vary by country. Instant Conversion carries a 5% fee.</p>
               <div class="card-actions">
                 <a class="btn btn-ghost btn-sm" href="https://firefaucet.win" target="_blank" rel="noopener">Visit Fire Faucet</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 14, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 15, 2026</div>
 </article>
 
             <article class="card" data-cat="game">
@@ -765,11 +781,11 @@ html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30p
                 <span class="tag">Game</span>
               </div>
               <p>A mining-simulator game: play mini-games to power your virtual mining room, and your rig earns real crypto rewards while it runs. Good if you prefer games over clicking ads.</p>
-              <p class="pay"><strong>Payout:</strong> Crypto earned in-game, withdrawable to your wallet. Bitcoin withdrawals start at 0.00085 BTC (about $40) — other coins have their own minimums, so check your Wallet first.</p>
+              <p class="pay"><strong>Payout:</strong> Crypto earned in-game, withdrawable to your wallet. Bitcoin withdrawals start at 0.00085 BTC (about $38 at the December 15, 2026 price) — other coins have their own minimums, so check your Wallet first.</p>
               <div class="card-actions">
                 <a class="btn btn-ghost btn-sm" href="https://rollercoin.com" target="_blank" rel="noopener">Visit RollerCoin</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 14, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 15, 2026</div>
 </article>
 
             <article class="card" data-cat="rewards">
@@ -778,11 +794,11 @@ html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30p
                 <span class="tag">App</span>
               </div>
               <p>Earn from paid surveys and games, and by sharing internet bandwidth you are not using. Runs quietly in the background on your phone or computer.</p>
-              <p class="pay"><strong>Payout:</strong> PayPal, Bitcoin, gift cards and more — cash out from $5.</p>
+              <p class="pay"><strong>Payout:</strong> PayPal, Bitcoin, gift cards and more — cash out from $5. Fees apply: 4% on PayPal (minimum $0.25, so $5 pays out $4.75), $2 on Bitcoin (free if you receive it through a Bitlocus account), $0 on gift cards. Which methods you see depends on your country, and payout partners may ask for a one-time ID check.</p>
               <div class="card-actions">
                 <a class="btn btn-ghost btn-sm" href="https://pawns.app" target="_blank" rel="noopener">Visit Pawns.app</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 14, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 15, 2026</div>
 </article>
 
             <article class="card" data-cat="tasks">
@@ -791,11 +807,11 @@ html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30p
                 <span class="tag">Tasks</span>
               </div>
               <p>Play games, try apps, take surveys and view ads to earn coins. The site used to be called CoinPayU.</p>
-              <p class="pay"><strong>Payout:</strong> Cash out from $5 (5,000 coins) as cash or gift cards, processed within 2 days. Crypto withdrawals (including Bitcoin) are reported by users but are not listed on the site's public payout pages.</p>
+              <p class="pay"><strong>Payout:</strong> Cash out from $5 (5,000 coins) as PayPal cash, bank transfer, gift cards or crypto — 94% of withdrawals are processed instantly, and at most within 36 hours. Which methods you see depends on your country and verification status, and you can withdraw once every 24 hours. Accounts flagged for review can face a 30–45 day hold.</p>
               <div class="card-actions">
                 <a class="btn btn-ghost btn-sm" href="https://rewardjoy.com/" target="_blank" rel="noopener">Visit RewardJoy</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 14, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 15, 2026</div>
 </article>
 
             <article class="card" data-cat="tasks">
@@ -803,12 +819,12 @@ html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30p
                 <h3>TimeBucks</h3>
                 <span class="tag">Tasks</span>
               </div>
-              <p>Get paid for surveys, watching videos, and lots of small online tasks — new ones appear every day, and consistent users climb the weekly ladder bonuses. AirTM payouts exclude Afghanistan and some other countries.</p>
+              <p>Get paid for surveys, watching videos, and lots of small online tasks — new ones appear every day, and consistent users climb the weekly ladder bonuses. TimeBucks' own Terms list Afghanistan among the countries where the site is not available, so most readers here cannot use it at all — and AirTM payouts also exclude Afghanistan.</p>
               <p class="pay"><strong>Payout:</strong> Automatic payouts several nights a week (pay runs Sunday–Thursday) once you reach $3 — PayPal, bank transfer, AirTM, Litecoin or Solana. Crypto (Litecoin/Solana only) needs a full ID check; Bitcoin is no longer offered to new users.</p>
               <div class="card-actions">
                 <a class="btn btn-ghost btn-sm" href="https://timebucks.com" target="_blank" rel="noopener">Visit TimeBucks</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 14, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 15, 2026</div>
 </article>
 
             <article class="card" data-cat="rewards">
@@ -817,11 +833,11 @@ html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30p
                 <span class="tag">Rewards</span>
               </div>
               <p>The biggest rewards site of its kind: surveys, games, and cashback when you shop online. Points (SB) turn into real rewards — a steady earner if surveys work well in your country. Rewards can only be redeemed in 11 countries — US, UK, Canada, Australia, Ireland, France, Germany, Spain, Portugal, New Zealand and India. Afghanistan is not included, so most readers here cannot cash out.</p>
-              <p class="pay"><strong>Payout:</strong> PayPal cash (from $5) and gift cards.</p>
+              <p class="pay"><strong>Payout:</strong> PayPal cash from $5 (530 SB — the extra 30 SB covers PayPal's fee) and gift cards, some from $3.</p>
               <div class="card-actions">
                 <a class="btn btn-ghost btn-sm" href="https://www.swagbucks.com" target="_blank" rel="noopener">Visit Swagbucks</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 14, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 15, 2026</div>
 </article>
 
             <article class="card" data-cat="rewards">
@@ -830,11 +846,11 @@ html[data-theme="light"] .nav{box-shadow:0 1px 0 rgba(240,185,11,.35),0 10px 30p
                 <span class="tag">Rewards</span>
               </div>
               <p>Complete offers, surveys and videos to earn points, with fast, low-minimum redemptions — one of the quickest first payouts on this list.</p>
-              <p class="pay"><strong>Payout:</strong> Gift cards or PayPal, from just $1 (10,000 points = $1). Stripe ID verification is required before your first withdrawal.</p>
+              <p class="pay"><strong>Payout:</strong> Gift cards or PayPal, from just $1 (10,000 points = $1). An ID check (photo ID and selfie, via Veriff) is only asked for if Earnably flags your account — most accounts are never asked. Your PayPal account must be verified and linked to a bank account.</p>
               <div class="card-actions">
                 <a class="btn btn-ghost btn-sm" href="https://earnably.com" target="_blank" rel="noopener">Visit Earnably</a>
               </div>
-            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 14, 2026</div>
+            <div class="card-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Reviewed: December 15, 2026</div>
 </article>
           </div>
           <p class="cards-empty" id="cardsEmpty">No sites in this category yet.</p>
@@ -1028,7 +1044,7 @@ if (e.target.closest("a")) close();
    Result links are prefixed with the brand link's href so the same code
    works at the domain root and under the staging subpath. */
 (function () {
-  var INDEX = [{"t": "Home", "c": "Page", "u": ""}, {"t": "Earn Crypto — Earning Sites", "c": "Page", "u": "earning-sites/"}, {"t": "Airdrops", "c": "Page", "u": "airdrops/"}, {"t": "Exchanges", "c": "Page", "u": "exchanges/"}, {"t": "Market Prices — Live Crypto Prices", "c": "Page", "u": "live-prices/"}, {"t": "Crypto News", "c": "Page", "u": "news/"}, {"t": "Videos & Tutorials", "c": "Page", "u": "latest-post/"}, {"t": "Tools", "c": "Page", "u": "tools/"}, {"t": "Postal Codes Finder", "c": "Page", "u": "tools/postal-codes/"}, {"t": "Gift Codes & Binance Word of the Day", "c": "Page", "u": "gift-codes/"}, {"t": "FAQ", "c": "Page", "u": "faq/"}, {"t": "About Us & Privacy Policy", "c": "Page", "u": "about/"}, {"t": "Contact", "c": "Page", "u": "contact/"}, {"t": "Terms & Disclaimer", "c": "Page", "u": "terms/"}, {"t": "FaucetCrypto", "c": "Earning Site", "u": "earning-sites/"}, {"t": "SproutGigs", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Cointiply", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Fire Faucet", "c": "Earning Site", "u": "earning-sites/"}, {"t": "RollerCoin", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Pawns.app", "c": "Earning Site", "u": "earning-sites/"}, {"t": "RewardJoy (formerly CoinPayU)", "c": "Earning Site", "u": "earning-sites/"}, {"t": "TimeBucks", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Swagbucks", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Earnably", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Cancore (CNRX) — Genesis Season 1", "c": "Airdrop", "u": "airdrops/"}, {"t": "Nodepay / Nodeplay (NC) — rewards claim", "c": "Airdrop", "u": "airdrops/"}, {"t": "Jumper (JUMP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Ethena (ENA) — Season 6 claim", "c": "Airdrop", "u": "airdrops/"}, {"t": "Cambria (RSGP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Ondo Perps — Points Season 2", "c": "Airdrop", "u": "airdrops/"}, {"t": "River (RIVER)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Kalos (KALOS)", "c": "Airdrop", "u": "airdrops/"}, {"t": "StandX (DUSD)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Predict.fun (PREDICT)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Extended (XTEN)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Nullmask (MASK)", "c": "Airdrop", "u": "airdrops/"}, {"t": "InfiniFi (INFI)", "c": "Airdrop", "u": "airdrops/"}, {"t": "ZeruAI (ZERU)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Orbinum (ORB) — Season 1 “Genesis Community”", "c": "Airdrop", "u": "airdrops/"}, {"t": "Vibe Vibe (VIBEVIBE)", "c": "Airdrop", "u": "airdrops/"}, {"t": "AllScale (AS Points)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Rarelist (RARE) — Season 1", "c": "Airdrop", "u": "airdrops/"}, {"t": "Tzero (T0) — Pre-flight Points Season 1", "c": "Airdrop", "u": "airdrops/"}, {"t": "Axis Robotics (AXIS)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Montra (MONTRA) — Season 2", "c": "Airdrop", "u": "airdrops/"}, {"t": "Metric — Points Program (Speculative)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Motes (MOTES)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Variational (VAR) — Genesis Airdrop", "c": "Airdrop", "u": "airdrops/"}, {"t": "Quip Network (QUIP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Jupiter (JUP) — Active Staking Rewards Q3 2026", "c": "Airdrop", "u": "airdrops/"}, {"t": "Flop Labs (FLOP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Midnight (NIGHT) — Glacier Drop", "c": "Airdrop", "u": "airdrops/"}, {"t": "Binance", "c": "Exchange", "u": "exchanges/"}, {"t": "Coinbase", "c": "Exchange", "u": "exchanges/"}, {"t": "OKX", "c": "Exchange", "u": "exchanges/"}, {"t": "Bybit", "c": "Exchange", "u": "exchanges/"}, {"t": "KuCoin", "c": "Exchange", "u": "exchanges/"}, {"t": "MEXC", "c": "Exchange", "u": "exchanges/"}, {"t": "Gate.io", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitget", "c": "Exchange", "u": "exchanges/"}, {"t": "BingX", "c": "Exchange", "u": "exchanges/"}, {"t": "Kraken", "c": "Exchange", "u": "exchanges/"}, {"t": "HTX (formerly Huobi)", "c": "Exchange", "u": "exchanges/"}, {"t": "Crypto.com Exchange", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitstamp (Bitstamp by Robinhood)", "c": "Exchange", "u": "exchanges/"}, {"t": "Gemini", "c": "Exchange", "u": "exchanges/"}, {"t": "Phemex", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitfinex", "c": "Exchange", "u": "exchanges/"}, {"t": "LBank", "c": "Exchange", "u": "exchanges/"}, {"t": "WhiteBIT", "c": "Exchange", "u": "exchanges/"}, {"t": "Deribit", "c": "Exchange", "u": "exchanges/"}, {"t": "Upbit", "c": "Exchange", "u": "exchanges/"}, {"t": "Poloniex", "c": "Exchange", "u": "exchanges/"}, {"t": "XT.com", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitrue", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitvavo", "c": "Exchange", "u": "exchanges/"}, {"t": "Coincheck", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitpanda", "c": "Exchange", "u": "exchanges/"}, {"t": "Bithumb", "c": "Exchange", "u": "exchanges/"}, {"t": "bitFlyer", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitso", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinDCX", "c": "Exchange", "u": "exchanges/"}, {"t": "Luno", "c": "Exchange", "u": "exchanges/"}, {"t": "CEX.IO", "c": "Exchange", "u": "exchanges/"}, {"t": "WazirX", "c": "Exchange", "u": "exchanges/"}, {"t": "eToro", "c": "Exchange", "u": "exchanges/"}, {"t": "Pionex", "c": "Exchange", "u": "exchanges/"}, {"t": "BTCC", "c": "Exchange", "u": "exchanges/"}, {"t": "Independent Reserve", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinSpot", "c": "Exchange", "u": "exchanges/"}, {"t": "DigiFinex", "c": "Exchange", "u": "exchanges/"}, {"t": "Uphold", "c": "Exchange", "u": "exchanges/"}, {"t": "Swyftx", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitkub", "c": "Exchange", "u": "exchanges/"}, {"t": "Rain", "c": "Exchange", "u": "exchanges/"}, {"t": "Bit2Me", "c": "Exchange", "u": "exchanges/"}, {"t": "VALR", "c": "Exchange", "u": "exchanges/"}, {"t": "Indodax", "c": "Exchange", "u": "exchanges/"}, {"t": "Paribu", "c": "Exchange", "u": "exchanges/"}, {"t": "BtcTurk | Kripto", "c": "Exchange", "u": "exchanges/"}, {"t": "Coinone", "c": "Exchange", "u": "exchanges/"}, {"t": "Coins.ph", "c": "Exchange", "u": "exchanges/"}, {"t": "bitbank", "c": "Exchange", "u": "exchanges/"}, {"t": "PDAX", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinJar", "c": "Exchange", "u": "exchanges/"}, {"t": "BitMart — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinEx — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "AscendEX — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "Zondacrypto — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "FaucetPayz — Free Bitcoin, Litecoin & Dogecoin From a Faucet, Ads and Offerwalls (Withdraw From 500 Tokens to FaucetPay)", "c": "Video Tutorial", "u": "latest-post/#faucetpayz-post-title"}, {"t": "ClickFight — Play a Free Browser RPG and Earn Real Bitcoin (Withdraw From 10 Satoshis)", "c": "Video Tutorial", "u": "latest-post/#clickfight-post-title"}, {"t": "Scarlet Clicks — Earn Crypto by Clicking Ads (Running Since 2009, Cash Out From $2)", "c": "Video Tutorial", "u": "latest-post/#scarletclicks-post-title"}, {"t": "FaucetGamers — Earn Crypto From Surveys, PTC Ads and Games (Withdraw From $2)", "c": "Video Tutorial", "u": "latest-post/#faucetgamers-post-title"}, {"t": "EarnBitMoon — Claim Free Crypto Every 5 Minutes (Free, But Read the Warnings First)", "c": "Video Tutorial", "u": "latest-post/#earnbitmoon-post-title"}, {"t": "ZBD — Earn Real Bitcoin by Playing Mobile Games (Free, But Read the Warnings First)", "c": "Video Tutorial", "u": "latest-post/#zbd-post-title"}, {"t": "DutchyCorp AutoFaucet — Earn 72 Cryptos on Autopilot (Free, But Read the Warnings First)", "c": "Video Tutorial", "u": "latest-post/#dutchycorp-post-title"}, {"t": "FaucetPay — The Microwallet Every Faucet Reader Needs (Set It Up Safely)", "c": "Video Tutorial", "u": "latest-post/#faucetpay-post-title"}, {"t": "Faucetoshi — The Faucet With the Lowest Minimum Withdrawal ($0.01)", "c": "Video Tutorial", "u": "latest-post/#faucetoshi-post-title"}, {"t": "VieFaucet — Earn Free Crypto Every 4 Minutes (Bitcoin, Litecoin, Dogecoin and More)", "c": "Video Tutorial", "u": "latest-post/#viefaucet-post-title"}, {"t": "PrizeRebel — Earn Free Bitcoin and Gift Cards by Answering Surveys", "c": "Video Tutorial", "u": "latest-post/#prizerebel-post-title"}, {"t": "RedMonkey — Earn Free Crypto from Just $0.50 (Surveys, Offers & Daily Spins)", "c": "Video Tutorial", "u": "latest-post/#redmonkey-post-title"}, {"t": "Publish0x — Earn Free USDC by Reading (and Writing) About Crypto", "c": "Video Tutorial", "u": "latest-post/#publish0x-post-title"}, {"t": "Club Bitcoin: Solitaire – Play Solitaire, Win Real Bitcoin Sats", "c": "Video Tutorial", "u": "latest-post/#clubbitcoin-post-title"}, {"t": "AdBTC.top – Earn Bitcoin Satoshis Just by Viewing Ads", "c": "Video Tutorial", "u": "latest-post/#adbtc-post-title"}, {"t": "Brave Rewards – Earn BAT Crypto Just by Browsing", "c": "Video Tutorial", "u": "latest-post/#brave-post-title"}, {"t": "Bituro – Earn Bitcoin & Ethereum from Surveys and Tasks", "c": "Video Tutorial", "u": "latest-post/#bituro-post-title"}, {"t": "Idle-Empire — Earn Crypto for Free with Surveys, Offers and Games", "c": "Video Tutorial", "u": "latest-post/#idleempire-post-title"}, {"t": "CoinPayU (now RewardJoy) — Earn Free Bitcoin by Watching Ads and Surveys", "c": "Video Tutorial", "u": "latest-post/#coinpayu-post-title"}, {"t": "SproutGigs: Earn Crypto for Small Micro Jobs (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#sproutgigs-post-title"}, {"t": "RollerCoin: Play Mini-Games and Earn Real Crypto (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#rollercoin-post-title"}, {"t": "Freecash: Earn Coins from Games and Surveys, Cash Out Crypto from $0.50 (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#freecash-post-title"}, {"t": "GrabPoints — Earn Points for Surveys & Offers, Cash Out from Just $3", "c": "Video Tutorial", "u": "latest-post/#grabpoints-post-title"}, {"t": "Fire Faucet: Earn Crypto on Auto Pilot (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#firefaucet-post-title"}, {"t": "Cointiply: Turn Surveys and Games Into Free Bitcoin (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#cointiply-post-title"}, {"t": "JumpTask: Earn Money with Videos, AI Training and Microtasks (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#jumptask-post-title"}, {"t": "ySense: Earn Money with Paid Surveys and Small Tasks (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#ysense-post-title"}, {"t": "FaucetCrypto: How to Earn Free Crypto Step by Step (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#post-title"}, {"t": "Swagbucks: Earn From Surveys, Games and Shopping Cashback (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#swagbucks-post-title"}, {"t": "TimeBucks: Earn From Surveys, Videos and Small Daily Tasks (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#timebucks-post-title"}, {"t": "Pawns.app: Earn From Surveys, Games and Unused Bandwidth (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#pawns-post-title"}, {"t": "Bitcoin slips back below $47,000 after its first green week in ten", "c": "News", "u": "news/"}, {"t": "Strategy buys 500 more Bitcoin, now holds 853,500 BTC", "c": "News", "u": "news/"}, {"t": "UK Parliament opens inquiry into stablecoins, the digital pound and tokenisation", "c": "News", "u": "news/"}, {"t": "Etherscan says attackers exploited two Microsoft flaws on some of its servers", "c": "News", "u": "news/"}, {"t": "Bitcoin (BTC) price", "c": "Market", "u": "live-prices/"}, {"t": "Ethereum (ETH) price", "c": "Market", "u": "live-prices/"}, {"t": "Solana (SOL) price", "c": "Market", "u": "live-prices/"}, {"t": "BNB price", "c": "Market", "u": "live-prices/"}, {"t": "XRP price", "c": "Market", "u": "live-prices/"}, {"t": "Dogecoin (DOGE) price", "c": "Market", "u": "live-prices/"}];
+  var INDEX = [{"t": "Home", "c": "Page", "u": ""}, {"t": "Earn Crypto — Earning Sites", "c": "Page", "u": "earning-sites/"}, {"t": "Airdrops", "c": "Page", "u": "airdrops/"}, {"t": "Exchanges", "c": "Page", "u": "exchanges/"}, {"t": "Market Prices — Live Crypto Prices", "c": "Page", "u": "live-prices/"}, {"t": "Crypto News", "c": "Page", "u": "news/"}, {"t": "Videos & Tutorials", "c": "Page", "u": "latest-post/"}, {"t": "Tools", "c": "Page", "u": "tools/"}, {"t": "Postal Codes Finder", "c": "Page", "u": "tools/postal-codes/"}, {"t": "Gift Codes & Binance Word of the Day", "c": "Page", "u": "gift-codes/"}, {"t": "FAQ", "c": "Page", "u": "faq/"}, {"t": "About Us & Privacy Policy", "c": "Page", "u": "about/"}, {"t": "Contact", "c": "Page", "u": "contact/"}, {"t": "Terms & Disclaimer", "c": "Page", "u": "terms/"}, {"t": "FaucetCrypto", "c": "Earning Site", "u": "earning-sites/"}, {"t": "SproutGigs", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Cointiply", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Fire Faucet", "c": "Earning Site", "u": "earning-sites/"}, {"t": "RollerCoin", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Pawns.app", "c": "Earning Site", "u": "earning-sites/"}, {"t": "RewardJoy (formerly CoinPayU)", "c": "Earning Site", "u": "earning-sites/"}, {"t": "TimeBucks", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Swagbucks", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Earnably", "c": "Earning Site", "u": "earning-sites/"}, {"t": "Cancore (CNRX) — Genesis Season 1", "c": "Airdrop", "u": "airdrops/"}, {"t": "Nodepay / Nodeplay (NC) — rewards claim", "c": "Airdrop", "u": "airdrops/"}, {"t": "Jumper (JUMP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Ethena (ENA) — Season 6 claim", "c": "Airdrop", "u": "airdrops/"}, {"t": "Ondo Perps — Points Season 2", "c": "Airdrop", "u": "airdrops/"}, {"t": "River (RIVER)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Kalos (KALOS)", "c": "Airdrop", "u": "airdrops/"}, {"t": "StandX (DUSD)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Predict.fun (PREDICT)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Extended (XTEN)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Nullmask (MASK)", "c": "Airdrop", "u": "airdrops/"}, {"t": "InfiniFi (INFI)", "c": "Airdrop", "u": "airdrops/"}, {"t": "ZeruAI (ZERU)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Orbinum (ORB) — Season 1 “Genesis Community”", "c": "Airdrop", "u": "airdrops/"}, {"t": "Vibe Vibe (VIBEVIBE)", "c": "Airdrop", "u": "airdrops/"}, {"t": "AllScale (AS Points)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Rarelist (RARE) — Season 1", "c": "Airdrop", "u": "airdrops/"}, {"t": "Tzero (T0) — Pre-flight Points Season 1", "c": "Airdrop", "u": "airdrops/"}, {"t": "Axis Robotics (AXIS)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Montra (MONTRA) — Season 2", "c": "Airdrop", "u": "airdrops/"}, {"t": "Metric — Points Program (Speculative)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Motes (MOTES)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Variational (VAR) — Genesis Airdrop", "c": "Airdrop", "u": "airdrops/"}, {"t": "Quip Network (QUIP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Jupiter (JUP) — Active Staking Rewards Q3 2026", "c": "Airdrop", "u": "airdrops/"}, {"t": "Flop Labs (FLOP)", "c": "Airdrop", "u": "airdrops/"}, {"t": "Midnight (NIGHT) — Glacier Drop", "c": "Airdrop", "u": "airdrops/"}, {"t": "Binance", "c": "Exchange", "u": "exchanges/"}, {"t": "Coinbase", "c": "Exchange", "u": "exchanges/"}, {"t": "OKX", "c": "Exchange", "u": "exchanges/"}, {"t": "Bybit", "c": "Exchange", "u": "exchanges/"}, {"t": "KuCoin", "c": "Exchange", "u": "exchanges/"}, {"t": "MEXC", "c": "Exchange", "u": "exchanges/"}, {"t": "Gate.io", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitget", "c": "Exchange", "u": "exchanges/"}, {"t": "BingX", "c": "Exchange", "u": "exchanges/"}, {"t": "Kraken", "c": "Exchange", "u": "exchanges/"}, {"t": "HTX (formerly Huobi)", "c": "Exchange", "u": "exchanges/"}, {"t": "Crypto.com Exchange", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitstamp (Bitstamp by Robinhood)", "c": "Exchange", "u": "exchanges/"}, {"t": "Gemini", "c": "Exchange", "u": "exchanges/"}, {"t": "Phemex", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitfinex", "c": "Exchange", "u": "exchanges/"}, {"t": "LBank", "c": "Exchange", "u": "exchanges/"}, {"t": "WhiteBIT", "c": "Exchange", "u": "exchanges/"}, {"t": "Deribit", "c": "Exchange", "u": "exchanges/"}, {"t": "Upbit", "c": "Exchange", "u": "exchanges/"}, {"t": "Poloniex", "c": "Exchange", "u": "exchanges/"}, {"t": "XT.com", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitrue", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitvavo", "c": "Exchange", "u": "exchanges/"}, {"t": "Coincheck", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitpanda", "c": "Exchange", "u": "exchanges/"}, {"t": "Bithumb", "c": "Exchange", "u": "exchanges/"}, {"t": "bitFlyer", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitso", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinDCX", "c": "Exchange", "u": "exchanges/"}, {"t": "Luno", "c": "Exchange", "u": "exchanges/"}, {"t": "CEX.IO", "c": "Exchange", "u": "exchanges/"}, {"t": "WazirX", "c": "Exchange", "u": "exchanges/"}, {"t": "eToro", "c": "Exchange", "u": "exchanges/"}, {"t": "Pionex", "c": "Exchange", "u": "exchanges/"}, {"t": "BTCC", "c": "Exchange", "u": "exchanges/"}, {"t": "Independent Reserve", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinSpot", "c": "Exchange", "u": "exchanges/"}, {"t": "DigiFinex", "c": "Exchange", "u": "exchanges/"}, {"t": "Uphold", "c": "Exchange", "u": "exchanges/"}, {"t": "Swyftx", "c": "Exchange", "u": "exchanges/"}, {"t": "Bitkub", "c": "Exchange", "u": "exchanges/"}, {"t": "Rain", "c": "Exchange", "u": "exchanges/"}, {"t": "Bit2Me", "c": "Exchange", "u": "exchanges/"}, {"t": "VALR", "c": "Exchange", "u": "exchanges/"}, {"t": "Indodax", "c": "Exchange", "u": "exchanges/"}, {"t": "Paribu", "c": "Exchange", "u": "exchanges/"}, {"t": "BtcTurk | Kripto", "c": "Exchange", "u": "exchanges/"}, {"t": "Coinone", "c": "Exchange", "u": "exchanges/"}, {"t": "Coins.ph", "c": "Exchange", "u": "exchanges/"}, {"t": "bitbank", "c": "Exchange", "u": "exchanges/"}, {"t": "PDAX", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinJar", "c": "Exchange", "u": "exchanges/"}, {"t": "BitMart — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "CoinEx — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "AscendEX — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "Zondacrypto — CLOSED (warning)", "c": "Exchange", "u": "exchanges/"}, {"t": "FaucetPayz — Free Bitcoin, Litecoin & Dogecoin From a Faucet, Ads and Offerwalls (Withdraw From 500 Tokens to FaucetPay)", "c": "Video Tutorial", "u": "latest-post/#faucetpayz-post-title"}, {"t": "ClickFight — Play a Free Browser RPG and Earn Real Bitcoin (Withdraw From 10 Satoshis)", "c": "Video Tutorial", "u": "latest-post/#clickfight-post-title"}, {"t": "Scarlet Clicks — Earn Crypto by Clicking Ads (Running Since 2009, Cash Out From $2)", "c": "Video Tutorial", "u": "latest-post/#scarletclicks-post-title"}, {"t": "FaucetGamers — Earn Crypto From Surveys, PTC Ads and Games (Withdraw From $2)", "c": "Video Tutorial", "u": "latest-post/#faucetgamers-post-title"}, {"t": "EarnBitMoon — Claim Free Crypto Every 5 Minutes (Free, But Read the Warnings First)", "c": "Video Tutorial", "u": "latest-post/#earnbitmoon-post-title"}, {"t": "ZBD — Earn Real Bitcoin by Playing Mobile Games (Free, But Read the Warnings First)", "c": "Video Tutorial", "u": "latest-post/#zbd-post-title"}, {"t": "DutchyCorp AutoFaucet — Earn 72 Cryptos on Autopilot (Free, But Read the Warnings First)", "c": "Video Tutorial", "u": "latest-post/#dutchycorp-post-title"}, {"t": "FaucetPay — The Microwallet Every Faucet Reader Needs (Set It Up Safely)", "c": "Video Tutorial", "u": "latest-post/#faucetpay-post-title"}, {"t": "Faucetoshi — The Faucet With the Lowest Minimum Withdrawal ($0.01)", "c": "Video Tutorial", "u": "latest-post/#faucetoshi-post-title"}, {"t": "VieFaucet — Earn Free Crypto Every 4 Minutes (Bitcoin, Litecoin, Dogecoin and More)", "c": "Video Tutorial", "u": "latest-post/#viefaucet-post-title"}, {"t": "PrizeRebel — Earn Free Bitcoin and Gift Cards by Answering Surveys", "c": "Video Tutorial", "u": "latest-post/#prizerebel-post-title"}, {"t": "RedMonkey — Earn Free Crypto from Just $0.50 (Surveys, Offers & Daily Spins)", "c": "Video Tutorial", "u": "latest-post/#redmonkey-post-title"}, {"t": "Publish0x — Earn Free USDC by Reading (and Writing) About Crypto", "c": "Video Tutorial", "u": "latest-post/#publish0x-post-title"}, {"t": "Club Bitcoin: Solitaire – Play Solitaire, Win Real Bitcoin Sats", "c": "Video Tutorial", "u": "latest-post/#clubbitcoin-post-title"}, {"t": "AdBTC.top – Earn Bitcoin Satoshis Just by Viewing Ads", "c": "Video Tutorial", "u": "latest-post/#adbtc-post-title"}, {"t": "Brave Rewards – Earn BAT Crypto Just by Browsing", "c": "Video Tutorial", "u": "latest-post/#brave-post-title"}, {"t": "Bituro – Earn Bitcoin & Ethereum from Surveys and Tasks", "c": "Video Tutorial", "u": "latest-post/#bituro-post-title"}, {"t": "Idle-Empire — Earn Crypto for Free with Surveys, Offers and Games", "c": "Video Tutorial", "u": "latest-post/#idleempire-post-title"}, {"t": "CoinPayU (now RewardJoy) — Earn Free Bitcoin by Watching Ads and Surveys", "c": "Video Tutorial", "u": "latest-post/#coinpayu-post-title"}, {"t": "SproutGigs: Earn Crypto for Small Micro Jobs (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#sproutgigs-post-title"}, {"t": "RollerCoin: Play Mini-Games and Earn Real Crypto (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#rollercoin-post-title"}, {"t": "Freecash: Earn Coins from Games and Surveys, Cash Out Crypto from $0.50 (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#freecash-post-title"}, {"t": "GrabPoints — Earn Points for Surveys & Offers, Cash Out from Just $3", "c": "Video Tutorial", "u": "latest-post/#grabpoints-post-title"}, {"t": "Fire Faucet: Earn Crypto on Auto Pilot (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#firefaucet-post-title"}, {"t": "Cointiply: Turn Surveys and Games Into Free Bitcoin (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#cointiply-post-title"}, {"t": "JumpTask: Earn Money with Videos, AI Training and Microtasks (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#jumptask-post-title"}, {"t": "ySense: Earn Money with Paid Surveys and Small Tasks (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#ysense-post-title"}, {"t": "FaucetCrypto: How to Earn Free Crypto Step by Step (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#post-title"}, {"t": "Swagbucks: Earn From Surveys, Games and Shopping Cashback (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#swagbucks-post-title"}, {"t": "TimeBucks: Earn From Surveys, Videos and Small Daily Tasks (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#timebucks-post-title"}, {"t": "Pawns.app: Earn From Surveys, Games and Unused Bandwidth (Beginner Guide)", "c": "Video Tutorial", "u": "latest-post/#pawns-post-title"}, {"t": "Bitcoin slips back below $47,000 after its first green week in ten", "c": "News", "u": "news/"}, {"t": "Strategy buys 500 more Bitcoin, now holds 853,500 BTC", "c": "News", "u": "news/"}, {"t": "UK Parliament opens inquiry into stablecoins, the digital pound and tokenisation", "c": "News", "u": "news/"}, {"t": "Etherscan says attackers exploited two Microsoft flaws on some of its servers", "c": "News", "u": "news/"}, {"t": "Bitcoin (BTC) price", "c": "Market", "u": "live-prices/"}, {"t": "Ethereum (ETH) price", "c": "Market", "u": "live-prices/"}, {"t": "Solana (SOL) price", "c": "Market", "u": "live-prices/"}, {"t": "BNB price", "c": "Market", "u": "live-prices/"}, {"t": "XRP price", "c": "Market", "u": "live-prices/"}, {"t": "Dogecoin (DOGE) price", "c": "Market", "u": "live-prices/"}];
   var openBtns = document.querySelectorAll("[data-search-open]");
   var overlay = document.getElementById("searchOverlay");
   if (!overlay || !openBtns.length) return;
@@ -1165,8 +1181,13 @@ if (e.target.closest("a")) close();
     } catch (e) { return fmtPrice(v); }
   }
   function clock(ts) {
-    var d = new Date(ts), p = function (n) { return (n < 10 ? "0" : "") + n; };
-    return p(d.getHours()) + ":" + p(d.getMinutes()) + ":" + p(d.getSeconds());
+    var d = new Date(ts);
+    try {
+      return d.toLocaleTimeString("en-GB", { hour12: false, timeZoneName: "short" });
+    } catch (e) {
+      var p = function (n) { return (n < 10 ? "0" : "") + n; };
+      return p(d.getHours()) + ":" + p(d.getMinutes()) + ":" + p(d.getSeconds());
+    }
   }
   function dirClass(c) { return c > 0 ? "cet-up" : c < 0 ? "cet-down" : "cet-flat"; }
 
